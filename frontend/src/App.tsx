@@ -10,6 +10,7 @@ import { startKeepAlive } from './keepAlive'
 import { applyTheme, savedTheme, type Theme } from './theme'
 import LoginPage from './pages/LoginPage'
 import { Lifeline } from './Lifeline'
+import { BottomNav, type NavItem } from './BottomNav'
 import { FeaturesContext } from './features'
 import { daysBetween, localToday } from './ui'
 import TodayPage from './pages/TodayPage'
@@ -55,7 +56,7 @@ function pageLabel(pathname: string): string | null {
   return labels.find(([p]) => pathname.startsWith(p))?.[1] ?? "Today page (today's study sessions)"
 }
 
-const NAV = [
+const NAV: NavItem[] = [
   { to: '/', label: 'Today', icon: CalendarCheck2, end: true },
   { to: '/plan', label: 'Plan', icon: CalendarRange },
   { to: '/academy', label: 'Academy', icon: GraduationCap },
@@ -70,6 +71,9 @@ const NAV = [
   { to: '/companies', label: 'Companies', icon: Building2 },
   { to: '/settings', label: 'Settings', icon: Settings2 },
 ]
+
+// Phones show these four in the bottom bar; everything else is under "More".
+const PRIMARY_NAV = ['/', '/algomaster', '/review', '/academy']
 
 export default function App() {
   const [campaigns, setCampaigns] = useState<CampaignConfig[]>([])
@@ -160,6 +164,7 @@ export default function App() {
     )
   }
 
+  const navItems = NAV.filter((n) => codeRunner || n.to !== '/playground')
   const daysLeft = campaign ? Math.max(0, daysBetween(localToday(), campaign.interview)) : null
 
   return (
@@ -180,7 +185,7 @@ export default function App() {
             </button>
           </div>
           <nav className="nav" aria-label="Main">
-            {NAV.filter((n) => codeRunner || n.to !== '/playground').map(({ to, label, icon: Icon, end }) => (
+            {navItems.map(({ to, label, icon: Icon, end }) => (
               <NavLink key={to} to={to} end={end} title={to === '/review' && due > 0 ? `${label}: ${due} due` : label}>
                 <Icon size={18} strokeWidth={1.9} />
                 <span>{label}</span>
@@ -230,6 +235,15 @@ export default function App() {
             <Route path="/settings" element={<SettingsPage />} />
           </Routes>
         </main>
+        <BottomNav
+          primary={PRIMARY_NAV.map((to) => navItems.find((n) => n.to === to)!)}
+          more={navItems.filter((n) => !PRIMARY_NAV.includes(n.to))}
+          due={due}
+          campaign={campaign}
+          campaigns={campaigns}
+          daysLeft={daysLeft}
+          onChoose={choose}
+        />
         <Celebrations />
       </div>
     </CampaignContext.Provider>

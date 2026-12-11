@@ -1499,3 +1499,70 @@ sup.hl-num { display: inline-grid; place-items: center; min-width: 16px; height:
 @media (max-width: 700px) { .am-filters input[type='search'] { flex: 1 1 100%; } }
 .am-lesson { display: inline-flex; max-width: 260px; }
 .am-lesson span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ── Phones (under 760 px): bottom nav, readable text, no sideways page scroll ─────────── */
+.bottom-nav, .more-backdrop { display: none; }
+@media (max-width: 760px) {
+  /* Reading text size (Settings → S / M / L): lessons, answers, questions and review cards. */
+  :root { --read: 18px; }
+  :root[data-text-size='s'] { --read: 17px; }
+  :root[data-text-size='l'] { --read: 20px; }
+  .prose, .review-back .review-text, .ws-statement { font-size: var(--read); line-height: 1.6; }
+  .prose.answer > :is(p, ul, ol, h2, h3, h4, blockquote, .answer-toc),
+  .reader .prose > :is(p, ul, ol, blockquote), .ws-statement > :is(p, ul, ol) { max-width: 65ch; }
+  .prose, .review-text { overflow-wrap: anywhere; }
+  /* Wide things scroll inside their own box instead of widening the page. */
+  pre, .prose pre, .quiz-code, .review-text pre { max-width: 100%; overflow-x: auto; }
+  .prose table, .table-wrap, .diagram, .diagram-wrap { max-width: 100%; overflow-x: auto; }
+  .prose img, .prose svg { max-width: 100%; height: auto; }
+  body { overflow-x: hidden; } /* the last fallback only; the rules above are the real fix */
+
+  /* Top bar keeps the brand and the theme picker; the links live in the bottom bar. */
+  .sidebar { min-height: 52px; padding: 6px 12px; padding-top: max(6px, env(safe-area-inset-top)); justify-content: space-between; }
+  .sidebar .nav { display: none; }
+  .theme-picker { margin: 0; }
+  .theme-picker button { min-width: 44px; min-height: 40px; }
+  .main { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .lifeline-fab { bottom: calc(72px + env(safe-area-inset-bottom)); }
+
+  /* Tap targets of at least 44 px. */
+  .btn, .btn.sm, .btn.lg { min-height: 44px; }
+  .reviewer-opt, .quiz-opt, .tabs button { min-height: 44px; }
+  select { min-height: 44px; }
+
+  .bottom-nav {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    padding-bottom: env(safe-area-inset-bottom); background: var(--surface); border-top: 1px solid var(--line);
+  }
+  .bottom-nav a, .bottom-nav button {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; padding: 6px 2px;
+    border: 0; background: none; color: var(--text-2); font: inherit; font-size: 0.72rem; font-weight: 550; cursor: pointer;
+  }
+  .bottom-nav a, .bottom-nav button { -webkit-tap-highlight-color: transparent; }
+  .bottom-nav a:hover { text-decoration: none; }
+  .bottom-nav a.active, .bottom-nav button.active { color: var(--accent); }
+  .bn-icon { position: relative; display: grid; place-items: center; }
+  .bn-icon .nav-badge { position: absolute; top: -6px; left: 12px; min-width: 18px; height: 18px; padding: 0 5px; font-size: 0.66rem; }
+
+  .more-backdrop {
+    display: flex; align-items: flex-end; position: fixed; inset: 0; z-index: 60; background: rgba(0, 0, 0, 0.45);
+  }
+  .more-sheet {
+    width: 100%; max-height: 85vh; overflow-y: auto; padding: 8px 16px calc(16px + env(safe-area-inset-bottom));
+    background: var(--surface); border-radius: 16px 16px 0 0; box-shadow: var(--shadow); outline: none;
+  }
+  .more-head { display: flex; align-items: center; justify-content: space-between; min-height: 48px; }
+  .more-close { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 10px; background: none;
+    color: var(--text-2); cursor: pointer; }
+  .more-campaign { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px;
+    padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--sunken); }
+  .more-campaign .big { font-size: 1.4rem; font-weight: 650; line-height: 1.1; }
+  .more-campaign select { flex: 1; min-width: 0; max-width: 60%; }
+  .more-links { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .more-links a {
+    display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 12px; border-radius: 10px;
+    color: var(--text); font-weight: 500;
+  }
+  .more-links a:hover { text-decoration: none; background: var(--surface-2); }
+  .more-links a.active { background: var(--accent-soft); color: var(--accent); }
+}

@@ -3,6 +3,7 @@ import { Check, ExternalLink, KeyRound, Lock, PlugZap, Trash2, X } from 'lucide-
 import { api, type ProviderSettings, type Settings, type ProviderTest } from '../api'
 import { useFeatures } from '../features'
 import { Status, useLoad } from '../ui'
+import { getTextSize, setTextSize, type TextSize } from '../textSize'
 
 const REVIEWERS: { id: Settings['reviewer']; label: string; hint: string }[] = [
   { id: 'auto', label: 'Automatic', hint: 'Claude if it has a key, else Gemini, else the offline check' },
@@ -45,6 +46,8 @@ export default function SettingsPage() {
           </p>
         </div>
       </header>
+
+      <TextSizeCard />
 
       <section className="card pad">
         <h2 className="settings-h">Reviewer</h2>
@@ -89,6 +92,39 @@ export default function SettingsPage() {
         ANTHROPIC_API_KEY / GEMINI_API_KEY in the environment.
       </p>
     </div>
+  )
+}
+
+const TEXT_SIZE_OPTIONS: { size: TextSize; label: string }[] = [
+  { size: 's', label: 'Small' },
+  { size: 'm', label: 'Medium' },
+  { size: 'l', label: 'Large' },
+]
+
+/** Reading text size on phones (lessons, answers, questions, review cards). Applies at once. */
+function TextSizeCard() {
+  const [size, setSize] = useState<TextSize>(getTextSize)
+  return (
+    <section className="card pad">
+      <h2 className="settings-h">Reading text size</h2>
+      <p className="hint" style={{ marginTop: 0 }}>For lessons, answers, questions and review cards on a phone.</p>
+      <div className="reviewer-grid" role="radiogroup" aria-label="Reading text size">
+        {TEXT_SIZE_OPTIONS.map((o) => (
+          <button
+            key={o.size}
+            role="radio"
+            aria-checked={size === o.size}
+            className="reviewer-opt"
+            onClick={() => {
+              setTextSize(o.size)
+              setSize(o.size)
+            }}
+          >
+            <strong>{o.label}</strong>
+          </button>
+        ))}
+      </div>
+    </section>
   )
 }
 
