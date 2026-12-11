@@ -3,10 +3,10 @@ package com.companywiseprep.data;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatCode;
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.startsWith;
-import static org.mockito.Mockito.doThrow;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.ArgumentMatchers.startsWith;
+import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
@@ -21,7 +21,6 @@ import org.springframework.jdbc.BadSqlGrammarException;
 import org.springframework.jdbc.core.ConnectionCallback;
 import org.springframework.jdbc.core.JdbcTemplate;
 
-@SuppressWarnings({"unchecked", "rawtypes"})
 class EnumCheckPatchTest {
 
 	private final JdbcTemplate jdbc = mock(JdbcTemplate.class);
@@ -48,6 +47,7 @@ class EnumCheckPatchTest {
 	}
 
 	@Test
+	@SuppressWarnings({"unchecked", "rawtypes"})
 	void doesNothingOffPostgres() {
 		when(jdbc.execute(any(ConnectionCallback.class))).thenReturn(false);
 
@@ -58,6 +58,7 @@ class EnumCheckPatchTest {
 	}
 
 	@Test
+	@SuppressWarnings({"unchecked", "rawtypes"})
 	void failedMetadataCallDoesNotStopStartup() {
 		when(jdbc.execute(any(ConnectionCallback.class))).thenThrow(new DataAccessResourceFailureException("no connection"));
 
@@ -65,6 +66,7 @@ class EnumCheckPatchTest {
 	}
 
 	@Test
+	@SuppressWarnings({"unchecked", "rawtypes"})
 	void failedDropDoesNotStopStartup() {
 		when(jdbc.execute(any(ConnectionCallback.class))).thenReturn(true);
 		when(jdbc.queryForList(anyString(), eq(String.class), eq("review_card"), eq("%source_kind%")))

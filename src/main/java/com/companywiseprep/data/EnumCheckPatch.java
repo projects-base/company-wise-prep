@@ -24,7 +24,11 @@ public class EnumCheckPatch implements ApplicationRunner {
 
 	private static final String FIND = """
 			select con.conname from pg_constraint con join pg_class c on c.oid = con.conrelid
-			where c.relname = ? and pg_table_is_visible(c.oid) and con.contype = 'c' and pg_get_constraintdef(con.oid) like ?""";
+			where c.relname = ? and pg_table_is_visible(c.oid) and con.contype = 'c'
+			  and pg_get_constraintdef(con.oid) like ?""";
+
+	private static final String TABLE = "review_card";
+	private static final String COLUMN = "source_kind";
 
 	private final JdbcTemplate jdbc;
 
@@ -35,9 +39,9 @@ public class EnumCheckPatch implements ApplicationRunner {
 	@Override
 	public void run(ApplicationArguments args) {
 		try {
-			if (isPostgres()) dropChecks("review_card", "source_kind");
+			if (isPostgres()) dropChecks(TABLE, COLUMN);
 		} catch (Exception e) {
-			log.warn("Could not drop the check on review_card.source_kind (a new card source may be refused): {}", e.getMessage());
+			log.warn("Could not drop the check on {}.{}; a new enum value may be refused by the database", TABLE, COLUMN, e);
 		}
 	}
 
