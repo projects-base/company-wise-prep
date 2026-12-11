@@ -1476,3 +1476,24 @@ sup.hl-num { display: inline-grid; place-items: center; min-width: 16px; height:
 .concept-list li { display: grid; grid-template-columns: minmax(120px, 1fr) 2fr 32px; align-items: center; gap: 12px; }
 .concept-list strong { text-align: right; }
 @media (max-width: 900px) { .concepts-page { grid-template-columns: 1fr; } }
+
+/* AlgoMaster page */
+.am-top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.am-progress { display: flex; align-items: center; gap: 10px; flex: 1 1 240px; }
+.am-progress .bar { flex: 1; max-width: 260px; }
+.am-filters { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.am-filters input[type='search'] { height: 32px; min-width: 220px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: 0.88rem; }
+.am-section { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: var(--surface); }
+.am-head { display: flex; align-items: center; gap: 8px; width: 100%; padding: 10px 12px; border: 0; background: transparent; color: var(--text); font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
+.am-head:disabled { cursor: default; }
+.am-title { flex: 1; }
+.am-chev { transition: transform 0.12s; color: var(--text-2); }
+.am-chev.open { transform: rotate(90deg); }
+.am-items { list-style: none; margin: 0; padding: 0 12px 6px; }
+.am-item { padding: 9px 0; border-top: 1px solid var(--line); }
+.am-item.done .am-name { color: var(--text-2); text-decoration: line-through; }
+.am-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.am-name { font-weight: 550; }
+.am-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 0 26px; font-size: 0.85rem; }
+.am-note { display: block; width: calc(100% - 26px); margin: 8px 0 0 26px; padding: 6px 8px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: 0.88rem; resize: vertical; }
+@media (max-width: 700px) { .am-filters input[type='search'] { flex: 1 1 100%; } }

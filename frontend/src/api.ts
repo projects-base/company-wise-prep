@@ -432,6 +432,27 @@ async function call<T>(path: string, init?: RequestInit): Promise<T> {
 
 const JSON_HEADERS = { 'Content-Type': 'application/json' }
 
+/** The AlgoMaster lists (algomaster.AlgoMasterService views). */
+export type AmItem = {
+  id: string
+  title: string
+  kind: string
+  difficulty: string | null
+  in150: boolean
+  algomaster: string | null
+  leetcode: string | null
+  github: string | null
+  question: string | null
+  lessons: string[]
+  done: boolean
+  note: string | null
+  bankDone: boolean
+  lessonDone: boolean
+  inReview: boolean
+}
+export type AmSection = { id: string; title: string; done: number; total: number; items: AmItem[] }
+export type AmTrack = { id: string; title: string; source: string | null; sections: AmSection[] }
+
 export const api = {
   campaigns: () => call<CampaignConfig[]>('/api/campaigns'),
   today: (id: string) => call<Today>(`/api/campaigns/${id}/today`),
@@ -586,6 +607,13 @@ export const api = {
   deleteCard: async (id: number) => {
     const res = await request(`/api/review/cards/${id}`, { method: 'DELETE' })
     if (!res.ok) throw new Error(`DELETE card failed: ${res.status}`)
+  },
+  algomaster: {
+    list: () => call<{ id: string; title: string }[]>('/api/algomaster'),
+    track: (id: string) => call<AmTrack>(`/api/algomaster/${id}`),
+    set: (track: string, itemId: string, patch: { done?: boolean; note?: string }) =>
+      call<AmItem>(`/api/algomaster/${track}/${itemId}`, { method: 'PUT', headers: JSON_HEADERS, body: JSON.stringify(patch) }),
+    review: (track: string, itemId: string) => call<Card>(`/api/algomaster/${track}/${itemId}/review`, { method: 'POST' }),
   },
   reviewQueue: () => call<Card[]>('/api/review/queue'),
   gradeCard: (id: number, grade: Grade) =>

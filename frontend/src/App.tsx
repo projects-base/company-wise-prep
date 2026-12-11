@@ -3,7 +3,7 @@ import { Celebrations } from './rewards'
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import {
   BookOpenText, Building2, ChartNoAxesColumnIncreasing, CalendarCheck2, CalendarRange, CircleAlert, Code2, GraduationCap, Layers,
-  Library, Monitor, Moon, NotebookPen, PanelLeftClose, PanelLeftOpen, Settings2, Sun, Waypoints,
+  Library, ListChecks, Monitor, Moon, NotebookPen, PanelLeftClose, PanelLeftOpen, Settings2, Sun, Waypoints,
 } from 'lucide-react'
 import { api, LOGGED_OUT_EVENT, type CampaignConfig } from './api'
 import { startKeepAlive } from './keepAlive'
@@ -26,6 +26,7 @@ import ProgressPage from './pages/ProgressPage'
 import NotesPage from './pages/NotesPage'
 import MistakesPage from './pages/MistakesPage'
 import ReviewPage, { REVIEW_CHANGED } from './pages/ReviewPage'
+import AlgoMasterPage from './pages/AlgoMasterPage'
 import ConceptsPage from './pages/ConceptsPage'
 
 const CampaignContext = createContext<CampaignConfig | null>(null)
@@ -40,6 +41,7 @@ function pageLabel(pathname: string): string | null {
   const labels: [string, string][] = [
     ['/plan', 'The plan page'],
     ['/academy', 'Academy overview (lesson paths)'],
+    ['/algomaster', 'AlgoMaster checklist (DSA, LLD, system design) with links to lessons and answers'],
     ['/progress', 'Progress page (readiness, weekly report, wins, stories)'],
     ['/notes', 'My notes (lesson highlights, summaries, Playground snippets, cheat-sheet export)'],
     ['/mistakes', 'Mistakes notebook (quiz questions answered wrongly in lessons)'],
@@ -57,6 +59,7 @@ const NAV = [
   { to: '/', label: 'Today', icon: CalendarCheck2, end: true },
   { to: '/plan', label: 'Plan', icon: CalendarRange },
   { to: '/academy', label: 'Academy', icon: GraduationCap },
+  { to: '/algomaster', label: 'AlgoMaster', icon: ListChecks },
   { to: '/progress', label: 'Progress', icon: ChartNoAxesColumnIncreasing },
   { to: '/notes', label: 'My notes', icon: NotebookPen },
   { to: '/review', label: 'Review', icon: Layers },
@@ -212,6 +215,7 @@ export default function App() {
             <Route path="/plan" element={<PlanPage />} />
             <Route path="/academy" element={<AcademyPage />} />
             <Route path="/academy/:id" element={<ModulePage />} />
+            <Route path="/algomaster" element={<AlgoMasterPage />} />
             <Route path="/bank" element={<BankPage />} />
             <Route path="/q/:slug" element={<QuestionPage />} />
             <Route path="/playground" element={<PlaygroundPage />} />
