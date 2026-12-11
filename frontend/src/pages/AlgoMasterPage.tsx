@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ChevronRight, ExternalLink } from 'lucide-react'
 import { api, type AmItem, type AmSection, type AmTrack } from '../api'
@@ -56,12 +56,25 @@ export default function AlgoMasterPage() {
   const [target, setTarget] = useState<string | null>(null)
   const [failed, setFailed] = useState<string | null>(null)
 
+  const modules = useLoad(async () => {
+    const titles: Record<string, string> = {}
+    for (const t of (await api.academy()).tracks) for (const m of t.modules) titles[m.id] = m.title
+    return titles
+  }, [])
+  const lessonTitles = modules.data ?? {}
+  const trackId = track?.id
+  // Latest request number per item: only the newest request may change the row, so quick double ticks settle correctly.
+  const requests = useRef(new Map<string, number>())
+  // Saves for one item go one after another, so the server ends on the last thing clicked.
+  const queue = useRef(new Map<string, Promise<unknown>>())
+
   const tabId = tabs.data && (tabs.data.some((t) => t.id === tab) ? tab : tabs.data[0]?.id)
 
   useEffect(() => {
     if (!tabId) return
     let live = true
     setTrack(null)
+    setError(null)
     api.algomaster
       .track(tabId)
       .then((t) => {
@@ -86,47 +99,59 @@ export default function AlgoMasterPage() {
     write(TAB_KEY, id)
     setQuery('')
     setOnly150(false)
+    setNotDone(false)
   }
 
-  const touch = (sectionId: string) => {
-    if (!track) return
-    const l = { track: track.id, section: sectionId }
+  const touch = useCallback((track: string, sectionId: string) => {
+    const l = { track, section: sectionId }
     setLast(l)
     write(LAST_KEY, JSON.stringify(l))
-  }
+  }, [])
 
-  const patchItem = (sectionId: string, item: AmItem) =>
+  const patchItem = useCallback((sectionId: string, itemId: string, change: Partial<AmItem>) =>
     setTrack((t) => t && {
       ...t,
       sections: t.sections.map((s) => {
         if (s.id !== sectionId) return s
-        const items = s.items.map((i) => (i.id === item.id ? item : i))
+        const items = s.items.map((i) => (i.id === itemId ? { ...i, ...change } : i))
         return { ...s, items, done: items.filter((i) => i.done).length }
       }),
-    })
+    }), [])
 
-  const update = async (sectionId: string, item: AmItem, patch: { done?: boolean; note?: string }) => {
-    touch(sectionId)
+  /** Resolves true when the server took the change. */
+  const update = useCallback(async (sectionId: string, item: AmItem, patch: { done?: boolean; note?: string }) => {
+    if (!trackId) return false
+    touch(trackId, sectionId)
     setFailed(null)
-    if (patch.done !== undefined) patchItem(sectionId, { ...item, done: patch.done })
+    const n = (requests.current.get(item.id) ?? 0) + 1
+    requests.current.set(item.id, n)
+    const latest = () => requests.current.get(item.id) === n
+    if (patch.done !== undefined) patchItem(sectionId, item.id, { done: patch.done })
     try {
-      patchItem(sectionId, await api.algomaster.set(track!.id, item.id, patch))
+      const run = (queue.current.get(item.id) ?? Promise.resolve()).then(() => api.algomaster.set(trackId, item.id, patch))
+      queue.current.set(item.id, run.catch(() => undefined))
+      const saved = await run
+      if (latest()) patchItem(sectionId, item.id, saved)
+      return true
     } catch {
-      patchItem(sectionId, item)
+      // Undo only what this request changed, and only if nothing newer has touched the row since.
+      if (patch.done !== undefined && latest()) patchItem(sectionId, item.id, { done: item.done })
       setFailed(`Couldn't save "${item.title}". Try again.`)
+      return false
     }
-  }
+  }, [trackId, touch, patchItem])
 
-  const addReview = async (sectionId: string, item: AmItem) => {
+  const addReview = useCallback(async (sectionId: string, item: AmItem) => {
+    if (!trackId) return
     setFailed(null)
     try {
-      await api.algomaster.review(track!.id, item.id)
-      patchItem(sectionId, { ...item, inReview: true })
+      await api.algomaster.review(trackId, item.id)
+      patchItem(sectionId, item.id, { inReview: true })
       window.dispatchEvent(new Event(REVIEW_CHANGED))
     } catch {
       setFailed(`Couldn't add "${item.title}" to Review. Try again.`)
     }
-  }
+  }, [trackId, patchItem])
 
   if (!tabs.data) return <Status error={tabs.error} />
 
@@ -221,7 +246,7 @@ export default function AlgoMasterPage() {
                 {expanded && (
                   <ul className="am-items">
                     {items.map((i) => (
-                      <ItemRow key={i.id} item={i} onUpdate={(p) => update(s.id, i, p)} onReview={() => addReview(s.id, i)} />
+                      <ItemRow key={i.id} sectionId={s.id} item={i} lessonTitles={lessonTitles} onUpdate={update} onReview={addReview} />
                     ))}
                   </ul>
                 )}
@@ -234,20 +259,22 @@ export default function AlgoMasterPage() {
   )
 }
 
-function ItemRow({ item, onUpdate, onReview }: {
+const ItemRow = memo(function ItemRow({ item, sectionId, lessonTitles, onUpdate, onReview }: {
   item: AmItem
-  onUpdate: (patch: { done?: boolean; note?: string }) => void
-  onReview: () => void
+  sectionId: string
+  lessonTitles: Record<string, string>
+  onUpdate: (sectionId: string, item: AmItem, patch: { done?: boolean; note?: string }) => Promise<boolean>
+  onReview: (sectionId: string, item: AmItem) => void
 }) {
   const [note, setNote] = useState(item.note ?? '')
   const [editing, setEditing] = useState(false)
   const saved = useRef(item.note ?? '')
   const external = item.leetcode ? { label: 'LeetCode', href: item.leetcode } : item.github ? { label: 'GitHub', href: item.github } : null
 
-  const saveNote = () => {
+  const saveNote = async () => {
     if (note === saved.current) return
-    saved.current = note
-    onUpdate({ note })
+    // Remembered only once the server has it, so a failed save is tried again on the next blur.
+    if (await onUpdate(sectionId, item, { note })) saved.current = note
   }
 
   return (
@@ -257,7 +284,7 @@ function ItemRow({ item, onUpdate, onReview }: {
           type="checkbox"
           checked={item.done}
           aria-label={`Done: ${item.title}`}
-          onChange={(e) => onUpdate({ done: e.target.checked })}
+          onChange={(e) => onUpdate(sectionId, item, { done: e.target.checked })}
         />
         <span className="am-name">{item.title}</span>
         {item.difficulty && <span className={`diff diff-${item.difficulty.toLowerCase()}`}>{item.difficulty}</span>}
@@ -266,9 +293,9 @@ function ItemRow({ item, onUpdate, onReview }: {
       <div className="am-links">
         {item.algomaster && <ExtLink href={item.algomaster} label="AlgoMaster" />}
         {external && <ExtLink href={external.href} label={external.label} />}
-        {item.lessons.map((id, n) => (
-          <Link key={id} to={`/academy/${id}`}>
-            Lesson{item.lessons.length > 1 ? ` ${n + 1}` : ''}
+        {item.lessons.map((id) => (
+          <Link key={id} to={`/academy/${id}`} className="am-lesson" title={lessonTitles[id] ?? id}>
+            <span>Lesson: {lessonTitles[id] ?? id}</span>
             {item.lessonDone && ' ✓'}
           </Link>
         ))}
@@ -277,7 +304,7 @@ function ItemRow({ item, onUpdate, onReview }: {
             Our answer{item.bankDone && <span className="pill ok"> ✓ in bank</span>}
           </Link>
         )}
-        <button className="chip-btn" disabled={item.inReview} onClick={onReview}>
+        <button className="chip-btn" disabled={item.inReview} onClick={() => onReview(sectionId, item)}>
           {item.inReview ? 'In Review' : 'Add to Review'}
         </button>
         {!editing && !note && (
@@ -302,7 +329,7 @@ function ItemRow({ item, onUpdate, onReview }: {
       )}
     </li>
   )
-}
+})
 
 function ExtLink({ href, label }: { href: string; label: string }) {
   return (

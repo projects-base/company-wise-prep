@@ -1497,3 +1497,5 @@ sup.hl-num { display: inline-grid; place-items: center; min-width: 16px; height:
 .am-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 0 26px; font-size: 0.85rem; }
 .am-note { display: block; width: calc(100% - 26px); margin: 8px 0 0 26px; padding: 6px 8px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: 0.88rem; resize: vertical; }
 @media (max-width: 700px) { .am-filters input[type='search'] { flex: 1 1 100%; } }
+.am-lesson { display: inline-flex; max-width: 260px; }
+.am-lesson span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
