@@ -13,8 +13,6 @@ sections:
     algomaster: https://algomaster.io/practice/dsa/longest-common-prefix?list=am-300
     leetcode: https://leetcode.com/problems/longest-common-prefix/
     question: longest-common-prefix
-    lessons:
-    - T5
   - id: number-of-zero-filled-subarrays
     title: Number of Zero-Filled Subarrays
     kind: problem
@@ -148,7 +146,7 @@ sections:
     leetcode: https://leetcode.com/problems/group-anagrams/
     question: group-anagrams
     lessons:
-    - C4
+    - T1
   - id: encode-and-decode-tinyurl
     title: Encode and Decode TinyURL
     kind: problem
@@ -516,7 +514,7 @@ sections:
     leetcode: https://leetcode.com/problems/find-peak-element/
     question: find-peak-element
     lessons:
-    - C4
+    - T2
   - id: find-in-mountain-array
     title: Find in Mountain Array
     kind: problem
@@ -662,8 +660,7 @@ sections:
     leetcode: https://leetcode.com/problems/design-linked-list/
     question: design-linked-list
     lessons:
-    - H1
-    - E5
+    - T3
   - id: remove-duplicates-from-sorted-list-ii
     title: Remove Duplicates from Sorted List II
     kind: problem
@@ -750,7 +747,7 @@ sections:
     leetcode: https://leetcode.com/problems/middle-of-the-linked-list/
     question: middle-of-the-linked-list
     lessons:
-    - H1
+    - T3
   - id: happy-number
     title: Happy Number
     kind: problem
@@ -1182,7 +1179,7 @@ sections:
     leetcode: https://leetcode.com/problems/invert-binary-tree/
     question: invert-binary-tree
     lessons:
-    - H1
+    - T4
   - id: diameter-of-binary-tree
     title: Diameter of Binary Tree
     kind: problem
@@ -1286,8 +1283,7 @@ sections:
     leetcode: https://leetcode.com/problems/maximum-width-of-binary-tree/
     question: maximum-width-of-binary-tree
     lessons:
-    - C4
-    - H1
+    - T4
   - id: lowest-common-ancestor-of-a-binary-tree
     title: Lowest Common Ancestor of a Binary Tree
     kind: problem

@@ -198,7 +198,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: api-styles
     title: API Styles
     kind: lesson
@@ -206,7 +205,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: idempotency
     title: Idempotency
     kind: lesson
@@ -214,7 +212,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: rest-api-design
     title: REST Fundamentals
     kind: lesson
@@ -222,7 +219,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: graphql
     title: GraphQL Fundamentals
     kind: lesson
@@ -230,7 +226,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: grpc
     title: gRPC Fundamentals
     kind: lesson
@@ -238,7 +233,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: rate-limiting
     title: Rate Limiting
     kind: lesson
@@ -246,7 +240,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: authentication-authorization
     title: Authentication vs Authorization
     kind: lesson
@@ -254,7 +247,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: session-vs-token-auth
     title: Session vs Token Based Auth
     kind: lesson
@@ -262,23 +254,18 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
   - id: jwt
     title: JWT
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/jwt
     lessons:
-    - W2
-    - W6
-    - W5
+    - D7
   - id: oauth-oauth2
     title: OAuth / OAuth2
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/oauth-oauth2
     lessons:
-    - W2
-    - W6
-    - W5
+    - D13
   - id: api-fundamentals-exercises
     title: API Fundamentals - Exercises
     kind: lesson
@@ -286,7 +273,6 @@ sections:
     lessons:
     - W2
     - W6
-    - W5
 - id: communication-patterns
   title: Communication Patterns
   items:
@@ -666,8 +652,7 @@ sections:
     algomaster: https://algomaster.io/learn/system-design/hexagonal-architecture
     question: hexagonal-architecture
     lessons:
-    - E7
-    - E1
+    - R3
   - id: cqrs
     title: CQRS
     kind: lesson
@@ -1028,70 +1013,60 @@ sections:
     algomaster: https://algomaster.io/learn/system-design/deployment-strategies-overview
     lessons:
     - I6
-    - I4
   - id: ci-cd-pipelines
     title: CI/CD Pipelines
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/ci-cd-pipelines
     lessons:
     - I6
-    - I4
   - id: rolling-deployments
     title: Rolling Deployments
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/rolling-deployments
     lessons:
     - I6
-    - I4
   - id: blue-green-deployments
     title: Blue-Green Deployments
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/blue-green-deployments
     lessons:
     - I6
-    - I4
   - id: canary-releases
     title: Canary Releases
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/canary-releases
     lessons:
     - I6
-    - I4
   - id: feature-flags
     title: Feature Flags
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/feature-flags
     lessons:
     - I6
-    - I4
   - id: ab-testing-infrastructure
     title: A/B Testing Infrastructure
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/ab-testing-infrastructure
     lessons:
     - I6
-    - I4
   - id: schema-migrations
     title: Schema Migrations
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/schema-migrations
     lessons:
     - I6
-    - I4
   - id: rollbacks-and-immutable-infrastructure
     title: Rollbacks & Immutable Infrastructure
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/rollbacks-and-immutable-infrastructure
     lessons:
     - I6
-    - I4
   - id: deployment-patterns-exercises
     title: Deployment Patterns - Exercises
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/deployment-patterns-exercises
     lessons:
     - I6
-    - I4
 - id: observability
   title: Observability
   items:
@@ -1152,46 +1127,39 @@ sections:
     algomaster: https://algomaster.io/learn/system-design/ssl-tls
     lessons:
     - W5
-    - D7
   - id: encryption-at-rest
     title: Encryption at Rest
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/encryption-at-rest
     lessons:
     - W5
-    - D7
   - id: secrets-management
     title: Secrets Management
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/secrets-management
     lessons:
     - W5
-    - D7
   - id: password-management
     title: Password Management
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/password-management
     lessons:
     - W5
-    - D7
   - id: rbac
     title: RBAC
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/rbac
     lessons:
     - W5
-    - D7
   - id: saml
     title: SAML
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/saml
     lessons:
     - W5
-    - D7
   - id: security-exercises
     title: Advanced Security - Exercises
     kind: lesson
     algomaster: https://algomaster.io/learn/system-design/security-exercises
     lessons:
     - W5
-    - D7

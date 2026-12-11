@@ -326,22 +326,18 @@ sections:
     kind: problem
     difficulty: easy
     algomaster: https://algomaster.io/learn/low-level-design/design-tic-tac-toe
-    lessons:
-    - E5
   - id: design-snake-and-ladder-game
     title: Design Snake and Ladder game
     kind: problem
     difficulty: easy
     algomaster: https://algomaster.io/learn/low-level-design/design-snake-and-ladder
-    lessons:
-    - E5
   - id: design-lru-cache
     title: Design LRU Cache
     kind: problem
     difficulty: easy
     algomaster: https://algomaster.io/learn/low-level-design/design-lru-cache
     lessons:
-    - E5
+    - E6
   - id: design-parking-lot
     title: Design Parking Lot
     kind: problem
@@ -350,15 +346,13 @@ sections:
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/parkinglot
     question: design-parking-lot
     lessons:
-    - E5
+    - E6
   - id: design-task-management-system
     title: Design Task Management System
     kind: problem
     difficulty: easy
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/taskmanagementsystem
-    lessons:
-    - E5
 - id: lld-interview-questions-medium
   title: LLD Interview Questions - Medium
   items:
@@ -367,32 +361,24 @@ sections:
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/low-level-design/design-stack-overflow
-    lessons:
-    - E5
   - id: design-atm
     title: Design ATM
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/atm
-    lessons:
-    - E5
   - id: design-logging-framework
     title: Design Logging Framework
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/loggingframework
-    lessons:
-    - E5
   - id: design-pub-sub-system
     title: Design Pub Sub System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/pubsubsystem
-    lessons:
-    - E5
   - id: design-elevator-system
     title: Design Elevator System
     kind: problem
@@ -400,16 +386,12 @@ sections:
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/elevatorsystem
     question: design-elevator-system
-    lessons:
-    - E5
   - id: design-splitwise
     title: Design Splitwise
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/splitwise
-    lessons:
-    - E5
   - id: design-vending-machine
     title: Design Vending Machine
     kind: problem
@@ -417,72 +399,54 @@ sections:
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/vendingmachine
     question: design-vending-machine
-    lessons:
-    - E5
   - id: design-car-rental-system
     title: Design Car Rental System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/carrentalsystem
-    lessons:
-    - E5
   - id: design-hotel-management-system
     title: Design Hotel Management System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/hotelmanagementsystem
-    lessons:
-    - E5
   - id: design-a-digital-wallet-service
     title: Design a Digital Wallet Service
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/digitalwalletservice
-    lessons:
-    - E5
   - id: design-airline-management-system
     title: Design Airline Management System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/airlinemanagementsystem
-    lessons:
-    - E5
   - id: design-library-management-system
     title: Design Library Management System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/librarymanagementsystem
-    lessons:
-    - E5
   - id: design-traffic-signal-control-system
     title: Design Traffic Signal Control System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/trafficsignalsystem
-    lessons:
-    - E5
   - id: design-concert-ticket-booking-system
     title: Design Concert Ticket Booking System
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/concertticketbookingsystem
-    lessons:
-    - E5
   - id: design-social-network-service-like-facebook
     title: Design Social Network Service like Facebook
     kind: problem
     difficulty: medium
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/socialnetworkingservice
-    lessons:
-    - E5
 - id: lld-interview-questions-hard
   title: LLD Interview Questions - Hard
   items:
@@ -492,101 +456,75 @@ sections:
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/musicstreamingservice
-    lessons:
-    - E5
   - id: design-amazon
     title: Design Amazon
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/onlineshoppingservice
-    lessons:
-    - E5
   - id: design-linkedin
     title: Design LinkedIn
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/linkedin
-    lessons:
-    - E5
   - id: design-cricinfo
     title: Design CricInfo
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/cricinfo
-    lessons:
-    - E5
   - id: design-chess-game
     title: Design Chess Game
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/chessgame
-    lessons:
-    - E5
   - id: design-coffee-vending-machine
     title: Design Coffee Vending Machine
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/coffeevendingmachine
-    lessons:
-    - E5
   - id: design-restaurant-management-system
     title: Design Restaurant Management System
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/restaurantmanagementsystem
-    lessons:
-    - E5
   - id: design-online-stock-exchange
     title: Design Online Stock Exchange
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/onlinestockbrokeragesystem
-    lessons:
-    - E5
   - id: design-course-registration-system
     title: Design Course Registration System
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/courseregistrationsystem
-    lessons:
-    - E5
   - id: design-movie-ticket-booking-system
     title: Design Movie Ticket Booking System
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/movieticketbookingsystem
-    lessons:
-    - E5
   - id: design-online-auction-system
     title: Design Online Auction System
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/onlineauctionsystem
-    lessons:
-    - E5
   - id: design-online-food-delivery-service
     title: Design Online Food Delivery Service
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/fooddeliveryservice
-    lessons:
-    - E5
   - id: design-ride-sharing-service-like-uber
     title: Design Ride-Sharing Service like Uber
     kind: problem
     difficulty: hard
     algomaster: https://algomaster.io/learn/lld
     github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/ridesharingservice
-    lessons:
-    - E5

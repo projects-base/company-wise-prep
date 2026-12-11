@@ -47,13 +47,16 @@ def match_question(bank, leetcode_slug, title):
     return (by_leetcode.get(leetcode_slug) if leetcode_slug else None) or by_title.get(norm(title))
 
 
-def attach(item, question, section_lessons, stats, unmatched, track):
+def attach(item, question, section, table, stats, unmatched, track):
     if question:
         item["question"] = question["slug"]
         stats["questions"] += 1
     else:
         unmatched.append((track, item["title"]))
-    lessons = (question or {}).get("academy") or section_lessons
+    lessons = table["items"][item["id"]] if item["id"] in table["items"] else table["sections"].get(section["id"])
+    if lessons is None and question and question["academy"]:
+        lessons = question["academy"]
+        print(f"  bank-academy fallback [{track}] {item['title']} ({section['title']}): {lessons}")
     if lessons:
         item["lessons"] = list(lessons)
         stats["lessons"] += 1
@@ -85,9 +88,11 @@ def build_dsa(raw, bank, table, out):
             stats["in150"] += 1
         item["algomaster"] = AM + row["href"] if row["href"] else DSA_FALLBACK
         item["leetcode"] = LEETCODE + slug + "/"
-        attach(item, match_question(bank, slug, row["title"]), table.get(sections[-1]["id"]), stats, unmatched, "dsa")
+        attach(item, match_question(bank, slug, row["title"]), sections[-1], table, stats, unmatched, "dsa")
         sections[-1]["items"].append(item)
         stats["items"] += 1
+    if len(in150) != 150:
+        sys.exit(f"dsa150.json has {len(in150)} distinct problems, expected exactly 150; re-run scrape.py")
     missing = in150 - seen
     print("dsa: in150 slugs not in the 300 list:", sorted(missing))
     dump(out / "dsa.yaml", {"track": "dsa", "title": "DSA (AlgoMaster 300)", "source": DSA_FALLBACK, "fetched": FETCHED,
@@ -117,7 +122,7 @@ def build_lld(raw, bank, table, out):
         item["algomaster"] = own[0] if own else LLD_PAGE
         if github:
             item["github"] = github[0]
-        attach(item, match_question(bank, None, row["title"]), table.get(section["id"]), stats, unmatched, "lld")
+        attach(item, match_question(bank, None, row["title"]), section, table, stats, unmatched, "lld")
         section["items"].append(item)
         stats["items"] += 1
     dump(out / "lld.yaml", {"track": "lld", "title": "Low-Level Design (AlgoMaster)", "source": LLD_PAGE, "fetched": FETCHED,
@@ -134,7 +139,7 @@ def build_sd(raw, bank, table, out):
         elif row["t"] == "item":
             title = re.sub(r"New$", "", row["title"]).strip()
             item = {"id": row["href"].rsplit("/", 1)[1], "title": title, "kind": "lesson", "algomaster": AM + row["href"]}
-            attach(item, match_question(bank, None, title), table.get(sections[-1]["id"]), stats, unmatched, "system-design")
+            attach(item, match_question(bank, None, title), sections[-1], table, stats, unmatched, "system-design")
             sections[-1]["items"].append(item)
             stats["items"] += 1
     dump(out / "system-design.yaml", {"track": "system-design", "title": "System Design (AlgoMaster)", "source": SD_PAGE,
@@ -147,6 +152,9 @@ def main(raw_dir, root_dir="."):
     bank = load_bank(root)
     table = yaml.safe_load((root / "tools/algomaster/lessons.yaml").read_text(encoding="utf-8"))
     out = root / "data/algomaster"
+    for name in ("dsa", "lld", "system-design"):
+        if name not in table:
+            sys.exit(f"tools/algomaster/lessons.yaml has no '{name}' track")
     for name, fn in (("dsa", build_dsa), ("lld", build_lld), ("system-design", build_sd)):
         stats, unmatched = fn(raw, bank, table[name], out)
         print(name, stats, "unmatched questions:", len(unmatched))
