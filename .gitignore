@@ -12,3 +12,12 @@ dist/
 .local/
 src/main/resources/static/
 frontend/node_modules/
+
+# Android (Bubblewrap TWA): build outputs, local SDK path, signing keys
+android/*.apk
+android/*.aab
+android/**/build/
+android/.gradle/
+android/local.properties
+*.jks
+*.keystore

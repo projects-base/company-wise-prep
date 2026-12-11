@@ -84,6 +84,20 @@ A good daily loop (about 25 minutes):
 
 Your notes, cards and mistakes live only in the database, never in `data/` or git (the repo is public).
 
+## Install on your phone
+
+An Android app (a Trusted Web Activity) wraps the live Netlify site, so there is no URL bar.
+
+- **One-time setup** (needs the JDK and Android SDK; see `android/build-apk.ps1`):
+  - create the signing key once and back it up: `keytool -genkeypair -keystore $env:USERPROFILE\.android-keys\cwp.jks -alias cwp -keyalg RSA -keysize 2048 -validity 10000`
+  - run `.\android\build-apk.ps1` (it asks for the key passwords and writes `frontend/public/.well-known/assetlinks.json`)
+  - commit and push `assetlinks.json` so Netlify serves it
+- Copy `android/app-release-signed.apk` to the phone over USB or Drive and open it.
+- Allow installs from that app (Files or Drive) when Android asks.
+- Open the app and log in once.
+- Updates arrive with each Netlify deploy; rebuild only when the icon, name or package changes.
+- Fallback: Chrome, then the three-dot menu, then "Add to Home screen".
+
 ## Repo map
 
 | Path | What |

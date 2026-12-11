@@ -1,0 +1,56 @@
+{
+    "packageId":  "io.companywiseprep.app",
+    "host":  "company-wise-prep.netlify.app",
+    "name":  "Company Wise Prep",
+    "launcherName":  "Prep",
+    "display":  "standalone",
+    "themeColor":  "#2f6f7e",
+    "themeColorDark":  "#2f6f7e",
+    "navigationColor":  "#2f6f7e",
+    "navigationColorDark":  "#2f6f7e",
+    "navigationDividerColor":  "#2f6f7e",
+    "navigationDividerColorDark":  "#2f6f7e",
+    "backgroundColor":  "#f6f5f1",
+    "enableNotifications":  false,
+    "startUrl":  "/#/",
+    "iconUrl":  "https://company-wise-prep.netlify.app/icons/icon-512.png",
+    "maskableIconUrl":  "https://company-wise-prep.netlify.app/icons/maskable-512.png",
+    "splashScreenFadeOutDuration":  300,
+    "signingKey":  {
+                       "path":  "C:\\Users\\lovin\\.android-keys\\cwp.jks",
+                       "alias":  "cwp"
+                   },
+    "appVersionCode":  1,
+    "appVersionName":  "1.0.0",
+    "shortcuts":  [
+
+                  ],
+    "generatorApp":  "bubblewrap-cli",
+    "webManifestUrl":  "https://company-wise-prep.netlify.app/manifest.webmanifest",
+    "fallbackType":  "customtabs",
+    "features":  {
+
+                 },
+    "alphaDependencies":  {
+                              "enabled":  false
+                          },
+    "enableSiteSettingsShortcut":  true,
+    "isChromeOSOnly":  false,
+    "isMetaQuest":  false,
+    "fullScopeUrl":  "https://company-wise-prep.netlify.app/",
+    "minSdkVersion":  24,
+    "orientation":  "default",
+    "fingerprints":  [
+
+                     ],
+    "additionalTrustedOrigins":  [
+
+                                 ],
+    "retainedBundles":  [
+
+                        ],
+    "protocolHandlers":  [
+
+                         ]
+}
+
