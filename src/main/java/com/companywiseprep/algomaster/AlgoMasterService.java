@@ -138,7 +138,10 @@ public class AlgoMasterService {
 	private void apply(String track, String itemId, Boolean done, String note) {
 		AlgoMasterItem row = row(track, itemId);
 		if (done != null) row.setDone(done);
-		if (note != null) row.setNote(note.replace("\u0000", "").isBlank() ? null : note.replace("\u0000", "").strip());
+		if (note != null) {
+			String clean = note.replace("\u0000", "").strip();
+			row.setNote(clean.isEmpty() ? null : clean);
+		}
 		row.setUpdatedAt(Instant.now(clock));
 		items.saveAndFlush(row);
 	}
@@ -157,10 +160,12 @@ public class AlgoMasterService {
 			Set<String> lessonsDone, Set<Long> reviewed) {
 		List<ItemView> views = s.items().stream().map(i -> {
 			AlgoMasterItem row = rows.get(i.id());
-			return new ItemView(i.id(), i.title(), i.kind(), i.difficulty(), i.in150(), i.algomaster(), i.leetcode(), i.github(),
+			return new ItemView(i.id(), i.title(), i.kind(), i.difficulty(), i.in150(), i.algomaster(), i.leetcode(),
+					i.github(),
 					i.question(), i.lessons(), row != null && row.isDone(), row == null ? null : row.getNote(),
 					i.question() != null && bankDone.contains(i.question()),
-					!i.lessons().isEmpty() && lessonsDone.containsAll(i.lessons()), row != null && reviewed.contains(row.getId()));
+					!i.lessons().isEmpty() && lessonsDone.containsAll(i.lessons()),
+					row != null && reviewed.contains(row.getId()));
 		}).toList();
 		return new SectionView(s.id(), s.title(), (int) views.stream().filter(ItemView::done).count(), views.size(), views);
 	}

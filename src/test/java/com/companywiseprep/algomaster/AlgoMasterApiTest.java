@@ -147,12 +147,15 @@ class AlgoMasterApiTest {
 	@Test
 	void addToReviewIdempotent() throws Exception {
 		String first = mvc.perform(post(ITEM_URL + "/review")).andExpect(status().isOk())
-				.andExpect(jsonPath("$.sourceKind").value("ALGOMASTER")).andExpect(jsonPath("$.front").value("Longest Common Prefix"))
-				.andExpect(jsonPath("$.back").value(org.hamcrest.Matchers.containsString("https://algomaster.io/practice/dsa/" + ITEM)))
+				.andExpect(jsonPath("$.sourceKind").value("ALGOMASTER"))
+				.andExpect(jsonPath("$.front").value("Longest Common Prefix"))
+				.andExpect(jsonPath("$.back")
+						.value(org.hamcrest.Matchers.containsString("https://algomaster.io/practice/dsa/" + ITEM)))
 				.andReturn().getResponse().getContentAsString();
 		String second = mvc.perform(post(ITEM_URL + "/review")).andExpect(status().isOk()).andReturn().getResponse()
 				.getContentAsString();
-		assertThat(second.replaceFirst("(?s)^\\{\"id\":(\\d+).*", "$1")).isEqualTo(first.replaceFirst("(?s)^\\{\"id\":(\\d+).*", "$1"));
+		String idPattern = "(?s)^\\{\"id\":(\\d+).*";
+		assertThat(second.replaceFirst(idPattern, "$1")).isEqualTo(first.replaceFirst(idPattern, "$1"));
 		assertThat(cards.count()).isEqualTo(1);
 		item().andExpect(jsonPath("$.sections[0].items[0].inReview").value(true));
 	}

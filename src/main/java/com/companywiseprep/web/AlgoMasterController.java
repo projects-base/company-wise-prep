@@ -40,7 +40,10 @@ public class AlgoMasterController {
 		return algoMaster.view(track);
 	}
 
-	/** @param done null leaves the tick as it was @param note null leaves the note as it was; blank clears it */
+	/**
+	 * @param done null leaves the tick as it was
+	 * @param note null leaves the note as it was; blank clears it
+	 */
 	public record ItemRequest(Boolean done, @Size(max = AlgoMasterService.NOTE_MAX) String note) {
 	}
 

@@ -687,7 +687,7 @@ export type QuizAttempt = {
 export type ExportScope = 'lesson' | 'track' | 'week' | 'all'
 
 /** A flashcard (notes.CardService.CardView). Intervals are in minutes. */
-export type CardSource = 'HIGHLIGHT' | 'MISTAKE' | 'SNIPPET' | 'EXPLANATION'
+export type CardSource = 'HIGHLIGHT' | 'MISTAKE' | 'SNIPPET' | 'EXPLANATION' | 'ALGOMASTER'
 export type Grade = 'AGAIN' | 'HARD' | 'GOOD' | 'EASY'
 export type Card = {
   id: number

@@ -1,0 +1,53 @@
+package com.companywiseprep.data;
+
+import java.sql.SQLException;
+import java.util.List;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Component;
+
+/**
+ * Hibernate makes a string enum column with an inline CHECK listing its values when it creates a table on PostgreSQL, and
+ * {@code ddl-auto: update} never alters it, so a value added to the enum later is refused by the database. This drops that
+ * check for review_card.source_kind at startup; the enum stays enforced in Java. Only PostgreSQL, and a no-op when there is
+ * no such check, so it is safe on every start.
+ */
+@Component
+public class EnumCheckPatch implements ApplicationRunner {
+
+	private static final Logger log = LoggerFactory.getLogger(EnumCheckPatch.class);
+
+	private static final String FIND = """
+			select con.conname from pg_constraint con join pg_class c on c.oid = con.conrelid
+			where c.relname = ? and con.contype = 'c' and pg_get_constraintdef(con.oid) like ?""";
+
+	private final JdbcTemplate jdbc;
+
+	public EnumCheckPatch(JdbcTemplate jdbc) {
+		this.jdbc = jdbc;
+	}
+
+	@Override
+	public void run(ApplicationArguments args) throws SQLException {
+		if (isPostgres()) dropChecks("review_card", "source_kind");
+	}
+
+	/** Drops every CHECK constraint of the table whose definition mentions the column; returns how many. */
+	int dropChecks(String table, String column) {
+		List<String> names = jdbc.queryForList(FIND, String.class, table, "%" + column + "%");
+		for (String name : names) {
+			jdbc.execute("ALTER TABLE " + table + " DROP CONSTRAINT IF EXISTS \"" + name.replace("\"", "\"\"") + "\"");
+			log.info("Dropped check constraint {} on {}.{}", name, table, column);
+		}
+		return names.size();
+	}
+
+	private boolean isPostgres() throws SQLException {
+		return Boolean.TRUE.equals(jdbc.execute((java.sql.Connection c) ->
+				"PostgreSQL".equalsIgnoreCase(c.getMetaData().getDatabaseProductName())));
+	}
+}

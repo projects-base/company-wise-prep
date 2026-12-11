@@ -28,6 +28,7 @@ const SOURCE_LABEL: Record<CardSource, string> = {
   MISTAKE: 'From a quiz mistake',
   SNIPPET: 'From the Playground',
   EXPLANATION: 'From your explanation',
+  ALGOMASTER: 'From AlgoMaster',
 }
 
 /** About half a minute a card, the usual pace for short answers. */
