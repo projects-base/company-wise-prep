@@ -1,5 +1,6 @@
 package com.companywiseprep.data;
 
+import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.List;
 
@@ -14,7 +15,7 @@ import org.springframework.stereotype.Component;
  * Hibernate makes a string enum column with an inline CHECK listing its values when it creates a table on PostgreSQL, and
  * {@code ddl-auto: update} never alters it, so a value added to the enum later is refused by the database. This drops that
  * check for review_card.source_kind at startup; the enum stays enforced in Java. Only PostgreSQL, and a no-op when there is
- * no such check, so it is safe on every start.
+ * no such check, so it is safe on every start. A failure is logged and never stops the app.
  */
 @Component
 public class EnumCheckPatch implements ApplicationRunner {
@@ -23,7 +24,7 @@ public class EnumCheckPatch implements ApplicationRunner {
 
 	private static final String FIND = """
 			select con.conname from pg_constraint con join pg_class c on c.oid = con.conrelid
-			where c.relname = ? and con.contype = 'c' and pg_get_constraintdef(con.oid) like ?""";
+			where c.relname = ? and pg_table_is_visible(c.oid) and con.contype = 'c' and pg_get_constraintdef(con.oid) like ?""";
 
 	private final JdbcTemplate jdbc;
 
@@ -32,8 +33,12 @@ public class EnumCheckPatch implements ApplicationRunner {
 	}
 
 	@Override
-	public void run(ApplicationArguments args) throws SQLException {
-		if (isPostgres()) dropChecks("review_card", "source_kind");
+	public void run(ApplicationArguments args) {
+		try {
+			if (isPostgres()) dropChecks("review_card", "source_kind");
+		} catch (Exception e) {
+			log.warn("Could not drop the check on review_card.source_kind (a new card source may be refused): {}", e.getMessage());
+		}
 	}
 
 	/** Drops every CHECK constraint of the table whose definition mentions the column; returns how many. */
@@ -47,7 +52,7 @@ public class EnumCheckPatch implements ApplicationRunner {
 	}
 
 	private boolean isPostgres() throws SQLException {
-		return Boolean.TRUE.equals(jdbc.execute((java.sql.Connection c) ->
+		return Boolean.TRUE.equals(jdbc.execute((Connection c) ->
 				"PostgreSQL".equalsIgnoreCase(c.getMetaData().getDatabaseProductName())));
 	}
 }
