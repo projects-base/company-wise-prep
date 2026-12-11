@@ -115,6 +115,22 @@ public class CardService {
 	}
 
 	/**
+	 * The card for an AlgoMaster list item, made once (the id is the item's row): asking again returns the one there is, also
+	 * for two first clicks racing. Only the AlgoMaster endpoint makes these, so {@link #make} still refuses them.
+	 */
+	public CardView forAlgoMaster(long rowId, String moduleId, String front, String back) {
+		return raceSafe(() -> {
+			ReviewCard c = cards.findBySourceKindAndSourceId(CardSource.ALGOMASTER, rowId).orElseGet(() -> {
+				ReviewCard fresh = create(CardSource.ALGOMASTER, rowId, moduleId);
+				fresh.setFront(fit(front, FRONT_MAX));
+				fresh.setBack(fit(back, BACK_MAX));
+				return cards.saveAndFlush(fresh);
+			});
+			return view(c);
+		});
+	}
+
+	/**
 	 * Open mistakes recorded before cards existed (Phase 1) get their card. Idempotent: a mistake with a card is skipped,
 	 * and two callers racing meet at the unique constraint.
 	 */
