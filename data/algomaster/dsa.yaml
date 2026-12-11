@@ -1,0 +1,2618 @@
+track: dsa
+title: DSA (AlgoMaster 300)
+source: https://algomaster.io/practice/dsa-patterns
+fetched: 2026-12-11
+sections:
+- id: arrays-and-strings-basics
+  title: Arrays and Strings Basics
+  items:
+  - id: longest-common-prefix
+    title: Longest Common Prefix
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/longest-common-prefix?list=am-300
+    leetcode: https://leetcode.com/problems/longest-common-prefix/
+    question: longest-common-prefix
+    lessons:
+    - T5
+  - id: number-of-zero-filled-subarrays
+    title: Number of Zero-Filled Subarrays
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/number-of-zero-filled-subarrays?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-zero-filled-subarrays/
+  - id: rotate-array
+    title: Rotate Array
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/rotate-array?list=am-300
+    leetcode: https://leetcode.com/problems/rotate-array/
+  - id: increasing-triplet-subsequence
+    title: Increasing Triplet Subsequence
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/increasing-triplet-subsequence?list=am-300
+    leetcode: https://leetcode.com/problems/increasing-triplet-subsequence/
+  - id: majority-element
+    title: Majority Element
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/majority-element?list=am-300
+    leetcode: https://leetcode.com/problems/majority-element/
+  - id: reverse-words-in-a-string
+    title: Reverse Words in a String
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/reverse-words-in-a-string?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-words-in-a-string/
+  - id: zigzag-conversion
+    title: Zigzag Conversion
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/zigzag-conversion?list=am-300
+    leetcode: https://leetcode.com/problems/zigzag-conversion/
+  - id: guess-the-word
+    title: Guess the Word
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa-patterns
+    leetcode: https://leetcode.com/problems/guess-the-word/
+- id: hashing-and-frequency-counting
+  title: Hashing and Frequency Counting
+  items:
+  - id: design-hashmap
+    title: Design HashMap
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/design-hashmap?list=am-300
+    leetcode: https://leetcode.com/problems/design-hashmap/
+    lessons:
+    - T1
+  - id: contains-duplicate-ii
+    title: Contains Duplicate II
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/contains-duplicate-ii?list=am-300
+    leetcode: https://leetcode.com/problems/contains-duplicate-ii/
+    question: contains-duplicate-ii
+    lessons:
+    - T1
+  - id: longest-consecutive-sequence
+    title: Longest Consecutive Sequence
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-consecutive-sequence?list=am-300
+    leetcode: https://leetcode.com/problems/longest-consecutive-sequence/
+    question: longest-consecutive-sequence
+    lessons:
+    - T1
+  - id: valid-sudoku
+    title: Valid Sudoku
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/valid-sudoku?list=am-300
+    leetcode: https://leetcode.com/problems/valid-sudoku/
+    lessons:
+    - T1
+  - id: ransom-note
+    title: Ransom Note
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/ransom-note?list=am-300
+    leetcode: https://leetcode.com/problems/ransom-note/
+    lessons:
+    - T1
+  - id: maximum-number-of-balloons
+    title: Maximum Number of Balloons
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/maximum-number-of-balloons?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-number-of-balloons/
+    lessons:
+    - T1
+  - id: number-of-good-pairs
+    title: Number of Good Pairs
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/number-of-good-pairs?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-good-pairs/
+    lessons:
+    - T1
+  - id: number-of-good-ways-to-split-a-string
+    title: Number of Good Ways to Split a String
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/number-of-good-ways-to-split-a-string?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-good-ways-to-split-a-string/
+    lessons:
+    - T1
+  - id: isomorphic-strings
+    title: Isomorphic Strings
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/isomorphic-strings?list=am-300
+    leetcode: https://leetcode.com/problems/isomorphic-strings/
+    lessons:
+    - T1
+  - id: group-anagrams
+    title: Group Anagrams
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/group-anagrams?list=am-300
+    leetcode: https://leetcode.com/problems/group-anagrams/
+    question: group-anagrams
+    lessons:
+    - C4
+  - id: encode-and-decode-tinyurl
+    title: Encode and Decode TinyURL
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/encode-and-decode-tinyurl?list=am-300
+    leetcode: https://leetcode.com/problems/encode-and-decode-tinyurl/
+    lessons:
+    - T1
+  - id: number-of-matching-subsequences
+    title: Number of Matching Subsequences
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/number-of-matching-subsequences?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-matching-subsequences/
+    lessons:
+    - T1
+- id: sorting
+  title: Sorting
+  items:
+  - id: sort-characters-by-frequency
+    title: Sort Characters By Frequency
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/sort-characters-by-frequency?list=am-300
+    leetcode: https://leetcode.com/problems/sort-characters-by-frequency/
+  - id: maximum-gap
+    title: Maximum Gap
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-gap?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-gap/
+- id: two-pointers
+  title: Two Pointers
+  items:
+  - id: valid-palindrome
+    title: Valid Palindrome
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/valid-palindrome?list=am-300
+    leetcode: https://leetcode.com/problems/valid-palindrome/
+    lessons:
+    - T1
+  - id: two-sum-ii-input-array-is-sorted
+    title: Two Sum II - Input Array Is Sorted
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/two-sum-ii-input-array-is-sorted?list=am-300
+    leetcode: https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+    lessons:
+    - T1
+  - id: container-with-most-water
+    title: Container With Most Water
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/container-with-most-water?list=am-300
+    leetcode: https://leetcode.com/problems/container-with-most-water/
+    question: container-with-most-water
+    lessons:
+    - T1
+  - id: 3Sum
+    title: 3Sum
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/3Sum?list=am-300
+    leetcode: https://leetcode.com/problems/3Sum/
+    question: 3sum
+    lessons:
+    - T1
+  - id: trapping-rain-water
+    title: Trapping Rain Water
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/trapping-rain-water?list=am-300
+    leetcode: https://leetcode.com/problems/trapping-rain-water/
+    question: trapping-rain-water
+    lessons:
+    - T1
+  - id: move-zeroes
+    title: Move Zeroes
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/move-zeroes?list=am-300
+    leetcode: https://leetcode.com/problems/move-zeroes/
+    lessons:
+    - T1
+  - id: remove-duplicates-from-sorted-array
+    title: Remove Duplicates from Sorted Array
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/remove-duplicates-from-sorted-array?list=am-300
+    leetcode: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+    question: remove-duplicates-from-sorted-array
+    lessons:
+    - T1
+  - id: sort-colors
+    title: Sort Colors
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/sort-colors?list=am-300
+    leetcode: https://leetcode.com/problems/sort-colors/
+    question: sort-colors
+    lessons:
+    - T1
+  - id: merge-sorted-array
+    title: Merge Sorted Array
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/merge-sorted-array?list=am-300
+    leetcode: https://leetcode.com/problems/merge-sorted-array/
+    lessons:
+    - T1
+  - id: is-subsequence
+    title: Is Subsequence
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/is-subsequence?list=am-300
+    leetcode: https://leetcode.com/problems/is-subsequence/
+    lessons:
+    - T1
+- id: sliding-window
+  title: Sliding Window
+  items:
+  - id: maximum-average-subarray-i
+    title: Maximum Average Subarray I
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/maximum-average-subarray-i?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-average-subarray-i/
+    lessons:
+    - T1
+  - id: maximum-sum-of-distinct-subarrays-with-length-k
+    title: Maximum Sum of Distinct Subarrays With Length K
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-sum-of-distinct-subarrays-with-length-k?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/
+    lessons:
+    - T1
+  - id: find-all-anagrams-in-a-string
+    title: Find All Anagrams in a String
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/find-all-anagrams-in-a-string?list=am-300
+    leetcode: https://leetcode.com/problems/find-all-anagrams-in-a-string/
+    lessons:
+    - T1
+  - id: permutation-in-string
+    title: Permutation in String
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/permutation-in-string?list=am-300
+    leetcode: https://leetcode.com/problems/permutation-in-string/
+    question: permutation-in-string
+    lessons:
+    - T1
+  - id: substring-with-concatenation-of-all-words
+    title: Substring with Concatenation of All Words
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/substring-with-concatenation-of-all-words?list=am-300
+    leetcode: https://leetcode.com/problems/substring-with-concatenation-of-all-words/
+    lessons:
+    - T1
+  - id: longest-substring-without-repeating-characters
+    title: Longest Substring Without Repeating Characters
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-substring-without-repeating-characters?list=am-300
+    leetcode: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+    question: longest-substring-without-repeating-characters
+    lessons:
+    - T1
+  - id: longest-repeating-character-replacement
+    title: Longest Repeating Character Replacement
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/longest-repeating-character-replacement?list=am-300
+    leetcode: https://leetcode.com/problems/longest-repeating-character-replacement/
+    question: longest-repeating-character-replacement
+    lessons:
+    - T1
+  - id: max-consecutive-ones-iii
+    title: Max Consecutive Ones III
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/max-consecutive-ones-iii?list=am-300
+    leetcode: https://leetcode.com/problems/max-consecutive-ones-iii/
+    question: max-consecutive-ones-iii
+    lessons:
+    - T1
+  - id: minimum-size-subarray-sum
+    title: Minimum Size Subarray Sum
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/minimum-size-subarray-sum?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-size-subarray-sum/
+    lessons:
+    - T1
+  - id: minimum-window-substring
+    title: Minimum Window Substring
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/minimum-window-substring?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-window-substring/
+    question: minimum-window-substring
+    lessons:
+    - T1
+- id: prefix-sum
+  title: Prefix Sum
+  items:
+  - id: range-sum-query-immutable
+    title: Range Sum Query - Immutable
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/range-sum-query-immutable?list=am-300
+    leetcode: https://leetcode.com/problems/range-sum-query-immutable/
+    lessons:
+    - T1
+  - id: product-of-array-except-self
+    title: Product of Array Except Self
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/product-of-array-except-self?list=am-300
+    leetcode: https://leetcode.com/problems/product-of-array-except-self/
+    lessons:
+    - T1
+  - id: subarray-sum-equals-k
+    title: Subarray Sum Equals K
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/subarray-sum-equals-k?list=am-300
+    leetcode: https://leetcode.com/problems/subarray-sum-equals-k/
+    question: subarray-sum-equals-k
+    lessons:
+    - T1
+  - id: contiguous-array
+    title: Contiguous Array
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/contiguous-array?list=am-300
+    leetcode: https://leetcode.com/problems/contiguous-array/
+    lessons:
+    - T1
+  - id: subarray-sums-divisible-by-k
+    title: Subarray Sums Divisible by K
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/subarray-sums-divisible-by-k?list=am-300
+    leetcode: https://leetcode.com/problems/subarray-sums-divisible-by-k/
+    lessons:
+    - T1
+  - id: continuous-subarray-sum
+    title: Continuous Subarray Sum
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/continuous-subarray-sum?list=am-300
+    leetcode: https://leetcode.com/problems/continuous-subarray-sum/
+    lessons:
+    - T1
+- id: kadanes-algorithm
+  title: Kadane's Algorithm
+  items:
+  - id: best-time-to-buy-and-sell-stock
+    title: Best Time to Buy and Sell Stock
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/best-time-to-buy-and-sell-stock?list=am-300
+    leetcode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+    question: best-time-to-buy-and-sell-stock
+  - id: maximum-subarray
+    title: Maximum Subarray
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/maximum-subarray?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-subarray/
+    question: maximum-subarray
+  - id: best-time-to-buy-and-sell-stock-ii
+    title: Best Time to Buy and Sell Stock II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/best-time-to-buy-and-sell-stock-ii?list=am-300
+    leetcode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+  - id: best-sightseeing-pair
+    title: Best Sightseeing Pair
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/best-sightseeing-pair?list=am-300
+    leetcode: https://leetcode.com/problems/best-sightseeing-pair/
+  - id: maximum-product-subarray
+    title: Maximum Product Subarray
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/maximum-product-subarray?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-product-subarray/
+  - id: maximum-sum-circular-subarray
+    title: Maximum Sum Circular Subarray
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-sum-circular-subarray?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-sum-circular-subarray/
+- id: binary-search
+  title: Binary Search
+  items:
+  - id: search-insert-position
+    title: Search Insert Position
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/search-insert-position?list=am-300
+    leetcode: https://leetcode.com/problems/search-insert-position/
+    lessons:
+    - T2
+  - id: find-first-and-last-position-of-element-in-sorted-array
+    title: Find First and Last Position of Element in Sorted Array
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/find-first-and-last-position-of-element-in-sorted-array?list=am-300
+    leetcode: https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+    lessons:
+    - T2
+  - id: search-in-rotated-sorted-array
+    title: Search in Rotated Sorted Array
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/search-in-rotated-sorted-array?list=am-300
+    leetcode: https://leetcode.com/problems/search-in-rotated-sorted-array/
+    question: search-in-rotated-sorted-array
+    lessons:
+    - T2
+  - id: find-minimum-in-rotated-sorted-array
+    title: Find Minimum in Rotated Sorted Array
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/find-minimum-in-rotated-sorted-array?list=am-300
+    leetcode: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+    lessons:
+    - T2
+  - id: find-peak-element
+    title: Find Peak Element
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/find-peak-element?list=am-300
+    leetcode: https://leetcode.com/problems/find-peak-element/
+    question: find-peak-element
+    lessons:
+    - C4
+  - id: find-in-mountain-array
+    title: Find in Mountain Array
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/find-in-mountain-array?list=am-300
+    leetcode: https://leetcode.com/problems/find-in-mountain-array/
+    lessons:
+    - T2
+  - id: koko-eating-bananas
+    title: Koko Eating Bananas
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/koko-eating-bananas?list=am-300
+    leetcode: https://leetcode.com/problems/koko-eating-bananas/
+    question: koko-eating-bananas
+    lessons:
+    - T2
+  - id: search-a-2d-matrix
+    title: Search a 2D Matrix
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/search-a-2d-matrix?list=am-300
+    leetcode: https://leetcode.com/problems/search-a-2d-matrix/
+    lessons:
+    - T2
+  - id: random-pick-with-weight
+    title: Random Pick with Weight
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/random-pick-with-weight?list=am-300
+    leetcode: https://leetcode.com/problems/random-pick-with-weight/
+    lessons:
+    - T2
+  - id: median-of-two-sorted-arrays
+    title: Median of Two Sorted Arrays
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/median-of-two-sorted-arrays?list=am-300
+    leetcode: https://leetcode.com/problems/median-of-two-sorted-arrays/
+    question: median-of-two-sorted-arrays
+    lessons:
+    - T2
+- id: cyclic-sort
+  title: Cyclic Sort
+  items:
+  - id: first-missing-positive
+    title: First Missing Positive
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/first-missing-positive?list=am-300
+    leetcode: https://leetcode.com/problems/first-missing-positive/
+- id: bit-manipulation
+  title: Bit Manipulation
+  items:
+  - id: single-number
+    title: Single Number
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/single-number?list=am-300
+    leetcode: https://leetcode.com/problems/single-number/
+  - id: single-number-iii
+    title: Single Number III
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/single-number-iii?list=am-300
+    leetcode: https://leetcode.com/problems/single-number-iii/
+  - id: number-of-1-bits
+    title: Number of 1 Bits
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/number-of-1-bits?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-1-bits/
+  - id: counting-bits
+    title: Counting Bits
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/counting-bits?list=am-300
+    leetcode: https://leetcode.com/problems/counting-bits/
+  - id: reverse-bits
+    title: Reverse Bits
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/reverse-bits?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-bits/
+  - id: bitwise-and-of-numbers-range
+    title: Bitwise AND of Numbers Range
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/bitwise-and-of-numbers-range?list=am-300
+    leetcode: https://leetcode.com/problems/bitwise-and-of-numbers-range/
+  - id: sum-of-two-integers
+    title: Sum of Two Integers
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/sum-of-two-integers?list=am-300
+    leetcode: https://leetcode.com/problems/sum-of-two-integers/
+- id: matrix
+  title: Matrix
+  items:
+  - id: spiral-matrix
+    title: Spiral Matrix
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/spiral-matrix?list=am-300
+    leetcode: https://leetcode.com/problems/spiral-matrix/
+    question: spiral-matrix
+  - id: rotate-image
+    title: Rotate Image
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/rotate-image?list=am-300
+    leetcode: https://leetcode.com/problems/rotate-image/
+  - id: set-matrix-zeroes
+    title: Set Matrix Zeroes
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/set-matrix-zeroes?list=am-300
+    leetcode: https://leetcode.com/problems/set-matrix-zeroes/
+  - id: game-of-life
+    title: Game of Life
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/game-of-life?list=am-300
+    leetcode: https://leetcode.com/problems/game-of-life/
+- id: linked-list
+  title: Linked List
+  items:
+  - id: design-linked-list
+    title: Design Linked List
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/design-linked-list?list=am-300
+    leetcode: https://leetcode.com/problems/design-linked-list/
+    question: design-linked-list
+    lessons:
+    - H1
+    - E5
+  - id: remove-duplicates-from-sorted-list-ii
+    title: Remove Duplicates from Sorted List II
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/remove-duplicates-from-sorted-list-ii?list=am-300
+    leetcode: https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/
+    lessons:
+    - T3
+  - id: partition-list
+    title: Partition List
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/partition-list?list=am-300
+    leetcode: https://leetcode.com/problems/partition-list/
+    lessons:
+    - T3
+  - id: swap-nodes-in-pairs
+    title: Swap Nodes in Pairs
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/swap-nodes-in-pairs?list=am-300
+    leetcode: https://leetcode.com/problems/swap-nodes-in-pairs/
+    lessons:
+    - T3
+  - id: rotate-list
+    title: Rotate List
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/rotate-list?list=am-300
+    leetcode: https://leetcode.com/problems/rotate-list/
+    lessons:
+    - T3
+  - id: flatten-a-multilevel-doubly-linked-list
+    title: Flatten a Multilevel Doubly Linked List
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/flatten-a-multilevel-doubly-linked-list?list=am-300
+    leetcode: https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/
+    lessons:
+    - T3
+  - id: copy-list-with-random-pointer
+    title: Copy List with Random Pointer
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/copy-list-with-random-pointer?list=am-300
+    leetcode: https://leetcode.com/problems/copy-list-with-random-pointer/
+    lessons:
+    - T3
+  - id: merge-two-sorted-lists
+    title: Merge Two Sorted Lists
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/merge-two-sorted-lists?list=am-300
+    leetcode: https://leetcode.com/problems/merge-two-sorted-lists/
+    lessons:
+    - T3
+  - id: intersection-of-two-linked-lists
+    title: Intersection of Two Linked Lists
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/intersection-of-two-linked-lists?list=am-300
+    leetcode: https://leetcode.com/problems/intersection-of-two-linked-lists/
+    lessons:
+    - T3
+  - id: add-two-numbers
+    title: Add Two Numbers
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/add-two-numbers?list=am-300
+    leetcode: https://leetcode.com/problems/add-two-numbers/
+    lessons:
+    - T3
+  - id: middle-of-the-linked-list
+    title: Middle of the Linked List
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/middle-of-the-linked-list?list=am-300
+    leetcode: https://leetcode.com/problems/middle-of-the-linked-list/
+    question: middle-of-the-linked-list
+    lessons:
+    - H1
+  - id: happy-number
+    title: Happy Number
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/happy-number?list=am-300
+    leetcode: https://leetcode.com/problems/happy-number/
+    lessons:
+    - T3
+  - id: linked-list-cycle-ii
+    title: Linked List Cycle II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/linked-list-cycle-ii?list=am-300
+    leetcode: https://leetcode.com/problems/linked-list-cycle-ii/
+    question: linked-list-cycle-ii
+    lessons:
+    - T3
+  - id: remove-nth-node-from-end-of-list
+    title: Remove Nth Node From End of List
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/remove-nth-node-from-end-of-list?list=am-300
+    leetcode: https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+    lessons:
+    - T3
+  - id: reverse-linked-list
+    title: Reverse Linked List
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/reverse-linked-list?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-linked-list/
+    lessons:
+    - T3
+  - id: palindrome-linked-list
+    title: Palindrome Linked List
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/palindrome-linked-list?list=am-300
+    leetcode: https://leetcode.com/problems/palindrome-linked-list/
+    lessons:
+    - T3
+  - id: reverse-linked-list-ii
+    title: Reverse Linked List II
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/reverse-linked-list-ii?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-linked-list-ii/
+    question: reverse-linked-list-ii
+    lessons:
+    - T3
+  - id: reverse-nodes-in-k-group
+    title: Reverse Nodes in k-Group
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/reverse-nodes-in-k-group?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-nodes-in-k-group/
+    question: reverse-nodes-in-k-group
+    lessons:
+    - T3
+- id: stacks
+  title: Stacks
+  items:
+  - id: valid-parentheses
+    title: Valid Parentheses
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/valid-parentheses?list=am-300
+    leetcode: https://leetcode.com/problems/valid-parentheses/
+    question: valid-parentheses
+    lessons:
+    - T2
+  - id: minimum-add-to-make-parentheses-valid
+    title: Minimum Add to Make Parentheses Valid
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/minimum-add-to-make-parentheses-valid?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
+    lessons:
+    - T2
+  - id: longest-valid-parentheses
+    title: Longest Valid Parentheses
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-valid-parentheses?list=am-300
+    leetcode: https://leetcode.com/problems/longest-valid-parentheses/
+    lessons:
+    - T2
+  - id: remove-all-adjacent-duplicates-in-string
+    title: Remove All Adjacent Duplicates In String
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/remove-all-adjacent-duplicates-in-string?list=am-300
+    leetcode: https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/
+    lessons:
+    - T2
+  - id: removing-stars-from-a-string
+    title: Removing Stars From a String
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/removing-stars-from-a-string?list=am-300
+    leetcode: https://leetcode.com/problems/removing-stars-from-a-string/
+    lessons:
+    - T2
+  - id: decode-string
+    title: Decode String
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/decode-string?list=am-300
+    leetcode: https://leetcode.com/problems/decode-string/
+    lessons:
+    - T2
+  - id: evaluate-reverse-polish-notation
+    title: Evaluate Reverse Polish Notation
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/evaluate-reverse-polish-notation?list=am-300
+    leetcode: https://leetcode.com/problems/evaluate-reverse-polish-notation/
+    lessons:
+    - T2
+  - id: basic-calculator-ii
+    title: Basic Calculator II
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/basic-calculator-ii?list=am-300
+    leetcode: https://leetcode.com/problems/basic-calculator-ii/
+    question: basic-calculator-ii
+    lessons:
+    - T2
+  - id: min-stack
+    title: Min Stack
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/min-stack?list=am-300
+    leetcode: https://leetcode.com/problems/min-stack/
+    question: min-stack
+    lessons:
+    - T2
+  - id: next-greater-element-i
+    title: Next Greater Element I
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/next-greater-element-i?list=am-300
+    leetcode: https://leetcode.com/problems/next-greater-element-i/
+    lessons:
+    - T2
+  - id: daily-temperatures
+    title: Daily Temperatures
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/daily-temperatures?list=am-300
+    leetcode: https://leetcode.com/problems/daily-temperatures/
+    lessons:
+    - T2
+  - id: online-stock-span
+    title: Online Stock Span
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/online-stock-span?list=am-300
+    leetcode: https://leetcode.com/problems/online-stock-span/
+    lessons:
+    - T2
+  - id: remove-duplicate-letters
+    title: Remove Duplicate Letters
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/remove-duplicate-letters?list=am-300
+    leetcode: https://leetcode.com/problems/remove-duplicate-letters/
+    lessons:
+    - T2
+  - id: 132-pattern
+    title: 132 Pattern
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/132-pattern?list=am-300
+    leetcode: https://leetcode.com/problems/132-pattern/
+    lessons:
+    - T2
+  - id: largest-rectangle-in-histogram
+    title: Largest Rectangle in Histogram
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/largest-rectangle-in-histogram?list=am-300
+    leetcode: https://leetcode.com/problems/largest-rectangle-in-histogram/
+    lessons:
+    - T2
+  - id: number-of-visible-people-in-a-queue
+    title: Number of Visible People in a Queue
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/number-of-visible-people-in-a-queue?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-visible-people-in-a-queue/
+    lessons:
+    - T2
+- id: queues
+  title: Queues
+  items:
+  - id: number-of-recent-calls
+    title: Number of Recent Calls
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/number-of-recent-calls?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-recent-calls/
+  - id: time-needed-to-buy-tickets
+    title: Time Needed to Buy Tickets
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/time-needed-to-buy-tickets?list=am-300
+    leetcode: https://leetcode.com/problems/time-needed-to-buy-tickets/
+  - id: reveal-cards-in-increasing-order
+    title: Reveal Cards In Increasing Order
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/reveal-cards-in-increasing-order?list=am-300
+    leetcode: https://leetcode.com/problems/reveal-cards-in-increasing-order/
+  - id: longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
+    title: Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit?list=am-300
+    leetcode: https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/
+  - id: sliding-window-maximum
+    title: Sliding Window Maximum
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/sliding-window-maximum?list=am-300
+    leetcode: https://leetcode.com/problems/sliding-window-maximum/
+    question: sliding-window-maximum
+  - id: max-value-of-equation
+    title: Max Value of Equation
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/max-value-of-equation?list=am-300
+    leetcode: https://leetcode.com/problems/max-value-of-equation/
+- id: backtracking
+  title: Backtracking
+  items:
+  - id: powx-n
+    title: Pow(x, n)
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/powx-n?list=am-300
+    leetcode: https://leetcode.com/problems/powx-n/
+    lessons:
+    - T5
+  - id: subsets
+    title: Subsets
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/subsets?list=am-300
+    leetcode: https://leetcode.com/problems/subsets/
+    lessons:
+    - T5
+  - id: combination-sum
+    title: Combination Sum
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/combination-sum?list=am-300
+    leetcode: https://leetcode.com/problems/combination-sum/
+    lessons:
+    - T5
+  - id: combination-sum-ii
+    title: Combination Sum II
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/combination-sum-ii?list=am-300
+    leetcode: https://leetcode.com/problems/combination-sum-ii/
+    lessons:
+    - T5
+  - id: permutations
+    title: Permutations
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/permutations?list=am-300
+    leetcode: https://leetcode.com/problems/permutations/
+    lessons:
+    - T5
+  - id: letter-combinations-of-a-phone-number
+    title: Letter Combinations of a Phone Number
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/letter-combinations-of-a-phone-number?list=am-300
+    leetcode: https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+    question: letter-combinations-of-a-phone-number
+    lessons:
+    - T5
+  - id: generate-parentheses
+    title: Generate Parentheses
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/generate-parentheses?list=am-300
+    leetcode: https://leetcode.com/problems/generate-parentheses/
+    question: generate-parentheses
+    lessons:
+    - T5
+  - id: palindrome-partitioning
+    title: Palindrome Partitioning
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/palindrome-partitioning?list=am-300
+    leetcode: https://leetcode.com/problems/palindrome-partitioning/
+    lessons:
+    - T5
+  - id: n-queens
+    title: N-Queens
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/n-queens?list=am-300
+    leetcode: https://leetcode.com/problems/n-queens/
+    lessons:
+    - T5
+- id: divide-and-conquer
+  title: Divide and Conquer
+  items:
+  - id: sort-list
+    title: Sort List
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/sort-list?list=am-300
+    leetcode: https://leetcode.com/problems/sort-list/
+  - id: kth-largest-element-in-an-array
+    title: Kth Largest Element in an Array
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/kth-largest-element-in-an-array?list=am-300
+    leetcode: https://leetcode.com/problems/kth-largest-element-in-an-array/
+  - id: reverse-pairs
+    title: Reverse Pairs
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/reverse-pairs?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-pairs/
+- id: binary-tree
+  title: Binary Tree
+  items:
+  - id: binary-tree-preorder-traversal
+    title: Binary Tree Preorder Traversal
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-preorder-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-preorder-traversal/
+    lessons:
+    - T4
+  - id: binary-tree-inorder-traversal
+    title: Binary Tree Inorder Traversal
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-inorder-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-inorder-traversal/
+    lessons:
+    - T4
+  - id: binary-tree-postorder-traversal
+    title: Binary Tree Postorder Traversal
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-postorder-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-postorder-traversal/
+    lessons:
+    - T4
+  - id: same-tree
+    title: Same Tree
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/same-tree?list=am-300
+    leetcode: https://leetcode.com/problems/same-tree/
+    lessons:
+    - T4
+  - id: symmetric-tree
+    title: Symmetric Tree
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/symmetric-tree?list=am-300
+    leetcode: https://leetcode.com/problems/symmetric-tree/
+    lessons:
+    - T4
+  - id: binary-tree-paths
+    title: Binary Tree Paths
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-paths?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-paths/
+    lessons:
+    - T4
+  - id: maximum-difference-between-node-and-ancestor
+    title: Maximum Difference Between Node and Ancestor
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-difference-between-node-and-ancestor?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/
+    lessons:
+    - T4
+  - id: path-sum-iii
+    title: Path Sum III
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/path-sum-iii?list=am-300
+    leetcode: https://leetcode.com/problems/path-sum-iii/
+    lessons:
+    - T4
+  - id: invert-binary-tree
+    title: Invert Binary Tree
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/invert-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/invert-binary-tree/
+    question: invert-binary-tree
+    lessons:
+    - H1
+  - id: diameter-of-binary-tree
+    title: Diameter of Binary Tree
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/diameter-of-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/diameter-of-binary-tree/
+    lessons:
+    - T4
+  - id: count-complete-tree-nodes
+    title: Count Complete Tree Nodes
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/count-complete-tree-nodes?list=am-300
+    leetcode: https://leetcode.com/problems/count-complete-tree-nodes/
+    lessons:
+    - T4
+  - id: distribute-coins-in-binary-tree
+    title: Distribute Coins in Binary Tree
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/distribute-coins-in-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/distribute-coins-in-binary-tree/
+    lessons:
+    - T4
+  - id: find-duplicate-subtrees
+    title: Find Duplicate Subtrees
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/find-duplicate-subtrees?list=am-300
+    leetcode: https://leetcode.com/problems/find-duplicate-subtrees/
+    lessons:
+    - T4
+  - id: delete-nodes-and-return-forest
+    title: Delete Nodes And Return Forest
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/delete-nodes-and-return-forest?list=am-300
+    leetcode: https://leetcode.com/problems/delete-nodes-and-return-forest/
+    lessons:
+    - T4
+  - id: flatten-binary-tree-to-linked-list
+    title: Flatten Binary Tree to Linked List
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/flatten-binary-tree-to-linked-list?list=am-300
+    leetcode: https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
+    lessons:
+    - T4
+  - id: binary-tree-maximum-path-sum
+    title: Binary Tree Maximum Path Sum
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-maximum-path-sum?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-maximum-path-sum/
+    question: binary-tree-maximum-path-sum
+    lessons:
+    - T4
+  - id: binary-tree-level-order-traversal
+    title: Binary Tree Level Order Traversal
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-level-order-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-level-order-traversal/
+    lessons:
+    - T4
+  - id: binary-tree-right-side-view
+    title: Binary Tree Right Side View
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-right-side-view?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-right-side-view/
+    lessons:
+    - T4
+  - id: binary-tree-zigzag-level-order-traversal
+    title: Binary Tree Zigzag Level Order Traversal
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-zigzag-level-order-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+    question: binary-tree-zigzag-level-order-traversal
+    lessons:
+    - T4
+  - id: populating-next-right-pointers-in-each-node-ii
+    title: Populating Next Right Pointers in Each Node II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/populating-next-right-pointers-in-each-node-ii?list=am-300
+    leetcode: https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/
+    lessons:
+    - T4
+  - id: maximum-width-of-binary-tree
+    title: Maximum Width of Binary Tree
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-width-of-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-width-of-binary-tree/
+    question: maximum-width-of-binary-tree
+    lessons:
+    - C4
+    - H1
+  - id: lowest-common-ancestor-of-a-binary-tree
+    title: Lowest Common Ancestor of a Binary Tree
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/lowest-common-ancestor-of-a-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+    lessons:
+    - T4
+  - id: all-nodes-distance-k-in-binary-tree
+    title: All Nodes Distance K in Binary Tree
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/all-nodes-distance-k-in-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/
+    lessons:
+    - T4
+  - id: construct-binary-tree-from-preorder-and-inorder-traversal
+    title: Construct Binary Tree from Preorder and Inorder Traversal
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/construct-binary-tree-from-preorder-and-inorder-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+    lessons:
+    - T4
+  - id: construct-binary-tree-from-inorder-and-postorder-traversal
+    title: Construct Binary Tree from Inorder and Postorder Traversal
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/construct-binary-tree-from-inorder-and-postorder-traversal?list=am-300
+    leetcode: https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/
+    lessons:
+    - T4
+  - id: maximum-binary-tree
+    title: Maximum Binary Tree
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-binary-tree/
+    lessons:
+    - T4
+  - id: construct-quad-tree
+    title: Construct Quad Tree
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/construct-quad-tree?list=am-300
+    leetcode: https://leetcode.com/problems/construct-quad-tree/
+    lessons:
+    - T4
+  - id: serialize-and-deserialize-binary-tree
+    title: Serialize and Deserialize Binary Tree
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/serialize-and-deserialize-binary-tree?list=am-300
+    leetcode: https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+    lessons:
+    - T4
+  - id: trim-a-binary-search-tree
+    title: Trim a Binary Search Tree
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/trim-a-binary-search-tree?list=am-300
+    leetcode: https://leetcode.com/problems/trim-a-binary-search-tree/
+    lessons:
+    - T4
+  - id: minimum-distance-between-bst-nodes
+    title: Minimum Distance Between BST Nodes
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/minimum-distance-between-bst-nodes?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-distance-between-bst-nodes/
+    lessons:
+    - T4
+  - id: minimum-absolute-difference-in-bst
+    title: Minimum Absolute Difference in BST
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/minimum-absolute-difference-in-bst?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-absolute-difference-in-bst/
+    lessons:
+    - T4
+  - id: validate-binary-search-tree
+    title: Validate Binary Search Tree
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/validate-binary-search-tree?list=am-300
+    leetcode: https://leetcode.com/problems/validate-binary-search-tree/
+    lessons:
+    - T4
+  - id: kth-smallest-element-in-a-bst
+    title: Kth Smallest Element in a BST
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/kth-smallest-element-in-a-bst?list=am-300
+    leetcode: https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+    question: kth-smallest-element-in-a-bst
+    lessons:
+    - T4
+  - id: binary-search-tree-iterator
+    title: Binary Search Tree Iterator
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-search-tree-iterator?list=am-300
+    leetcode: https://leetcode.com/problems/binary-search-tree-iterator/
+    lessons:
+    - T4
+  - id: convert-sorted-array-to-binary-search-tree
+    title: Convert Sorted Array to Binary Search Tree
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/convert-sorted-array-to-binary-search-tree?list=am-300
+    leetcode: https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
+    lessons:
+    - T4
+  - id: convert-sorted-list-to-binary-search-tree
+    title: Convert Sorted List to Binary Search Tree
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/convert-sorted-list-to-binary-search-tree?list=am-300
+    leetcode: https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/
+    lessons:
+    - T4
+  - id: my-calendar-i
+    title: My Calendar I
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/my-calendar-i?list=am-300
+    leetcode: https://leetcode.com/problems/my-calendar-i/
+    lessons:
+    - T4
+  - id: my-calendar-ii
+    title: My Calendar II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/my-calendar-ii?list=am-300
+    leetcode: https://leetcode.com/problems/my-calendar-ii/
+    lessons:
+    - T4
+  - id: stock-price-fluctuation
+    title: Stock Price Fluctuation
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/stock-price-fluctuation?list=am-300
+    leetcode: https://leetcode.com/problems/stock-price-fluctuation/
+    lessons:
+    - T4
+- id: tries
+  title: Tries
+  items:
+  - id: implement-trie-prefix-tree
+    title: Implement Trie (Prefix Tree)
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/implement-trie-prefix-tree?list=am-300
+    leetcode: https://leetcode.com/problems/implement-trie-prefix-tree/
+    lessons:
+    - T5
+  - id: design-add-and-search-words-data-structure
+    title: Design Add and Search Words Data Structure
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/design-add-and-search-words-data-structure?list=am-300
+    leetcode: https://leetcode.com/problems/design-add-and-search-words-data-structure/
+    lessons:
+    - T5
+  - id: search-suggestions-system
+    title: Search Suggestions System
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/search-suggestions-system?list=am-300
+    leetcode: https://leetcode.com/problems/search-suggestions-system/
+    question: search-suggestions-system
+    lessons:
+    - T5
+  - id: longest-word-in-dictionary
+    title: Longest Word in Dictionary
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/longest-word-in-dictionary?list=am-300
+    leetcode: https://leetcode.com/problems/longest-word-in-dictionary/
+    lessons:
+    - T5
+  - id: maximum-xor-of-two-numbers-in-an-array
+    title: Maximum XOR of Two Numbers in an Array
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-xor-of-two-numbers-in-an-array?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/
+    lessons:
+    - T5
+  - id: word-search-ii
+    title: Word Search II
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/word-search-ii?list=am-300
+    leetcode: https://leetcode.com/problems/word-search-ii/
+    lessons:
+    - T5
+- id: heaps-and-priority-queues
+  title: Heaps and Priority Queues
+  items:
+  - id: kth-largest-element-in-a-stream
+    title: Kth Largest Element in a Stream
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/kth-largest-element-in-a-stream?list=am-300
+    leetcode: https://leetcode.com/problems/kth-largest-element-in-a-stream/
+    lessons:
+    - T3
+  - id: top-k-frequent-elements
+    title: Top K Frequent Elements
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/top-k-frequent-elements?list=am-300
+    leetcode: https://leetcode.com/problems/top-k-frequent-elements/
+    question: top-k-frequent-elements
+    lessons:
+    - T3
+  - id: top-k-frequent-words
+    title: Top K Frequent Words
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/top-k-frequent-words?list=am-300
+    leetcode: https://leetcode.com/problems/top-k-frequent-words/
+    question: top-k-frequent-words
+    lessons:
+    - T3
+  - id: k-closest-points-to-origin
+    title: K Closest Points to Origin
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/k-closest-points-to-origin?list=am-300
+    leetcode: https://leetcode.com/problems/k-closest-points-to-origin/
+    lessons:
+    - T3
+  - id: find-median-from-data-stream
+    title: Find Median from Data Stream
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/find-median-from-data-stream?list=am-300
+    leetcode: https://leetcode.com/problems/find-median-from-data-stream/
+    question: find-median-from-data-stream
+    lessons:
+    - T3
+  - id: sliding-window-median
+    title: Sliding Window Median
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/sliding-window-median?list=am-300
+    leetcode: https://leetcode.com/problems/sliding-window-median/
+    question: sliding-window-median
+    lessons:
+    - T3
+  - id: ipo
+    title: IPO
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/ipo?list=am-300
+    leetcode: https://leetcode.com/problems/ipo/
+    lessons:
+    - T3
+  - id: kth-smallest-element-in-a-sorted-matrix
+    title: Kth Smallest Element in a Sorted Matrix
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/kth-smallest-element-in-a-sorted-matrix?list=am-300
+    leetcode: https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/
+    lessons:
+    - T3
+  - id: find-k-pairs-with-smallest-sums
+    title: Find K Pairs with Smallest Sums
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/find-k-pairs-with-smallest-sums?list=am-300
+    leetcode: https://leetcode.com/problems/find-k-pairs-with-smallest-sums/
+    lessons:
+    - T3
+  - id: merge-k-sorted-lists
+    title: Merge k Sorted Lists
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/merge-k-sorted-lists?list=am-300
+    leetcode: https://leetcode.com/problems/merge-k-sorted-lists/
+    question: merge-k-sorted-lists
+    lessons:
+    - T3
+  - id: smallest-range-covering-elements-from-k-lists
+    title: Smallest Range Covering Elements from K Lists
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/smallest-range-covering-elements-from-k-lists?list=am-300
+    leetcode: https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/
+    question: smallest-range-covering-elements-from-k-lists
+    lessons:
+    - T3
+  - id: task-scheduler
+    title: Task Scheduler
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/task-scheduler?list=am-300
+    leetcode: https://leetcode.com/problems/task-scheduler/
+    lessons:
+    - T3
+  - id: reorganize-string
+    title: Reorganize String
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/reorganize-string?list=am-300
+    leetcode: https://leetcode.com/problems/reorganize-string/
+    lessons:
+    - T3
+  - id: single-threaded-cpu
+    title: Single-Threaded CPU
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/single-threaded-cpu?list=am-300
+    leetcode: https://leetcode.com/problems/single-threaded-cpu/
+    question: single-threaded-cpu
+    lessons:
+    - T3
+  - id: process-tasks-using-servers
+    title: Process Tasks Using Servers
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/process-tasks-using-servers?list=am-300
+    leetcode: https://leetcode.com/problems/process-tasks-using-servers/
+    lessons:
+    - T3
+  - id: furthest-building-you-can-reach
+    title: Furthest Building You Can Reach
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/furthest-building-you-can-reach?list=am-300
+    leetcode: https://leetcode.com/problems/furthest-building-you-can-reach/
+    lessons:
+    - T3
+  - id: minimum-cost-to-hire-k-workers
+    title: Minimum Cost to Hire K Workers
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/minimum-cost-to-hire-k-workers?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-cost-to-hire-k-workers/
+    lessons:
+    - T3
+- id: intervals
+  title: Intervals
+  items:
+  - id: merge-intervals
+    title: Merge Intervals
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/merge-intervals?list=am-300
+    leetcode: https://leetcode.com/problems/merge-intervals/
+    question: merge-intervals
+    lessons:
+    - T3
+  - id: insert-interval
+    title: Insert Interval
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/insert-interval?list=am-300
+    leetcode: https://leetcode.com/problems/insert-interval/
+    lessons:
+    - T3
+  - id: non-overlapping-intervals
+    title: Non-overlapping Intervals
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/non-overlapping-intervals?list=am-300
+    leetcode: https://leetcode.com/problems/non-overlapping-intervals/
+    lessons:
+    - T3
+  - id: minimum-number-of-arrows-to-burst-balloons
+    title: Minimum Number of Arrows to Burst Balloons
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/minimum-number-of-arrows-to-burst-balloons?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
+    lessons:
+    - T3
+  - id: maximum-number-of-events-that-can-be-attended
+    title: Maximum Number of Events That Can Be Attended
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-number-of-events-that-can-be-attended?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/
+    lessons:
+    - T3
+- id: greedy
+  title: Greedy
+  items:
+  - id: jump-game-ii
+    title: Jump Game II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/jump-game-ii?list=am-300
+    leetcode: https://leetcode.com/problems/jump-game-ii/
+    lessons:
+    - T6
+  - id: gas-station
+    title: Gas Station
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/gas-station?list=am-300
+    leetcode: https://leetcode.com/problems/gas-station/
+    lessons:
+    - T6
+  - id: split-array-into-consecutive-subsequences
+    title: Split Array into Consecutive Subsequences
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/split-array-into-consecutive-subsequences?list=am-300
+    leetcode: https://leetcode.com/problems/split-array-into-consecutive-subsequences/
+    lessons:
+    - T6
+  - id: candy
+    title: Candy
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/candy?list=am-300
+    leetcode: https://leetcode.com/problems/candy/
+    lessons:
+    - T6
+  - id: minimum-number-of-refueling-stops
+    title: Minimum Number of Refueling Stops
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/minimum-number-of-refueling-stops?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-number-of-refueling-stops/
+    lessons:
+    - T6
+- id: data-structure-design
+  title: Data Structure Design
+  items:
+  - id: time-based-key-value-store
+    title: Time Based Key-Value Store
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/time-based-key-value-store?list=am-300
+    leetcode: https://leetcode.com/problems/time-based-key-value-store/
+  - id: snapshot-array
+    title: Snapshot Array
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/snapshot-array?list=am-300
+    leetcode: https://leetcode.com/problems/snapshot-array/
+  - id: insert-delete-getrandom-o1
+    title: Insert Delete GetRandom O(1)
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/insert-delete-getrandom-o1?list=am-300
+    leetcode: https://leetcode.com/problems/insert-delete-getrandom-o1/
+    question: insert-delete-getrandom-o1
+  - id: design-browser-history
+    title: Design Browser History
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/design-browser-history?list=am-300
+    leetcode: https://leetcode.com/problems/design-browser-history/
+  - id: lru-cache
+    title: LRU Cache
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/lru-cache?list=am-300
+    leetcode: https://leetcode.com/problems/lru-cache/
+    question: lru-cache
+  - id: maximum-frequency-stack
+    title: Maximum Frequency Stack
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/maximum-frequency-stack?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-frequency-stack/
+  - id: design-twitter
+    title: Design Twitter
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/design-twitter?list=am-300
+    leetcode: https://leetcode.com/problems/design-twitter/
+  - id: design-a-food-rating-system
+    title: Design a Food Rating System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/design-a-food-rating-system?list=am-300
+    leetcode: https://leetcode.com/problems/design-a-food-rating-system/
+- id: graphs-i-traversal
+  title: 'Graphs I: Traversal'
+  items:
+  - id: number-of-islands
+    title: Number of Islands
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/number-of-islands?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-islands/
+    question: number-of-islands
+    lessons:
+    - T4
+  - id: surrounded-regions
+    title: Surrounded Regions
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/surrounded-regions?list=am-300
+    leetcode: https://leetcode.com/problems/surrounded-regions/
+    lessons:
+    - T4
+  - id: pacific-atlantic-water-flow
+    title: Pacific Atlantic Water Flow
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/pacific-atlantic-water-flow?list=am-300
+    leetcode: https://leetcode.com/problems/pacific-atlantic-water-flow/
+    question: pacific-atlantic-water-flow
+    lessons:
+    - T4
+  - id: making-a-large-island
+    title: Making A Large Island
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/making-a-large-island?list=am-300
+    leetcode: https://leetcode.com/problems/making-a-large-island/
+    lessons:
+    - T4
+  - id: clone-graph
+    title: Clone Graph
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/clone-graph?list=am-300
+    leetcode: https://leetcode.com/problems/clone-graph/
+    lessons:
+    - T4
+  - id: all-paths-from-source-to-target
+    title: All Paths From Source to Target
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/all-paths-from-source-to-target?list=am-300
+    leetcode: https://leetcode.com/problems/all-paths-from-source-to-target/
+    lessons:
+    - T4
+  - id: employee-importance
+    title: Employee Importance
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/employee-importance?list=am-300
+    leetcode: https://leetcode.com/problems/employee-importance/
+    lessons:
+    - T4
+  - id: time-needed-to-inform-all-employees
+    title: Time Needed to Inform All Employees
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/time-needed-to-inform-all-employees?list=am-300
+    leetcode: https://leetcode.com/problems/time-needed-to-inform-all-employees/
+    lessons:
+    - T4
+  - id: rotting-oranges
+    title: Rotting Oranges
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/rotting-oranges?list=am-300
+    leetcode: https://leetcode.com/problems/rotting-oranges/
+    question: rotting-oranges
+    lessons:
+    - T4
+  - id: 01-matrix
+    title: 01 Matrix
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/01-matrix?list=am-300
+    leetcode: https://leetcode.com/problems/01-matrix/
+    lessons:
+    - T4
+  - id: open-the-lock
+    title: Open the Lock
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/open-the-lock?list=am-300
+    leetcode: https://leetcode.com/problems/open-the-lock/
+    lessons:
+    - T4
+  - id: word-ladder
+    title: Word Ladder
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/word-ladder?list=am-300
+    leetcode: https://leetcode.com/problems/word-ladder/
+    question: word-ladder
+    lessons:
+    - T4
+  - id: bus-routes
+    title: Bus Routes
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/bus-routes?list=am-300
+    leetcode: https://leetcode.com/problems/bus-routes/
+    lessons:
+    - T4
+  - id: shortest-path-in-a-grid-with-obstacles-elimination
+    title: Shortest Path in a Grid with Obstacles Elimination
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/shortest-path-in-a-grid-with-obstacles-elimination?list=am-300
+    leetcode: https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/
+    lessons:
+    - T4
+  - id: is-graph-bipartite
+    title: Is Graph Bipartite?
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/is-graph-bipartite?list=am-300
+    leetcode: https://leetcode.com/problems/is-graph-bipartite/
+    question: is-graph-bipartite
+    lessons:
+    - T4
+- id: graphs-ii-paths-and-connectivity
+  title: 'Graphs II: Paths and Connectivity'
+  items:
+  - id: course-schedule-ii
+    title: Course Schedule II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/course-schedule-ii?list=am-300
+    leetcode: https://leetcode.com/problems/course-schedule-ii/
+    question: course-schedule-ii
+    lessons:
+    - T4
+  - id: find-eventual-safe-states
+    title: Find Eventual Safe States
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/find-eventual-safe-states?list=am-300
+    leetcode: https://leetcode.com/problems/find-eventual-safe-states/
+    lessons:
+    - T4
+  - id: minimum-height-trees
+    title: Minimum Height Trees
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/minimum-height-trees?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-height-trees/
+    lessons:
+    - T4
+  - id: sort-items-by-groups-respecting-dependencies
+    title: Sort Items by Groups Respecting Dependencies
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/sort-items-by-groups-respecting-dependencies?list=am-300
+    leetcode: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
+    lessons:
+    - T4
+  - id: number-of-provinces
+    title: Number of Provinces
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/number-of-provinces?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-provinces/
+    lessons:
+    - T4
+  - id: redundant-connection
+    title: Redundant Connection
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/redundant-connection?list=am-300
+    leetcode: https://leetcode.com/problems/redundant-connection/
+    lessons:
+    - T4
+  - id: accounts-merge
+    title: Accounts Merge
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/accounts-merge?list=am-300
+    leetcode: https://leetcode.com/problems/accounts-merge/
+    lessons:
+    - T4
+  - id: minimize-malware-spread
+    title: Minimize Malware Spread
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/minimize-malware-spread?list=am-300
+    leetcode: https://leetcode.com/problems/minimize-malware-spread/
+    lessons:
+    - T4
+  - id: network-delay-time
+    title: Network Delay Time
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/network-delay-time?list=am-300
+    leetcode: https://leetcode.com/problems/network-delay-time/
+    lessons:
+    - T4
+  - id: cheapest-flights-within-k-stops
+    title: Cheapest Flights Within K Stops
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/cheapest-flights-within-k-stops?list=am-300
+    leetcode: https://leetcode.com/problems/cheapest-flights-within-k-stops/
+    question: cheapest-flights-within-k-stops
+    lessons:
+    - T4
+  - id: path-with-maximum-probability
+    title: Path with Maximum Probability
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/path-with-maximum-probability?list=am-300
+    leetcode: https://leetcode.com/problems/path-with-maximum-probability/
+    lessons:
+    - T4
+  - id: path-with-minimum-effort
+    title: Path With Minimum Effort
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/path-with-minimum-effort?list=am-300
+    leetcode: https://leetcode.com/problems/path-with-minimum-effort/
+    lessons:
+    - T4
+  - id: swim-in-rising-water
+    title: Swim in Rising Water
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/swim-in-rising-water?list=am-300
+    leetcode: https://leetcode.com/problems/swim-in-rising-water/
+    question: swim-in-rising-water
+    lessons:
+    - T4
+  - id: min-cost-to-connect-all-points
+    title: Min Cost to Connect All Points
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/min-cost-to-connect-all-points?list=am-300
+    leetcode: https://leetcode.com/problems/min-cost-to-connect-all-points/
+    lessons:
+    - T4
+- id: graphs-iii-advanced
+  title: 'Graphs III: Advanced'
+  items:
+  - id: reconstruct-itinerary
+    title: Reconstruct Itinerary
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/reconstruct-itinerary?list=am-300
+    leetcode: https://leetcode.com/problems/reconstruct-itinerary/
+    lessons:
+    - T4
+  - id: cracking-the-safe
+    title: Cracking the Safe
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/cracking-the-safe?list=am-300
+    leetcode: https://leetcode.com/problems/cracking-the-safe/
+    lessons:
+    - T4
+- id: dp-foundations-and-1-d-dp
+  title: DP Foundations and 1-D DP
+  items:
+  - id: climbing-stairs
+    title: Climbing Stairs
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/climbing-stairs?list=am-300
+    leetcode: https://leetcode.com/problems/climbing-stairs/
+    lessons:
+    - T6
+  - id: min-cost-climbing-stairs
+    title: Min Cost Climbing Stairs
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/practice/dsa/min-cost-climbing-stairs?list=am-300
+    leetcode: https://leetcode.com/problems/min-cost-climbing-stairs/
+    lessons:
+    - T6
+  - id: house-robber
+    title: House Robber
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/house-robber?list=am-300
+    leetcode: https://leetcode.com/problems/house-robber/
+    lessons:
+    - T6
+  - id: house-robber-ii
+    title: House Robber II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/house-robber-ii?list=am-300
+    leetcode: https://leetcode.com/problems/house-robber-ii/
+    lessons:
+    - T6
+  - id: decode-ways
+    title: Decode Ways
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/decode-ways?list=am-300
+    leetcode: https://leetcode.com/problems/decode-ways/
+    question: decode-ways
+    lessons:
+    - T6
+  - id: jump-game-vi
+    title: Jump Game VI
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/jump-game-vi?list=am-300
+    leetcode: https://leetcode.com/problems/jump-game-vi/
+    lessons:
+    - T6
+- id: knapsack
+  title: Knapsack
+  items:
+  - id: partition-equal-subset-sum
+    title: Partition Equal Subset Sum
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/partition-equal-subset-sum?list=am-300
+    leetcode: https://leetcode.com/problems/partition-equal-subset-sum/
+    question: partition-equal-subset-sum
+    lessons:
+    - T6
+  - id: target-sum
+    title: Target Sum
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/target-sum?list=am-300
+    leetcode: https://leetcode.com/problems/target-sum/
+    lessons:
+    - T6
+  - id: last-stone-weight-ii
+    title: Last Stone Weight II
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/last-stone-weight-ii?list=am-300
+    leetcode: https://leetcode.com/problems/last-stone-weight-ii/
+    lessons:
+    - T6
+  - id: coin-change
+    title: Coin Change
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/coin-change?list=am-300
+    leetcode: https://leetcode.com/problems/coin-change/
+    lessons:
+    - T6
+  - id: coin-change-ii
+    title: Coin Change II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/coin-change-ii?list=am-300
+    leetcode: https://leetcode.com/problems/coin-change-ii/
+    lessons:
+    - T6
+  - id: perfect-squares
+    title: Perfect Squares
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/perfect-squares?list=am-300
+    leetcode: https://leetcode.com/problems/perfect-squares/
+    lessons:
+    - T6
+- id: state-machine-dp
+  title: State Machine DP
+  items:
+  - id: best-time-to-buy-and-sell-stock-with-cooldown
+    title: Best Time to Buy and Sell Stock with Cooldown
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/best-time-to-buy-and-sell-stock-with-cooldown?list=am-300
+    leetcode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
+    lessons:
+    - T6
+  - id: best-time-to-buy-and-sell-stock-iii
+    title: Best Time to Buy and Sell Stock III
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/best-time-to-buy-and-sell-stock-iii?list=am-300
+    leetcode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+    lessons:
+    - T6
+- id: longest-increasing-subsequence
+  title: Longest Increasing Subsequence
+  items:
+  - id: longest-increasing-subsequence
+    title: Longest Increasing Subsequence
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-increasing-subsequence?list=am-300
+    leetcode: https://leetcode.com/problems/longest-increasing-subsequence/
+    lessons:
+    - T6
+  - id: number-of-longest-increasing-subsequence
+    title: Number of Longest Increasing Subsequence
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/number-of-longest-increasing-subsequence?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-longest-increasing-subsequence/
+    lessons:
+    - T6
+  - id: russian-doll-envelopes
+    title: Russian Doll Envelopes
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/russian-doll-envelopes?list=am-300
+    leetcode: https://leetcode.com/problems/russian-doll-envelopes/
+    question: russian-doll-envelopes
+    lessons:
+    - T6
+- id: string-dp
+  title: String DP
+  items:
+  - id: longest-common-subsequence
+    title: Longest Common Subsequence
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-common-subsequence?list=am-300
+    leetcode: https://leetcode.com/problems/longest-common-subsequence/
+    lessons:
+    - T6
+  - id: edit-distance
+    title: Edit Distance
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/edit-distance?list=am-300
+    leetcode: https://leetcode.com/problems/edit-distance/
+    question: edit-distance
+    lessons:
+    - T6
+  - id: interleaving-string
+    title: Interleaving String
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/interleaving-string?list=am-300
+    leetcode: https://leetcode.com/problems/interleaving-string/
+    lessons:
+    - T6
+  - id: distinct-subsequences
+    title: Distinct Subsequences
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/distinct-subsequences?list=am-300
+    leetcode: https://leetcode.com/problems/distinct-subsequences/
+    lessons:
+    - T6
+  - id: word-break
+    title: Word Break
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/word-break?list=am-300
+    leetcode: https://leetcode.com/problems/word-break/
+    lessons:
+    - T6
+  - id: wildcard-matching
+    title: Wildcard Matching
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/wildcard-matching?list=am-300
+    leetcode: https://leetcode.com/problems/wildcard-matching/
+    lessons:
+    - T6
+- id: grid-dp
+  title: Grid DP
+  items:
+  - id: unique-paths-ii
+    title: Unique Paths II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/unique-paths-ii?list=am-300
+    leetcode: https://leetcode.com/problems/unique-paths-ii/
+    lessons:
+    - T6
+  - id: minimum-path-sum
+    title: Minimum Path Sum
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/minimum-path-sum?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-path-sum/
+    lessons:
+    - T6
+  - id: triangle
+    title: Triangle
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/triangle?list=am-300
+    leetcode: https://leetcode.com/problems/triangle/
+    lessons:
+    - T6
+  - id: count-square-submatrices-with-all-ones
+    title: Count Square Submatrices with All Ones
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/count-square-submatrices-with-all-ones?list=am-300
+    leetcode: https://leetcode.com/problems/count-square-submatrices-with-all-ones/
+    lessons:
+    - T6
+  - id: maximum-number-of-points-with-cost
+    title: Maximum Number of Points with Cost
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/maximum-number-of-points-with-cost?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-number-of-points-with-cost/
+    lessons:
+    - T6
+  - id: longest-increasing-path-in-a-matrix
+    title: Longest Increasing Path in a Matrix
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-increasing-path-in-a-matrix?list=am-300
+    leetcode: https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+    lessons:
+    - T6
+  - id: cherry-pickup
+    title: Cherry Pickup
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/cherry-pickup?list=am-300
+    leetcode: https://leetcode.com/problems/cherry-pickup/
+    lessons:
+    - T6
+- id: interval-and-partition-dp
+  title: Interval and Partition DP
+  items:
+  - id: longest-palindromic-subsequence
+    title: Longest Palindromic Subsequence
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/longest-palindromic-subsequence?list=am-300
+    leetcode: https://leetcode.com/problems/longest-palindromic-subsequence/
+    lessons:
+    - T6
+  - id: burst-balloons
+    title: Burst Balloons
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/burst-balloons?list=am-300
+    leetcode: https://leetcode.com/problems/burst-balloons/
+    lessons:
+    - T6
+  - id: palindrome-partitioning-ii
+    title: Palindrome Partitioning II
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/palindrome-partitioning-ii?list=am-300
+    leetcode: https://leetcode.com/problems/palindrome-partitioning-ii/
+    lessons:
+    - T6
+  - id: maximum-profit-in-job-scheduling
+    title: Maximum Profit in Job Scheduling
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/maximum-profit-in-job-scheduling?list=am-300
+    leetcode: https://leetcode.com/problems/maximum-profit-in-job-scheduling/
+    question: maximum-profit-in-job-scheduling
+    lessons:
+    - T6
+- id: advanced-dp
+  title: Advanced DP
+  items:
+  - id: house-robber-iii
+    title: House Robber III
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/house-robber-iii?list=am-300
+    leetcode: https://leetcode.com/problems/house-robber-iii/
+    lessons:
+    - T6
+  - id: unique-binary-search-trees-ii
+    title: Unique Binary Search Trees II
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/unique-binary-search-trees-ii?list=am-300
+    leetcode: https://leetcode.com/problems/unique-binary-search-trees-ii/
+    lessons:
+    - T6
+  - id: number-of-ways-to-arrive-at-destination
+    title: Number of Ways to Arrive at Destination
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/number-of-ways-to-arrive-at-destination?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/
+    lessons:
+    - T6
+  - id: binary-tree-cameras
+    title: Binary Tree Cameras
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/binary-tree-cameras?list=am-300
+    leetcode: https://leetcode.com/problems/binary-tree-cameras/
+    lessons:
+    - T6
+  - id: sum-of-distances-in-tree
+    title: Sum of Distances in Tree
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/sum-of-distances-in-tree?list=am-300
+    leetcode: https://leetcode.com/problems/sum-of-distances-in-tree/
+    lessons:
+    - T6
+  - id: minimum-number-of-work-sessions-to-finish-the-tasks
+    title: Minimum Number of Work Sessions to Finish the Tasks
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/minimum-number-of-work-sessions-to-finish-the-tasks?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-number-of-work-sessions-to-finish-the-tasks/
+    lessons:
+    - T6
+  - id: fair-distribution-of-cookies
+    title: Fair Distribution of Cookies
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/fair-distribution-of-cookies?list=am-300
+    leetcode: https://leetcode.com/problems/fair-distribution-of-cookies/
+    lessons:
+    - T6
+  - id: shortest-path-visiting-all-nodes
+    title: Shortest Path Visiting All Nodes
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/shortest-path-visiting-all-nodes?list=am-300
+    leetcode: https://leetcode.com/problems/shortest-path-visiting-all-nodes/
+    lessons:
+    - T6
+  - id: count-numbers-with-unique-digits
+    title: Count Numbers with Unique Digits
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/count-numbers-with-unique-digits?list=am-300
+    leetcode: https://leetcode.com/problems/count-numbers-with-unique-digits/
+    lessons:
+    - T6
+  - id: number-of-digit-one
+    title: Number of Digit One
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/number-of-digit-one?list=am-300
+    leetcode: https://leetcode.com/problems/number-of-digit-one/
+    lessons:
+    - T6
+  - id: numbers-at-most-n-given-digit-set
+    title: Numbers At Most N Given Digit Set
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/numbers-at-most-n-given-digit-set?list=am-300
+    leetcode: https://leetcode.com/problems/numbers-at-most-n-given-digit-set/
+    lessons:
+    - T6
+  - id: knight-probability-in-chessboard
+    title: Knight Probability in Chessboard
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/knight-probability-in-chessboard?list=am-300
+    leetcode: https://leetcode.com/problems/knight-probability-in-chessboard/
+    lessons:
+    - T6
+  - id: soup-servings
+    title: Soup Servings
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/soup-servings?list=am-300
+    leetcode: https://leetcode.com/problems/soup-servings/
+    lessons:
+    - T6
+  - id: new-21-game
+    title: New 21 Game
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/new-21-game?list=am-300
+    leetcode: https://leetcode.com/problems/new-21-game/
+    lessons:
+    - T6
+- id: math-and-geometry
+  title: Math and Geometry
+  items:
+  - id: palindrome-number
+    title: Palindrome Number
+    kind: problem
+    difficulty: easy
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/palindrome-number?list=am-300
+    leetcode: https://leetcode.com/problems/palindrome-number/
+  - id: reverse-integer
+    title: Reverse Integer
+    kind: problem
+    difficulty: medium
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/reverse-integer?list=am-300
+    leetcode: https://leetcode.com/problems/reverse-integer/
+  - id: factorial-trailing-zeroes
+    title: Factorial Trailing Zeroes
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/factorial-trailing-zeroes?list=am-300
+    leetcode: https://leetcode.com/problems/factorial-trailing-zeroes/
+  - id: valid-square
+    title: Valid Square
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/valid-square?list=am-300
+    leetcode: https://leetcode.com/problems/valid-square/
+  - id: minimum-area-rectangle-ii
+    title: Minimum Area Rectangle II
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/minimum-area-rectangle-ii?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-area-rectangle-ii/
+    question: minimum-area-rectangle-ii
+  - id: max-points-on-a-line
+    title: Max Points on a Line
+    kind: problem
+    difficulty: hard
+    in150: true
+    algomaster: https://algomaster.io/practice/dsa/max-points-on-a-line?list=am-300
+    leetcode: https://leetcode.com/problems/max-points-on-a-line/
+- id: string-matching
+  title: String Matching
+  items:
+  - id: repeated-string-match
+    title: Repeated String Match
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/repeated-string-match?list=am-300
+    leetcode: https://leetcode.com/problems/repeated-string-match/
+  - id: shortest-palindrome
+    title: Shortest Palindrome
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/shortest-palindrome?list=am-300
+    leetcode: https://leetcode.com/problems/shortest-palindrome/
+  - id: longest-duplicate-substring
+    title: Longest Duplicate Substring
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/longest-duplicate-substring?list=am-300
+    leetcode: https://leetcode.com/problems/longest-duplicate-substring/
+- id: advanced-data-structures
+  title: Advanced Data Structures
+  items:
+  - id: range-sum-query-mutable
+    title: Range Sum Query - Mutable
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/practice/dsa/range-sum-query-mutable?list=am-300
+    leetcode: https://leetcode.com/problems/range-sum-query-mutable/
+  - id: count-of-smaller-numbers-after-self
+    title: Count of Smaller Numbers After Self
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/count-of-smaller-numbers-after-self?list=am-300
+    leetcode: https://leetcode.com/problems/count-of-smaller-numbers-after-self/
+    question: count-of-smaller-numbers-after-self
+- id: advanced-algorithms
+  title: Advanced Algorithms
+  items:
+  - id: minimum-interval-to-include-each-query
+    title: Minimum Interval to Include Each Query
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/minimum-interval-to-include-each-query?list=am-300
+    leetcode: https://leetcode.com/problems/minimum-interval-to-include-each-query/
+  - id: the-skyline-problem
+    title: The Skyline Problem
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/practice/dsa/the-skyline-problem?list=am-300
+    leetcode: https://leetcode.com/problems/the-skyline-problem/

@@ -1,0 +1,592 @@
+track: lld
+title: Low-Level Design (AlgoMaster)
+source: https://algomaster.io/learn/lld
+fetched: 2026-12-11
+sections:
+- id: object-oriented-programming
+  title: Object Oriented Programming
+  items:
+  - id: classes-objects
+    title: Classes & Objects
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/classes-and-objects
+    lessons:
+    - J2
+  - id: interfaces
+    title: Interfaces
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/interfaces
+    lessons:
+    - J2
+  - id: inheritance
+    title: Inheritance
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/inheritance
+    lessons:
+    - J2
+  - id: polymorphism
+    title: Polymorphism
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/polymorphism
+    lessons:
+    - J2
+  - id: abstraction
+    title: Abstraction
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/abstraction
+    lessons:
+    - J2
+  - id: encapsulation
+    title: Encapsulation
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/encapsulation
+    lessons:
+    - J2
+  - id: aggregation
+    title: Aggregation
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/aggregation
+    lessons:
+    - J2
+  - id: composition
+    title: Composition
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/composition
+    lessons:
+    - J2
+  - id: association
+    title: Association
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/association
+    lessons:
+    - J2
+- id: design-principles
+  title: Design Principles
+  items:
+  - id: dont-repeat-yourself-dry
+    title: Don't Repeat Yourself (DRY)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/dry
+    lessons:
+    - E1
+  - id: keep-it-simple-stupid-kiss
+    title: Keep It Simple Stupid (KISS)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/kiss
+    lessons:
+    - E1
+  - id: you-arent-gonna-need-it-yagni
+    title: You Aren't Gonna Need It (YAGNI)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/yagni
+    lessons:
+    - E1
+  - id: law-of-demeter-lod
+    title: Law of Demeter (LoD)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/lod
+    lessons:
+    - E1
+  - id: single-responsibility-principle-srp
+    title: Single Responsibility Principle (SRP)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/srp
+    lessons:
+    - E1
+  - id: open-closed-principle-ocp
+    title: Open/Closed Principle (OCP)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/ocp
+    lessons:
+    - E1
+  - id: liskov-substitution-principle-lsp
+    title: Liskov Substitution Principle (LSP)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/lsp
+    lessons:
+    - E1
+  - id: interface-segregation-principle-isp
+    title: Interface Segregation Principle (ISP)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/isp
+    lessons:
+    - E1
+  - id: dependency-inversion-principle-dip
+    title: Dependency Inversion Principle (DIP)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/dip
+    lessons:
+    - E1
+  - id: solid-principles-summary
+    title: SOLID Principles - Summary
+    kind: lesson
+    algomaster: https://algomaster.io/learn/lld
+    lessons:
+    - E1
+- id: uml
+  title: UML
+  items:
+  - id: class-diagram
+    title: Class Diagram
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/class-diagram
+  - id: use-case-diagram
+    title: Use Case Diagram
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/use-case-diagram
+  - id: sequence-diagram
+    title: Sequence Diagram
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/sequence-diagram
+  - id: activity-diagram
+    title: Activity Diagram
+    kind: lesson
+    algomaster: https://algomaster.io/learn/lld
+  - id: state-machine-diagram
+    title: State Machine Diagram
+    kind: lesson
+    algomaster: https://algomaster.io/learn/lld
+- id: design-patterns-creational
+  title: Design Patterns - Creational
+  items:
+  - id: singleton
+    title: Singleton
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/singleton
+    lessons:
+    - E2
+    - R2
+  - id: factory-method
+    title: Factory Method
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/factory-method
+    lessons:
+    - E2
+    - R2
+  - id: abstract-factory
+    title: Abstract Factory
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/abstract-factory
+    lessons:
+    - E2
+    - R2
+  - id: builder
+    title: Builder
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/builder
+    lessons:
+    - E2
+    - R2
+  - id: prototype
+    title: Prototype
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/prototype
+    lessons:
+    - E2
+    - R2
+- id: design-patterns-structural
+  title: Design Patterns - Structural
+  items:
+  - id: adapter
+    title: Adapter
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/adapter
+    lessons:
+    - E3
+    - R2
+  - id: facade
+    title: Facade
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/facade
+    lessons:
+    - E3
+    - R2
+  - id: decorator
+    title: Decorator
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/decorator
+    lessons:
+    - E3
+    - R2
+  - id: composite
+    title: Composite
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/composite
+    lessons:
+    - E3
+    - R2
+  - id: proxy
+    title: Proxy
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/proxy
+    lessons:
+    - E3
+    - R2
+  - id: bridge
+    title: Bridge
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/bridge
+    lessons:
+    - E3
+    - R2
+  - id: flyweight
+    title: Flyweight
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/flyweight
+    lessons:
+    - E3
+    - R2
+- id: design-patterns-behavioral
+  title: Design Patterns - Behavioral
+  items:
+  - id: iterator
+    title: Iterator
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/iterator
+    lessons:
+    - E4
+    - R2
+  - id: observer
+    title: Observer
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/observer
+    lessons:
+    - E4
+    - R2
+  - id: strategy
+    title: Strategy
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/strategy
+    lessons:
+    - E4
+    - R2
+  - id: command
+    title: Command
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/command
+    lessons:
+    - E4
+    - R2
+  - id: state
+    title: State
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/state
+    lessons:
+    - E4
+    - R2
+  - id: template-method
+    title: Template Method
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/template-method
+    lessons:
+    - E4
+    - R2
+  - id: visitor
+    title: Visitor
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/visitor
+    lessons:
+    - E4
+    - R2
+  - id: mediator
+    title: Mediator
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/mediator
+    lessons:
+    - E4
+    - R2
+  - id: memento
+    title: Memento
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/memento
+    lessons:
+    - E4
+    - R2
+  - id: chain-of-responsibility
+    title: Chain of Responsibility
+    kind: lesson
+    algomaster: https://algomaster.io/learn/low-level-design/chain-of-responsibility
+    lessons:
+    - E4
+    - R2
+- id: lld-interview-tips
+  title: LLD Interview Tips
+  items:
+  - id: how-to-answer-a-lld-interview-question
+    title: How to Answer a LLD Interview Question
+    kind: lesson
+    algomaster: https://algomaster.io/learn/lld
+    lessons:
+    - E5
+- id: lld-interview-questions-easy
+  title: LLD Interview Questions - Easy
+  items:
+  - id: design-tic-tac-toe
+    title: Design Tic Tac Toe
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/learn/low-level-design/design-tic-tac-toe
+    lessons:
+    - E5
+  - id: design-snake-and-ladder-game
+    title: Design Snake and Ladder game
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/learn/low-level-design/design-snake-and-ladder
+    lessons:
+    - E5
+  - id: design-lru-cache
+    title: Design LRU Cache
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/learn/low-level-design/design-lru-cache
+    lessons:
+    - E5
+  - id: design-parking-lot
+    title: Design Parking Lot
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/parkinglot
+    question: design-parking-lot
+    lessons:
+    - E5
+  - id: design-task-management-system
+    title: Design Task Management System
+    kind: problem
+    difficulty: easy
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/taskmanagementsystem
+    lessons:
+    - E5
+- id: lld-interview-questions-medium
+  title: LLD Interview Questions - Medium
+  items:
+  - id: design-stack-overflow
+    title: Design Stack Overflow
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/low-level-design/design-stack-overflow
+    lessons:
+    - E5
+  - id: design-atm
+    title: Design ATM
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/atm
+    lessons:
+    - E5
+  - id: design-logging-framework
+    title: Design Logging Framework
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/loggingframework
+    lessons:
+    - E5
+  - id: design-pub-sub-system
+    title: Design Pub Sub System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/pubsubsystem
+    lessons:
+    - E5
+  - id: design-elevator-system
+    title: Design Elevator System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/elevatorsystem
+    question: design-elevator-system
+    lessons:
+    - E5
+  - id: design-splitwise
+    title: Design Splitwise
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/splitwise
+    lessons:
+    - E5
+  - id: design-vending-machine
+    title: Design Vending Machine
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/vendingmachine
+    question: design-vending-machine
+    lessons:
+    - E5
+  - id: design-car-rental-system
+    title: Design Car Rental System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/carrentalsystem
+    lessons:
+    - E5
+  - id: design-hotel-management-system
+    title: Design Hotel Management System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/hotelmanagementsystem
+    lessons:
+    - E5
+  - id: design-a-digital-wallet-service
+    title: Design a Digital Wallet Service
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/digitalwalletservice
+    lessons:
+    - E5
+  - id: design-airline-management-system
+    title: Design Airline Management System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/airlinemanagementsystem
+    lessons:
+    - E5
+  - id: design-library-management-system
+    title: Design Library Management System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/librarymanagementsystem
+    lessons:
+    - E5
+  - id: design-traffic-signal-control-system
+    title: Design Traffic Signal Control System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/trafficsignalsystem
+    lessons:
+    - E5
+  - id: design-concert-ticket-booking-system
+    title: Design Concert Ticket Booking System
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/concertticketbookingsystem
+    lessons:
+    - E5
+  - id: design-social-network-service-like-facebook
+    title: Design Social Network Service like Facebook
+    kind: problem
+    difficulty: medium
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/socialnetworkingservice
+    lessons:
+    - E5
+- id: lld-interview-questions-hard
+  title: LLD Interview Questions - Hard
+  items:
+  - id: design-spotify
+    title: Design Spotify
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/musicstreamingservice
+    lessons:
+    - E5
+  - id: design-amazon
+    title: Design Amazon
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/onlineshoppingservice
+    lessons:
+    - E5
+  - id: design-linkedin
+    title: Design LinkedIn
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/linkedin
+    lessons:
+    - E5
+  - id: design-cricinfo
+    title: Design CricInfo
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/cricinfo
+    lessons:
+    - E5
+  - id: design-chess-game
+    title: Design Chess Game
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/chessgame
+    lessons:
+    - E5
+  - id: design-coffee-vending-machine
+    title: Design Coffee Vending Machine
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/coffeevendingmachine
+    lessons:
+    - E5
+  - id: design-restaurant-management-system
+    title: Design Restaurant Management System
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/restaurantmanagementsystem
+    lessons:
+    - E5
+  - id: design-online-stock-exchange
+    title: Design Online Stock Exchange
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/onlinestockbrokeragesystem
+    lessons:
+    - E5
+  - id: design-course-registration-system
+    title: Design Course Registration System
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/courseregistrationsystem
+    lessons:
+    - E5
+  - id: design-movie-ticket-booking-system
+    title: Design Movie Ticket Booking System
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/movieticketbookingsystem
+    lessons:
+    - E5
+  - id: design-online-auction-system
+    title: Design Online Auction System
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/onlineauctionsystem
+    lessons:
+    - E5
+  - id: design-online-food-delivery-service
+    title: Design Online Food Delivery Service
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/fooddeliveryservice
+    lessons:
+    - E5
+  - id: design-ride-sharing-service-like-uber
+    title: Design Ride-Sharing Service like Uber
+    kind: problem
+    difficulty: hard
+    algomaster: https://algomaster.io/learn/lld
+    github: https://github.com/ashishps1/awesome-low-level-design/tree/main/solutions/java/src/ridesharingservice
+    lessons:
+    - E5

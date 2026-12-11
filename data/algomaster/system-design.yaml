@@ -1,0 +1,1197 @@
+track: system-design
+title: System Design (AlgoMaster)
+source: https://algomaster.io/learn/system-design
+fetched: 2026-12-11
+sections:
+- id: welcome
+  title: Welcome
+  items:
+  - id: course-introduction
+    title: Course Introduction
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/course-introduction
+  - id: course-roadmap
+    title: System Design Roadmap
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/course-roadmap
+  - id: join-community
+    title: Join the Community
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/join-community
+- id: introduction-to-system-design
+  title: Introduction to System Design
+  items:
+  - id: what-is-system-design
+    title: What is System Design?
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/what-is-system-design
+    lessons:
+    - F3
+    - H4
+  - id: top-30-system-design-concepts
+    title: 30 Must-Know Concepts
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/top-30-system-design-concepts
+    lessons:
+    - F3
+    - H4
+- id: core-concepts
+  title: Core Concepts
+  items:
+  - id: scalability
+    title: Scalability
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/scalability
+    lessons:
+    - F1
+    - F2
+  - id: availability
+    title: Availability
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/availability
+    lessons:
+    - F1
+    - F2
+  - id: reliability
+    title: Reliability
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/reliability
+    lessons:
+    - F1
+    - F2
+  - id: single-point-of-failure-spof
+    title: Single Point of Failure (SPOF)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/single-point-of-failure-spof
+    lessons:
+    - F1
+    - F2
+  - id: latency-vs-throughput
+    title: Latency vs Throughput vs Bandwidth
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/latency-vs-throughput
+    lessons:
+    - F1
+    - F2
+  - id: consistent-hashing
+    title: Consistent Hashing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/consistent-hashing
+    lessons:
+    - F1
+    - F2
+  - id: cap-theorem
+    title: CAP Theorem
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cap-theorem
+    question: cap-theorem
+    lessons:
+    - F1
+    - F2
+  - id: core-concepts-exercises
+    title: Core Concepts - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/core-concepts-exercises
+    lessons:
+    - F1
+    - F2
+- id: networking
+  title: Networking
+  items:
+  - id: osi
+    title: OSI Model
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/osi
+    lessons:
+    - W1
+    - W4
+  - id: ip-address
+    title: IP Address
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/ip-address
+    lessons:
+    - W1
+    - W4
+  - id: tcp-vs-udp
+    title: TCP vs UDP
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/tcp-vs-udp
+    question: tcp-vs-udp
+    lessons:
+    - W1
+    - W4
+  - id: http-https
+    title: HTTP/HTTPS
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/http-https
+    lessons:
+    - W1
+    - W4
+  - id: domain-name-system-dns
+    title: Domain Name System (DNS)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/domain-name-system-dns
+    lessons:
+    - W1
+    - W4
+  - id: proxy-vs-reverse-proxy
+    title: Proxy vs Reverse Proxy
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/proxy-vs-reverse-proxy
+    lessons:
+    - W1
+    - W4
+  - id: checksums
+    title: Checksums
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/checksums
+    lessons:
+    - W1
+    - W4
+  - id: networking-exercises
+    title: Networking - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/networking-exercises
+    lessons:
+    - W1
+    - W4
+- id: load-balancing
+  title: Load Balancing
+  items:
+  - id: load-balancers
+    title: What are Load Balancers?
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/load-balancers
+    lessons:
+    - F1
+  - id: load-balancing-algorithms
+    title: Load Balancing Algorithms
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/load-balancing-algorithms
+    lessons:
+    - F1
+  - id: dns-load-balancing
+    title: DNS Load Balancing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/dns-load-balancing
+    lessons:
+    - F1
+  - id: anycast-routing
+    title: Anycast Routing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/anycast-routing
+    lessons:
+    - F1
+  - id: load-balancing-exercises
+    title: Load Balancing - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/load-balancing-exercises
+    lessons:
+    - F1
+- id: api-fundamentals
+  title: API Fundamentals
+  items:
+  - id: what-is-an-api
+    title: What is an API?
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/what-is-an-api
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: api-styles
+    title: API Styles
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/api-styles
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: idempotency
+    title: Idempotency
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/idempotency
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: rest-api-design
+    title: REST Fundamentals
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/rest-api-design
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: graphql
+    title: GraphQL Fundamentals
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/graphql
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: grpc
+    title: gRPC Fundamentals
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/grpc
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: rate-limiting
+    title: Rate Limiting
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/rate-limiting
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: authentication-authorization
+    title: Authentication vs Authorization
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/authentication-authorization
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: session-vs-token-auth
+    title: Session vs Token Based Auth
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/session-vs-token-auth
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: jwt
+    title: JWT
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/jwt
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: oauth-oauth2
+    title: OAuth / OAuth2
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/oauth-oauth2
+    lessons:
+    - W2
+    - W6
+    - W5
+  - id: api-fundamentals-exercises
+    title: API Fundamentals - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/api-fundamentals-exercises
+    lessons:
+    - W2
+    - W6
+    - W5
+- id: communication-patterns
+  title: Communication Patterns
+  items:
+  - id: long-polling
+    title: Long Polling
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/long-polling
+    lessons:
+    - W4
+    - I1
+  - id: server-sent-events
+    title: Server-Sent Events (SSE)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/server-sent-events
+    lessons:
+    - W4
+    - I1
+  - id: websockets
+    title: WebSockets
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/websockets
+    lessons:
+    - W4
+    - I1
+  - id: webhooks
+    title: Webhooks
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/webhooks
+    lessons:
+    - W4
+    - I1
+  - id: webrtc
+    title: WebRTC
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/webrtc
+    lessons:
+    - W4
+    - I1
+  - id: message-queues
+    title: Message Queues
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/message-queues
+    lessons:
+    - W4
+    - I1
+  - id: pub-sub
+    title: Pub/Sub
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/pub-sub
+    lessons:
+    - W4
+    - I1
+  - id: message-brokers
+    title: Message Brokers
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/message-brokers
+    lessons:
+    - W4
+    - I1
+  - id: delivery-semantics
+    title: Delivery Semantics
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/delivery-semantics
+    lessons:
+    - W4
+    - I1
+  - id: dead-letter-queues
+    title: Dead Letter Queues
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/dead-letter-queues
+    lessons:
+    - W4
+    - I1
+  - id: communication-patterns-exercises
+    title: Communication Patterns - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/communication-patterns-exercises
+    lessons:
+    - W4
+    - I1
+- id: caching
+  title: Caching
+  items:
+  - id: what-is-caching
+    title: What is Caching?
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/what-is-caching
+    lessons:
+    - F1
+    - I2
+  - id: caching-strategies
+    title: Caching Strategies
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/caching-strategies
+    lessons:
+    - F1
+    - I2
+  - id: cache-eviction-policies
+    title: Cache Eviction Policies
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cache-eviction-policies
+    lessons:
+    - F1
+    - I2
+  - id: cache-invalidation
+    title: Cache Invalidation
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cache-invalidation
+    lessons:
+    - F1
+    - I2
+  - id: content-delivery-network-cdn
+    title: Content Delivery Network (CDN)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/content-delivery-network-cdn
+    lessons:
+    - F1
+    - I2
+  - id: cache-warming
+    title: Cache Warming
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cache-warming
+    lessons:
+    - F1
+    - I2
+  - id: cache-stampede
+    title: Cache Stampede
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cache-stampede
+    lessons:
+    - F1
+    - I2
+  - id: caching-exercises
+    title: Caching - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/caching-exercises
+    lessons:
+    - F1
+    - I2
+- id: databases
+  title: Databases
+  items:
+  - id: database-types
+    title: Common Database Types
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/database-types
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: sql-vs-nosql
+    title: SQL vs NoSQL
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/sql-vs-nosql
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: acid-transactions
+    title: ACID Transactions
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/acid-transactions
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: b-trees
+    title: B-Trees and B+ Trees
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/b-trees
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: lsm-trees
+    title: LSM Trees
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/lsm-trees
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: relational-databases
+    title: Relational Databases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/relational-databases
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: document-databases
+    title: Document Databases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/document-databases
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: key-value-stores
+    title: Key-Value Stores
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/key-value-stores
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: full-text-search-engines
+    title: Full-Text Search Engines
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/full-text-search-engines
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: wide-column-databases
+    title: Wide Column Databases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/wide-column-databases
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: time-series-databases
+    title: Time Series Databases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/time-series-databases
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: graph-databases
+    title: Graph Databases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/graph-databases
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: vector-databases
+    title: Vector Databases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/vector-databases
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+  - id: databases-exercises
+    title: Databases - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/databases-exercises
+    lessons:
+    - Q11
+    - Q5
+    - Q6
+- id: database-scaling-techniques
+  title: Database Scaling Techniques
+  items:
+  - id: indexing
+    title: Indexing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/indexing
+    lessons:
+    - Q8
+  - id: database-partitioning
+    title: Partitioning
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/database-partitioning
+    lessons:
+    - Q8
+  - id: database-replication
+    title: Replication
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/database-replication
+    lessons:
+    - Q8
+  - id: sharding
+    title: Sharding
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/sharding
+    lessons:
+    - Q8
+  - id: query-optimization
+    title: Query Optimization
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/query-optimization
+    lessons:
+    - Q8
+  - id: denormalization
+    title: Denormalization
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/denormalization
+    lessons:
+    - Q8
+  - id: materialized-views
+    title: Materialized Views
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/materialized-views
+    lessons:
+    - Q8
+  - id: connection-pooling
+    title: Connection Pooling
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/connection-pooling
+    lessons:
+    - Q8
+  - id: db-scaling-techniques-exercises
+    title: Database Scaling Techniques - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/db-scaling-techniques-exercises
+    lessons:
+    - Q8
+- id: storage-systems
+  title: Storage Systems
+  items:
+  - id: block-storage
+    title: Block Storage
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/block-storage
+  - id: distributed-file-systems
+    title: Distributed File Systems
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/distributed-file-systems
+  - id: object-storage
+    title: Object Storage
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/object-storage
+  - id: erasure-coding
+    title: Erasure Coding
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/erasure-coding
+  - id: storage-systems-exercises
+    title: Storage Systems - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/storage-systems-exercises
+- id: architectural-patterns
+  title: Architectural Patterns
+  items:
+  - id: client-server-architecture
+    title: Client-Server Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/client-server-architecture
+    lessons:
+    - R3
+  - id: monolithic-architecture
+    title: Monolithic Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/monolithic-architecture
+    lessons:
+    - R3
+  - id: microservices-architecture
+    title: Microservices Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/microservices-architecture
+    lessons:
+    - R3
+  - id: serverless-architecture
+    title: Serverless Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/serverless-architecture
+    lessons:
+    - R3
+  - id: event-driven-architecture
+    title: Event-Driven Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/event-driven-architecture
+    lessons:
+    - R3
+  - id: peer-to-peer-p2p-architecture
+    title: Peer-to-Peer (P2P)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/peer-to-peer-p2p-architecture
+    lessons:
+    - R3
+  - id: hexagonal-architecture
+    title: Hexagonal Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/hexagonal-architecture
+    question: hexagonal-architecture
+    lessons:
+    - E7
+    - E1
+  - id: cqrs
+    title: CQRS
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cqrs
+    lessons:
+    - R3
+  - id: event-sourcing
+    title: Event Sourcing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/event-sourcing
+    lessons:
+    - R3
+- id: microservices-patterns
+  title: Microservices Patterns
+  items:
+  - id: service-discovery
+    title: Service Discovery
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/service-discovery
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: api-gateway-pattern
+    title: API Gateway Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/api-gateway-pattern
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: backend-for-frontend
+    title: Backend for Frontend (BFF)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/backend-for-frontend
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: sidecar-pattern
+    title: Sidecar Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/sidecar-pattern
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: circuit-breaker-pattern
+    title: Circuit Breaker Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/circuit-breaker-pattern
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: bulkhead-pattern
+    title: Bulkhead Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/bulkhead-pattern
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: strangler-fig-pattern
+    title: Strangler Fig Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/strangler-fig-pattern
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: service-mesh
+    title: Service Mesh
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/service-mesh
+    lessons:
+    - S8
+    - W3
+    - I3
+  - id: microservices-exercises
+    title: Microservices Patterns - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/microservices-exercises
+    lessons:
+    - S8
+    - W3
+    - I3
+- id: distributed-system-fundamentals
+  title: Distributed System Fundamentals
+  items:
+  - id: challenges-of-distribution
+    title: Challenges of Distribution
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/challenges-of-distribution
+    lessons:
+    - F2
+  - id: split-brain-problem
+    title: Split Brain Problem
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/split-brain-problem
+    lessons:
+    - F2
+  - id: heartbeats
+    title: Heartbeats
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/heartbeats
+    lessons:
+    - F2
+  - id: handling-failures-in-distributed-systems
+    title: Handling Failures in Distributed Systems
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/handling-failures-in-distributed-systems
+    lessons:
+    - F2
+  - id: consistency-models
+    title: Consistency Models
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/consistency-models
+    lessons:
+    - F2
+  - id: clock-synchronization
+    title: Clock Synchronization Problem
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/clock-synchronization
+    lessons:
+    - F2
+  - id: logical-clocks
+    title: Logical Clocks
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/logical-clocks
+    lessons:
+    - F2
+  - id: lamport-timestamps
+    title: Lamport Timestamps
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/lamport-timestamps
+    lessons:
+    - F2
+  - id: vector-clocks
+    title: Vector Clocks
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/vector-clocks
+    lessons:
+    - F2
+  - id: consensus-algorithms
+    title: Consensus Algorithms
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/consensus-algorithms
+    lessons:
+    - F2
+  - id: paxos-algorithm
+    title: Paxos Algorithm
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/paxos-algorithm
+    lessons:
+    - F2
+  - id: raft-algorithm
+    title: Raft Algorithm
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/raft-algorithm
+    lessons:
+    - F2
+  - id: leader-election
+    title: Leader Election
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/leader-election
+    lessons:
+    - F2
+  - id: gossip-protocol
+    title: Gossip Protocol
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/gossip-protocol
+    lessons:
+    - F2
+  - id: crdts
+    title: CRDTs
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/crdts
+    lessons:
+    - F2
+  - id: operational-transformation
+    title: Operational Transformation
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/operational-transformation
+    lessons:
+    - F2
+  - id: distributed-system-concepts-exercises
+    title: Distributed System Fundamentals - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/distributed-system-concepts-exercises
+    lessons:
+    - F2
+- id: distributed-transactions
+  title: Distributed Transactions
+  items:
+  - id: distributed-transactions-problems
+    title: The Problem with Distributed Transactions
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/distributed-transactions-problems
+    lessons:
+    - I3
+  - id: two-phase-commit-protocol
+    title: Two-Phase Commit (2PC)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/two-phase-commit-protocol
+    lessons:
+    - I3
+  - id: three-phase-commit-3pc
+    title: Three-Phase Commit (3PC)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/three-phase-commit-3pc
+    lessons:
+    - I3
+  - id: saga-pattern
+    title: SAGA Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/saga-pattern
+    lessons:
+    - I3
+  - id: outbox-pattern
+    title: Outbox Pattern
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/outbox-pattern
+    lessons:
+    - I3
+  - id: distributed-transactions-exercises
+    title: Distributed Transactions - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/distributed-transactions-exercises
+    lessons:
+    - I3
+- id: data-structures-for-scale
+  title: Data Structures for Scale
+  items:
+  - id: geohash
+    title: Geohash
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/geohash
+  - id: quad-tree
+    title: Quad Trees
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/quad-tree
+  - id: r-trees
+    title: R-Trees
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/r-trees
+  - id: s2-h3
+    title: S2 and H3
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/s2-h3
+  - id: bloom-filters
+    title: Bloom Filters
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/bloom-filters
+  - id: cuckoo-filter
+    title: Cuckoo Filter
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/cuckoo-filter
+  - id: skip-lists
+    title: Skip Lists
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/skip-lists
+  - id: count-min-sketch
+    title: Count-Min Sketch
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/count-min-sketch
+  - id: hyperloglog
+    title: HyperLogLog
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/hyperloglog
+  - id: merkle-trees
+    title: Merkle Trees
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/merkle-trees
+  - id: minhash
+    title: MinHash
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/minhash
+  - id: distributed-data-structures-exercises
+    title: Data Structures for Scale - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/distributed-data-structures-exercises
+- id: big-data-processing
+  title: Big Data Processing
+  items:
+  - id: batch-vs-stream-processing
+    title: Batch vs Stream Processing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/batch-vs-stream-processing
+    lessons:
+    - I9
+  - id: change-data-capture-cdc
+    title: Change Data Capture (CDC)
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/change-data-capture-cdc
+    lessons:
+    - I9
+  - id: mapreduce
+    title: MapReduce
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/mapreduce
+    lessons:
+    - I9
+  - id: etl-pipelines
+    title: ETL Pipelines
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/etl-pipelines
+    lessons:
+    - I9
+  - id: data-lakes
+    title: Data Lakes
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/data-lakes
+    lessons:
+    - I9
+  - id: data-warehousing
+    title: Data Warehousing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/data-warehousing
+    lessons:
+    - I9
+  - id: data-lakehouse
+    title: Data Lakehouse
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/data-lakehouse
+    lessons:
+    - I9
+  - id: lambda-architecture
+    title: Lambda Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/lambda-architecture
+    lessons:
+    - I9
+  - id: kappa-architecture
+    title: Kappa Architecture
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/kappa-architecture
+    lessons:
+    - I9
+  - id: streaming-engines
+    title: Streaming Engines
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/streaming-engines
+    lessons:
+    - I9
+  - id: big-data-processing-exercises
+    title: Big Data Processing - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/big-data-processing-exercises
+    lessons:
+    - I9
+- id: deployment-patterns
+  title: Deployment Patterns
+  items:
+  - id: deployment-strategies-overview
+    title: Deployment Strategies Overview
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/deployment-strategies-overview
+    lessons:
+    - I6
+    - I4
+  - id: ci-cd-pipelines
+    title: CI/CD Pipelines
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/ci-cd-pipelines
+    lessons:
+    - I6
+    - I4
+  - id: rolling-deployments
+    title: Rolling Deployments
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/rolling-deployments
+    lessons:
+    - I6
+    - I4
+  - id: blue-green-deployments
+    title: Blue-Green Deployments
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/blue-green-deployments
+    lessons:
+    - I6
+    - I4
+  - id: canary-releases
+    title: Canary Releases
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/canary-releases
+    lessons:
+    - I6
+    - I4
+  - id: feature-flags
+    title: Feature Flags
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/feature-flags
+    lessons:
+    - I6
+    - I4
+  - id: ab-testing-infrastructure
+    title: A/B Testing Infrastructure
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/ab-testing-infrastructure
+    lessons:
+    - I6
+    - I4
+  - id: schema-migrations
+    title: Schema Migrations
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/schema-migrations
+    lessons:
+    - I6
+    - I4
+  - id: rollbacks-and-immutable-infrastructure
+    title: Rollbacks & Immutable Infrastructure
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/rollbacks-and-immutable-infrastructure
+    lessons:
+    - I6
+    - I4
+  - id: deployment-patterns-exercises
+    title: Deployment Patterns - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/deployment-patterns-exercises
+    lessons:
+    - I6
+    - I4
+- id: observability
+  title: Observability
+  items:
+  - id: three-pillars-observability
+    title: Three Pillars of Observability
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/three-pillars-observability
+    lessons:
+    - I7
+  - id: logging
+    title: Logging Best Practices
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/logging
+    lessons:
+    - I7
+  - id: log-aggregation
+    title: Log Aggregation
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/log-aggregation
+    lessons:
+    - I7
+  - id: metrics-instrumentation
+    title: Metrics and Instrumentation
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/metrics-instrumentation
+    lessons:
+    - I7
+  - id: distributed-tracing
+    title: Distributed Tracing
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/distributed-tracing
+    lessons:
+    - I7
+  - id: alert-monitoring
+    title: Alerts and Monitoring
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/alert-monitoring
+    lessons:
+    - I7
+  - id: dashboards-runbooks
+    title: Dashboards & Runbooks
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/dashboards-runbooks
+    lessons:
+    - I7
+  - id: observability-exercises
+    title: Observability - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/observability-exercises
+    lessons:
+    - I7
+- id: advanced-security
+  title: Advanced Security
+  items:
+  - id: ssl-tls
+    title: SSL/TLS
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/ssl-tls
+    lessons:
+    - W5
+    - D7
+  - id: encryption-at-rest
+    title: Encryption at Rest
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/encryption-at-rest
+    lessons:
+    - W5
+    - D7
+  - id: secrets-management
+    title: Secrets Management
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/secrets-management
+    lessons:
+    - W5
+    - D7
+  - id: password-management
+    title: Password Management
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/password-management
+    lessons:
+    - W5
+    - D7
+  - id: rbac
+    title: RBAC
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/rbac
+    lessons:
+    - W5
+    - D7
+  - id: saml
+    title: SAML
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/saml
+    lessons:
+    - W5
+    - D7
+  - id: security-exercises
+    title: Advanced Security - Exercises
+    kind: lesson
+    algomaster: https://algomaster.io/learn/system-design/security-exercises
+    lessons:
+    - W5
+    - D7
