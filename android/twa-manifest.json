@@ -17,7 +17,7 @@
     "maskableIconUrl":  "https://company-wise-prep.netlify.app/icons/maskable-512.png",
     "splashScreenFadeOutDuration":  300,
     "signingKey":  {
-                       "path":  "C:\\Users\\lovin\\.android-keys\\cwp.jks",
+                       "path":  "__KEYSTORE__",
                        "alias":  "cwp"
                    },
     "appVersionCode":  1,

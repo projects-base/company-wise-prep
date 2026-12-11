@@ -90,6 +90,7 @@ An Android app (a Trusted Web Activity) wraps the live Netlify site, so there is
 
 - **One-time setup** (needs the JDK and Android SDK; see `android/build-apk.ps1`):
   - create the signing key once and back it up: `keytool -genkeypair -keystore $env:USERPROFILE\.android-keys\cwp.jks -alias cwp -keyalg RSA -keysize 2048 -validity 10000`
+  - push this branch and wait for Netlify to deploy first (the build downloads the live web manifest and icons)
   - run `.\android\build-apk.ps1` (it asks for the key passwords and writes `frontend/public/.well-known/assetlinks.json`)
   - commit and push `assetlinks.json` so Netlify serves it
 - Copy `android/app-release-signed.apk` to the phone over USB or Drive and open it.
