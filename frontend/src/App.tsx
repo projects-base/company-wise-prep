@@ -12,7 +12,7 @@ import LoginPage from './pages/LoginPage'
 import { Lifeline } from './Lifeline'
 import { BottomNav, type NavItem } from './BottomNav'
 import { FeaturesContext } from './features'
-import { daysBetween, localToday } from './ui'
+import { daysBetween, Loading, localToday } from './ui'
 import TodayPage from './pages/TodayPage'
 import PlanPage from './pages/PlanPage'
 import BankPage from './pages/BankPage'
@@ -148,7 +148,7 @@ export default function App() {
       /* private mode: just not remembered */
     }
   }
-  if (auth === 'checking') return <p className="loading" style={{ padding: 40 }}>Loading…</p>
+  if (auth === 'checking') return <Loading style={{ padding: 40 }} />
   if (auth === 'login') return <LoginPage onLoggedIn={() => setAuth('ok')} />
   if (auth === 'down') {
     return (

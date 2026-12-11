@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import { Check } from 'lucide-react'
 
 /** Loads once per change of `deps`; returns data, error, and a manual reload. */
@@ -21,7 +21,23 @@ export function useLoad<T>(load: () => Promise<T>, deps: unknown[]) {
 
 export function Status({ error }: { error: string | null }) {
   if (error) return <p className="error">Couldn't load this page ({error}). Is the server running?</p>
-  return <p className="loading">Loading…</p>
+  return <Loading />
+}
+
+const WAKING_AFTER_MS = 5000
+
+/** Plain "Loading…", then a cold-start hint if the (free-tier) server is still silent after 5 s. */
+export function Loading({ style }: { style?: CSSProperties }) {
+  const [slow, setSlow] = useState(false)
+  useEffect(() => {
+    const t = setTimeout(() => setSlow(true), WAKING_AFTER_MS)
+    return () => clearTimeout(t)
+  }, [])
+  return (
+    <p className="loading" style={style}>
+      {slow ? 'Waking the server… this can take up to a minute.' : 'Loading…'}
+    </p>
+  )
 }
 
 const TYPE_LABEL: Record<string, string> = {
