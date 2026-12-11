@@ -1,4 +1,4 @@
-import { memo, useCallback, useEffect, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ChevronRight, ExternalLink } from 'lucide-react'
 import { api, type AmItem, type AmSection, type AmTrack } from '../api'
@@ -37,10 +37,45 @@ function readLast(): Last | null {
 
 const firstOpen = (s: AmSection) => s.items.find((i) => !i.done)
 
-/** The section Continue points to: the last one touched, else the first with something left. */
+/**
+ * The section Continue points to: the last one touched while it has something left, else the next ones after it (wrapping
+ * round to the start), else, with nothing touched yet, the first section with something left.
+ */
 function continueSection(track: AmTrack, last: Last | null): AmSection | undefined {
-  const touched = last?.track === track.id ? track.sections.find((s) => s.id === last.section && firstOpen(s)) : undefined
-  return touched ?? track.sections.find(firstOpen)
+  const at = last?.track === track.id ? track.sections.findIndex((s) => s.id === last.section) : -1
+  if (at < 0) return track.sections.find(firstOpen)
+  return [...track.sections.slice(at), ...track.sections.slice(0, at)].find(firstOpen)
+}
+
+const scrollKey = (track: string) => `am.scroll.${track}`
+const openKey = (track: string) => `am.open.${track}`
+
+function readSession(key: string): string | null {
+  try {
+    return sessionStorage.getItem(key)
+  } catch {
+    return null
+  }
+}
+
+function writeSession(key: string, value: string) {
+  try {
+    sessionStorage.setItem(key, value)
+  } catch {
+    /* private window: just not remembered */
+  }
+}
+
+/** The sections left open on this track, if a visit saved them. */
+function savedOpen(track: AmTrack): Set<string> | null {
+  try {
+    const v = JSON.parse(readSession(openKey(track.id)) ?? 'null')
+    if (!Array.isArray(v)) return null
+    const ids = new Set(track.sections.map((s) => s.id))
+    return new Set(v.filter((id): id is string => typeof id === 'string' && ids.has(id)))
+  } catch {
+    return null
+  }
 }
 
 export default function AlgoMasterPage() {
@@ -63,6 +98,18 @@ export default function AlgoMasterPage() {
   }, [])
   const lessonTitles = modules.data ?? {}
   const trackId = track?.id
+  // What a visit leaves behind (scroll and open sections, per track), so coming back from a lesson lands where it was.
+  const openRef = useRef(open)
+  openRef.current = open
+  const trackIdRef = useRef(trackId)
+  trackIdRef.current = trackId
+  const restoreY = useRef<number | null>(null)
+  const saveView = useCallback(() => {
+    const id = trackIdRef.current
+    if (!id) return
+    writeSession(scrollKey(id), String(Math.round(window.scrollY)))
+    writeSession(openKey(id), JSON.stringify([...openRef.current]))
+  }, [])
   // Latest request number per item: only the newest request may change the row, so quick double ticks settle correctly.
   const requests = useRef(new Map<string, number>())
   // Saves for one item go one after another, so the server ends on the last thing clicked.
@@ -81,8 +128,11 @@ export default function AlgoMasterPage() {
         if (!live) return
         setTrack(t)
         setError(null)
-        const s = continueSection(t, readLast())
-        setOpen(new Set(s ? [s.id] : []))
+        const saved = savedOpen(t)
+        const s = saved ? undefined : continueSection(t, readLast())
+        setOpen(saved ?? new Set(s ? [s.id] : []))
+        const y = Number(readSession(scrollKey(t.id)))
+        restoreY.current = y > 0 ? y : null
       })
       .catch((e: Error) => live && setError(e.message))
     return () => {
@@ -90,11 +140,22 @@ export default function AlgoMasterPage() {
     }
   }, [tabId])
 
+  // Layout effect: the cleanup runs before React removes the page, while the scroll position is still the page's own.
+  useLayoutEffect(() => saveView, [saveView])
+
+  useLayoutEffect(() => {
+    if (track && restoreY.current !== null) {
+      window.scrollTo({ top: restoreY.current, behavior: 'instant' })
+      restoreY.current = null
+    }
+  }, [track])
+
   useEffect(() => {
     if (target) document.getElementById(`am-${target}`)?.scrollIntoView({ block: 'center', behavior: 'smooth' })
   }, [target])
 
   const pick = (id: string) => {
+    saveView()
     setTab(id)
     write(TAB_KEY, id)
     setQuery('')
@@ -280,13 +341,15 @@ const ItemRow = memo(function ItemRow({ item, sectionId, lessonTitles, onUpdate,
   return (
     <li id={`am-${item.id}`} className={`am-item ${item.done ? 'done' : ''}`}>
       <div className="am-row">
-        <input
-          type="checkbox"
-          checked={item.done}
-          aria-label={`Done: ${item.title}`}
-          onChange={(e) => onUpdate(sectionId, item, { done: e.target.checked })}
-        />
-        <span className="am-name">{item.title}</span>
+        <label className="am-check">
+          <input
+            type="checkbox"
+            checked={item.done}
+            aria-label={`Done: ${item.title}`}
+            onChange={(e) => onUpdate(sectionId, item, { done: e.target.checked })}
+          />
+          <span className="am-name">{item.title}</span>
+        </label>
         {item.difficulty && <span className={`diff diff-${item.difficulty.toLowerCase()}`}>{item.difficulty}</span>}
         {item.in150 && <span className="pill">150</span>}
       </div>

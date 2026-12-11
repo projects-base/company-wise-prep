@@ -60,5 +60,6 @@ system-design:
     observability: [I7]
     advanced-security: [W5]
   items:
+    hexagonal-architecture: [E7, R3]
     jwt: [D7]
     oauth-oauth2: [D13]

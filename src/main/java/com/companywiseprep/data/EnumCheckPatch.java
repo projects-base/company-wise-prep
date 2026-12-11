@@ -6,19 +6,19 @@ import java.util.List;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.boot.ApplicationArguments;
-import org.springframework.boot.ApplicationRunner;
+import org.springframework.beans.factory.SmartInitializingSingleton;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Component;
 
 /**
  * Hibernate makes a string enum column with an inline CHECK listing its values when it creates a table on PostgreSQL, and
  * {@code ddl-auto: update} never alters it, so a value added to the enum later is refused by the database. This drops that
- * check for review_card.source_kind at startup; the enum stays enforced in Java. Only PostgreSQL, and a no-op when there is
- * no such check, so it is safe on every start. A failure is logged and never stops the app.
+ * check for review_card.source_kind before the web server takes traffic (a singleton callback, as DataImporter does); the
+ * enum stays enforced in Java. Only PostgreSQL, and a no-op when there is no such check, so it is safe on every start. A
+ * failure is logged and never stops the app.
  */
 @Component
-public class EnumCheckPatch implements ApplicationRunner {
+public class EnumCheckPatch implements SmartInitializingSingleton {
 
 	private static final Logger log = LoggerFactory.getLogger(EnumCheckPatch.class);
 
@@ -37,7 +37,7 @@ public class EnumCheckPatch implements ApplicationRunner {
 	}
 
 	@Override
-	public void run(ApplicationArguments args) {
+	public void afterSingletonsInstantiated() {
 		try {
 			if (isPostgres()) dropChecks(TABLE, COLUMN);
 		} catch (Exception e) {

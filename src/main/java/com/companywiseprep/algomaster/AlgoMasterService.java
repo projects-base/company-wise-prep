@@ -100,15 +100,16 @@ public class AlgoMasterService {
 	}
 
 	/**
-	 * Sets the tick and/or note of one item; a null field is left as it was and a blank note clears it. Two first ticks of one
-	 * item can race (two tabs): the loser's insert hits the unique key, so it is retried once and finds the winner's row.
+	 * Sets the tick and/or note of one item; a null field is left as it was and a blank note clears it.
+	 * The item's review card, if any, gets the new note on its back in the same transaction. Two first ticks of one item can
+	 * race (two tabs): the loser's insert hits the unique key, so it is retried once and finds the winner's row.
 	 */
 	public ItemView set(String track, String itemId, Boolean done, String note) {
 		Item item = requireItem(track, itemId);
 		try {
-			tx.executeWithoutResult(status -> apply(track, itemId, done, note));
+			tx.executeWithoutResult(status -> apply(track, item, done, note));
 		} catch (DataIntegrityViolationException raced) {
-			tx.executeWithoutResult(status -> apply(track, itemId, done, note));
+			tx.executeWithoutResult(status -> apply(track, item, done, note));
 		}
 		return itemView(track, item);
 	}
@@ -135,8 +136,8 @@ public class AlgoMasterService {
 		}
 	}
 
-	private void apply(String track, String itemId, Boolean done, String note) {
-		AlgoMasterItem row = row(track, itemId);
+	private void apply(String track, Item item, Boolean done, String note) {
+		AlgoMasterItem row = row(track, item.id());
 		if (done != null) row.setDone(done);
 		if (note != null) {
 			String clean = note.replace("\u0000", "").strip();
@@ -144,6 +145,7 @@ public class AlgoMasterService {
 		}
 		row.setUpdatedAt(Instant.now(clock));
 		items.saveAndFlush(row);
+		if (note != null) cards.refreshAlgoMasterBack(row.getId(), back(item, row.getNote()));
 	}
 
 	private AlgoMasterItem row(String track, String itemId) {

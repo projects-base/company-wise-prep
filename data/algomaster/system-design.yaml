@@ -652,6 +652,7 @@ sections:
     algomaster: https://algomaster.io/learn/system-design/hexagonal-architecture
     question: hexagonal-architecture
     lessons:
+    - E7
     - R3
   - id: cqrs
     title: CQRS

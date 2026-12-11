@@ -131,6 +131,18 @@ public class CardService {
 	}
 
 	/**
+	 * Replaces the back of an AlgoMaster item's card, if it has one. Meant to run inside the caller's transaction, so the card
+	 * and the change that outdated it commit together.
+	 */
+	public void refreshAlgoMasterBack(long rowId, String back) {
+		cards.findBySourceKindAndSourceId(CardSource.ALGOMASTER, rowId).ifPresent(c -> {
+			c.setBack(fit(back, BACK_MAX));
+			c.setUpdatedAt(Instant.now(clock));
+			cards.saveAndFlush(c);
+		});
+	}
+
+	/**
 	 * Open mistakes recorded before cards existed (Phase 1) get their card. Idempotent: a mistake with a card is skipped,
 	 * and two callers racing meet at the unique constraint.
 	 */

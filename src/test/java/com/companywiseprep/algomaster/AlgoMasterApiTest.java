@@ -159,4 +159,21 @@ class AlgoMasterApiTest {
 		assertThat(cards.count()).isEqualTo(1);
 		item().andExpect(jsonPath("$.sections[0].items[0].inReview").value(true));
 	}
+
+	@Test
+	void noteChangeRefreshesReviewCardBack() throws Exception {
+		mvc.perform(post(ITEM_URL + "/review")).andExpect(status().isOk());
+		send(ITEM_URL, "{\"note\":\"watch the empty string\"}").andExpect(status().isOk());
+		assertThat(cards.findAll()).singleElement().satisfies(c -> assertThat(c.getBack())
+				.contains("https://algomaster.io/practice/dsa/" + ITEM).contains("My note: watch the empty string"));
+
+		send(ITEM_URL, "{\"note\":\"  \"}").andExpect(status().isOk());
+		assertThat(cards.findAll()).singleElement().satisfies(c -> assertThat(c.getBack()).doesNotContain("My note"));
+	}
+
+	@Test
+	void noteWithoutReviewCardMakesNoCard() throws Exception {
+		send(ITEM_URL, "{\"note\":\"x\"}").andExpect(status().isOk());
+		assertThat(cards.count()).isZero();
+	}
 }

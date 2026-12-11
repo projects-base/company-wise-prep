@@ -1493,6 +1493,7 @@ sup.hl-num { display: inline-grid; place-items: center; min-width: 16px; height:
 .am-item { padding: 9px 0; border-top: 1px solid var(--line); }
 .am-item.done .am-name { color: var(--text-2); text-decoration: line-through; }
 .am-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.am-check { display: flex; align-items: center; gap: 10px; cursor: pointer; }
 .am-name { font-weight: 550; }
 .am-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 0 26px; font-size: 0.85rem; }
 .am-note { display: block; width: calc(100% - 26px); margin: 8px 0 0 26px; padding: 6px 8px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: 0.88rem; resize: vertical; }
@@ -1526,9 +1527,21 @@ sup.hl-num { display: inline-grid; place-items: center; min-width: 16px; height:
   .lifeline-fab { bottom: calc(72px + env(safe-area-inset-bottom)); }
 
   /* Tap targets of at least 44 px. */
-  .btn, .btn.sm, .btn.lg { min-height: 44px; }
+  .btn, .btn.sm, .btn.lg, .chip-btn { min-height: 44px; }
   .reviewer-opt, .quiz-opt, .tabs button { min-height: 44px; }
   select { min-height: 44px; }
+  /* AlgoMaster list: the whole title ticks the item, links and section heads are tall enough to hit. */
+  .am-check { min-height: 44px; flex: 1 1 200px; }
+  .am-check input { width: 24px; height: 24px; flex: none; }
+  .am-links, .am-note { margin-left: 34px; }
+  .am-note { width: calc(100% - 34px); }
+  .am-links { row-gap: 0; }
+  .am-links a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; }
+  .am-head { min-height: 44px; }
+  .am-filters input[type='search'] { height: 44px; }
+  /* While typing the keyboard takes the screen: the bottom bar and the floating button would sit on top of the text box. */
+  body:has(textarea:focus, input:not([type='checkbox']):not([type='radio']):focus, [contenteditable]:focus)
+    :is(.bottom-nav, .lifeline-fab) { display: none; }
 
   .bottom-nav {
     display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;

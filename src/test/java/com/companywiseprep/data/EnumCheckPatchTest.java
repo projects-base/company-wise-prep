@@ -51,7 +51,7 @@ class EnumCheckPatchTest {
 	void doesNothingOffPostgres() {
 		when(jdbc.execute(any(ConnectionCallback.class))).thenReturn(false);
 
-		patch.run(null);
+		patch.afterSingletonsInstantiated();
 
 		verify(jdbc, never()).queryForList(anyString(), eq(String.class), any(), any());
 		verify(jdbc, never()).execute(anyString());
@@ -62,7 +62,7 @@ class EnumCheckPatchTest {
 	void failedMetadataCallDoesNotStopStartup() {
 		when(jdbc.execute(any(ConnectionCallback.class))).thenThrow(new DataAccessResourceFailureException("no connection"));
 
-		assertThatCode(() -> patch.run(null)).doesNotThrowAnyException();
+		assertThatCode(() -> patch.afterSingletonsInstantiated()).doesNotThrowAnyException();
 	}
 
 	@Test
@@ -74,6 +74,6 @@ class EnumCheckPatchTest {
 		doThrow(new BadSqlGrammarException("drop", "ALTER", new SQLException("must be owner"))).when(jdbc)
 				.execute(startsWith("ALTER TABLE"));
 
-		assertThatCode(() -> patch.run(null)).doesNotThrowAnyException();
+		assertThatCode(() -> patch.afterSingletonsInstantiated()).doesNotThrowAnyException();
 	}
 }
