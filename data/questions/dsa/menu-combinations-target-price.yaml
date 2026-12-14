@@ -1,0 +1,19 @@
+slug: menu-combinations-target-price
+title: Menu combinations summing to a target price
+type: DSA
+difficulty: medium
+tags:
+- backtracking
+leetcode: null
+prompt: |
+  Find all menu item combinations that sum to a target price.
+follow_ups: []
+academy:
+- T5
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Online assessment)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

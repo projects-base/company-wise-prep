@@ -1,0 +1,20 @@
+slug: ood-url-management
+title: Object-oriented design for URL management
+type: LLD
+difficulty: medium
+tags:
+- oop
+- design
+prompt: |
+  Give an object-oriented design for URL management.
+follow_ups: []
+academy:
+- E5
+- E6
+sightings:
+- company: doordash
+  role: SDE (India)
+  round: Technical round
+  seen_on: 2025-08
+  confidence: claimed
+  source: https://www.jointaro.com/interviews/companies/doordash/experiences/software-development-engineer-sde-india-august-5-2025-no-offer-positive-8702e8bb/

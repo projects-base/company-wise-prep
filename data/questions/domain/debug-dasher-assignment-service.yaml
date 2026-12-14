@@ -1,0 +1,61 @@
+slug: debug-dasher-assignment-service
+title: 'Debugging round: Dasher assignment service (random pick and remove)'
+type: DOMAIN
+difficulty: medium
+tags:
+- debugging
+- hash-map
+- random
+- code-review
+prompt: |
+  A mock service adds Dashers and randomly picks and removes one for a delivery. Find and fix the logic bugs, keep the original time complexity, then fix design and code-quality problems.
+follow_ups:
+- Which further test cases would you add?
+- As a PR review, what else would you change?
+- What would you consider before pushing it to production?
+- Further test cases
+- Production readiness
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-rounds-debugging-food-review-design-ai-coding-with-a-dag-bq
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-refund-server-donation-design-and-debugging
+- company: doordash
+  role: Software Engineer (USA)
+  round: Debugging
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/usa-doordash-debugging-onsite
+- company: doordash
+  role: Software Engineer (USA)
+  round: Debugging
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7392565
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Debugging (get-random set)
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Software Engineer
+  round: Debugging (random courier selection)
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer

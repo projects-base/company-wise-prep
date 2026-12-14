@@ -5,6 +5,7 @@ difficulty: hard
 tags:
 - graph
 - topological-sort
+- company-tag-list
 leetcode: alien-dictionary
 prompt: |
   Derive letter order from a sorted alien-language word list; 45 min HackerRank live coding (only round).
@@ -23,3 +24,9 @@ sightings:
   seen_on: '2026'
   confidence: claimed
   source: https://www.techprep.app/blog/tower-research-interview-process
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

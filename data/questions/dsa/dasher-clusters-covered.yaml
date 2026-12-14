@@ -1,0 +1,19 @@
+slug: dasher-clusters-covered
+title: Dasher clusters covered
+type: DSA
+difficulty: medium
+tags:
+- graph
+- union-find
+leetcode: null
+prompt: |
+  Count the clusters of locations covered by Dashers.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

@@ -1,0 +1,19 @@
+slug: dice-permutations
+title: Dice permutations
+type: DSA
+difficulty: medium
+tags:
+- backtracking
+leetcode: null
+prompt: |
+  List every ordered outcome of rolling n six-sided dice. The source gives only the title, so the exact rule is an assumption to confirm.
+follow_ups: []
+academy:
+- T5
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

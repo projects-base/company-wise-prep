@@ -6,6 +6,7 @@ tags:
 - two-pointers
 - sorting
 - array
+- company-tag-list
 leetcode: 3sum
 prompt: |
   Find all unique triplets summing to zero.
@@ -20,3 +21,9 @@ sightings:
   seen_on: 2024-06
   confidence: claimed
   source: https://leetcode.com/discuss/post/5299198/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

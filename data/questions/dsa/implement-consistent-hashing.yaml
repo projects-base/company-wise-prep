@@ -1,0 +1,38 @@
+slug: implement-consistent-hashing
+title: Implement consistent hashing
+type: DSA
+difficulty: hard
+tags:
+- consistent-hashing
+- hashing
+- tree-map
+prompt: |
+  Implement consistent hashing with add_node and get_node (pseudocode when time is short).
+follow_ups: []
+academy:
+- F6
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Debugging (follow-up)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+- company: doordash
+  role: Software Engineer
+  round: Debugging (follow-up)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+- company: doordash
+  role: Software Engineer E4
+  round: Debugging (follow-up)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-e4-and-data-analyst-loops-2-experiences-543b5hlgi2
+- company: doordash
+  role: Software Engineer (SDE)
+  round: Online assessment (month estimated)
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://oavoservice.com/en/articles/doordash-2026-interview-experience-summary

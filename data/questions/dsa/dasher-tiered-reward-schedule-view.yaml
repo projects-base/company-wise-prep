@@ -1,0 +1,20 @@
+slug: dasher-tiered-reward-schedule-view
+title: Reward high-tier Dashers in a schedule view
+type: DSA
+difficulty: medium
+tags:
+- intervals
+- sorting
+leetcode: null
+prompt: |
+  Given Dasher tiers, scheduled shifts and deliveries, find the high-tier Dashers who should be rewarded. The source gives only the title, so the exact rule (here: tier and deliveries inside a scheduled shift) is an assumption to confirm.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

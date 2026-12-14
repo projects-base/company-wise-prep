@@ -1,0 +1,122 @@
+slug: design-review-system
+title: Design a food review, voting and reward system
+type: HLD
+difficulty: hard
+tags:
+- reviews
+- voting
+- counters
+- caching
+- schema
+- ratings
+prompt: |
+  Design a system in which customers who ordered a food item can review and rate it, others upvote or downvote reviews, the item shows its average rating, and good reviews earn rewards.
+follow_ups:
+- How do you enforce one vote per user and prevent duplicate rewards?
+- Where do vote counters live, and how do cache and database stay in sync?
+- How do you shard for high-volume restaurants?
+- One vote per user and duplicate rewards
+- 'Counters: cache and database sync'
+- Sharding for high-volume restaurants
+academy:
+- F3
+- F4
+- Q8
+- I2
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: System design & domain knowledge
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+- company: doordash
+  role: Software Engineer
+  round: System design & domain knowledge
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+- company: doordash
+  role: Software Engineer
+  round: System design & domain knowledge
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Software Engineer
+  round: System design & domain knowledge
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-rounds-debugging-food-review-design-ai-coding-with-a-dag-bq
+- company: doordash
+  role: Software Engineer
+  round: System design & domain knowledge
+  seen_on: 2025-10
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-system-design-interview
+- company: doordash
+  role: Software Engineer
+  round: System design & domain knowledge
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-phone-screen-and-virtual-onsite-interview-2025
+- company: doordash
+  role: Senior Engineer (Seattle)
+  round: System design & domain knowledge
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-senior-engineer-details-about-code-craft-and-system-design
+- company: doordash
+  role: Software Engineer 2 (Pune, India)
+  round: System design & domain knowledge
+  seen_on: 2025-01
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6352727/DoorDash-or-SE2-or-India-or-Rejected/
+- company: doordash
+  role: SDE2 Backend
+  round: System design & domain knowledge
+  seen_on: 2024-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/5876691/Doordash-onsite-or-SDE2-Backend-or-Reject/
+- company: doordash
+  role: Software Engineer 2 (Pune)
+  round: System design and domain knowledge (month estimated)
+  seen_on: 2025-02
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6352727/
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2025-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7291501
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7401058
+- company: doordash
+  role: Software Engineer, Mid level
+  round: Phone screen
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-94de2c
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: Backend SWE, E4
+  round: Onsite system design
+  seen_on: 2024-04
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-e4-onsite-system-design-b0obxafo

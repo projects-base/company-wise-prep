@@ -1,0 +1,27 @@
+slug: bug-bash-map-based-codebase
+title: 'Bug bash: debug a small map-based codebase'
+type: DOMAIN
+difficulty: medium
+tags:
+- debugging
+- hash-map
+- concurrency
+- scaling
+prompt: |
+  Debug a small codebase built around maps (C++ in the report), fixing the bugs one by one. Then explain how you would scale it and make it safe for many threads.
+follow_ups:
+- Make it multithreaded
+academy: [J6]
+sightings:
+- company: doordash
+  role: Backend SDE-2 (India)
+  round: Debugging
+  seen_on: 2026-05
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+- company: doordash
+  role: Senior Software Engineer
+  round: Technical round
+  seen_on: 2026-05
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-senior-software-engineer-interview-bd1842

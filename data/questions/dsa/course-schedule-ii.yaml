@@ -6,6 +6,10 @@ tags:
 - graph
 - topological-sort
 - cycle-detection
+- depth-first-search
+- breadth-first-search
+- graph-theory
+- company-tag-list
 leetcode: course-schedule-ii
 prompt: |
   Return a valid order to finish all courses given prerequisite pairs, or empty if a cycle exists.
@@ -39,3 +43,33 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://leetcode.com/discuss/post/7576877/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Phone and onsite)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

@@ -6,6 +6,7 @@ tags:
 - ownership
 - deep-dive
 - project-deep-dive
+- project
 leetcode: null
 prompt: |
   Walk through your most challenging project: your role, design considerations, challenges, what you would do differently.
@@ -48,3 +49,27 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/
+- company: doordash
+  role: Backend SDE-2 (India)
+  round: Hiring manager / project deep dive
+  seen_on: 2026-05
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+- company: doordash
+  role: Software Engineer
+  round: Hiring manager / project deep dive
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Senior Engineer (Seattle)
+  round: Hiring manager / project deep dive
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-senior-engineer-details-about-code-craft-and-system-design
+- company: doordash
+  role: Software Engineer L4 (India)
+  round: Recruiter screen (month estimated)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://www.aced.io/experiences/doordash-software-engineer-interview-a198ff

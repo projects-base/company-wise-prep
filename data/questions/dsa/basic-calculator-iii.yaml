@@ -1,0 +1,29 @@
+slug: basic-calculator-iii
+title: Basic Calculator III
+type: DSA
+difficulty: hard
+tags:
+- math
+- string
+- stack
+- recursion
+- company-tag-list
+leetcode: basic-calculator-iii
+prompt: |
+  Evaluate a string expression made of non-negative integers, + - * /, parentheses and spaces, with the usual precedence and integer division that truncates toward zero.
+follow_ups: []
+academy:
+- T2
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

@@ -1,0 +1,28 @@
+slug: longest-common-subsequence
+title: Longest Common Subsequence
+type: DSA
+difficulty: medium
+tags:
+- string
+- dynamic-programming
+- longest-common-subsequence
+- company-tag-list
+leetcode: longest-common-subsequence
+prompt: |
+  Given two strings, return the length of their longest common subsequence: the longest sequence of characters that appears in both in the same order, not necessarily next to each other.
+follow_ups: []
+academy:
+- T6
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

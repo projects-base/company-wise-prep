@@ -1,0 +1,84 @@
+slug: dasher-payout-service
+title: 'Code Craft: Dasher payout service'
+type: LLD
+difficulty: medium
+tags:
+- rest-api
+- oop
+- intervals
+- sweep-line
+- code-craft
+- payments
+- time-intervals
+- simulation
+prompt: |
+  Build a POST /payout endpoint that takes a dasherId, reads delivery activity from an upstream service and returns the pay, based on time spent on orders with a base rate and a multi-order rate.
+follow_ups:
+- Double pay during peak hours
+- Overlapping delivery windows, orders at different stages, window boundaries
+- 'The upstream service is slow or fails: what do you do?'
+- 'Double-pay window such as 5-7pm: split intervals crossing its edges'
+- Turn the batch script into a live service
+- 'Upstream API failures: backoff with jitter, circuit breaker, idempotency'
+academy: [E5, I3]
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Code Craft
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+- company: doordash
+  role: Senior Engineer (Seattle)
+  round: Code Craft
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-senior-engineer-details-about-code-craft-and-system-design
+- company: doordash
+  role: Mid-level Software Engineer (USA)
+  round: Code Craft
+  seen_on: 2025-11
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/usa-doordash-code-craft-round
+- company: doordash
+  role: Software Engineer
+  round: Code Craft
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-phone-screen-and-virtual-onsite-interview-2025
+- company: doordash
+  role: Software Engineer L4 (India)
+  round: Technical interview (month estimated)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://www.aced.io/experiences/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Code Craft phone screen
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Software Engineer, Mid level
+  round: Technical round
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Midlevel SWE (USA)
+  round: Code Craft
+  seen_on: 2025-11
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7353783
+- company: doordash
+  role: Software Engineer, Senior+
+  round: Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Phone screen)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

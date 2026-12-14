@@ -9,6 +9,7 @@ minutes:
   weekday: 40
   weekend: 60
 review_days: 1
+archived: true               # shelved 2026-12-14: replaced by deliveroo-2027-02 (restart, 8 weeks)
 notes: >-
   Referral stage: the interview date above is a placeholder, so treat the dates as a 15-day order of work and move
   them when a real date arrives. Deliveroo's public board had no open SE II in Hyderabad on 24 Nov 2026, so first ask the

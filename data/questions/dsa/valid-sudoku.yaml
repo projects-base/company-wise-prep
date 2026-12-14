@@ -1,0 +1,24 @@
+slug: valid-sudoku
+title: Valid Sudoku
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: valid-sudoku
+prompt: |
+  Check whether a partly filled 9x9 Sudoku board is valid: no repeated digit in any row, column or 3x3 box (empty cells are ignored).
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

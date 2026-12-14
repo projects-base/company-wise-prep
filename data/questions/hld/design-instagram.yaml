@@ -1,0 +1,25 @@
+slug: design-instagram
+title: Design a photo-sharing app like Instagram
+type: HLD
+difficulty: hard
+tags:
+- feed
+- fan-out
+- storage
+leetcode: null
+prompt: |
+  Design an Instagram-like photo app.
+follow_ups:
+- Estimate traffic
+- Data model
+- Fan-out on read vs write
+- Accounts with huge followings
+- Separate image files from metadata
+academy: [F5]
+sightings:
+- company: doordash
+  role: Senior Software Engineer
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/doordash-senior-swe-onsite-interview-experience-1-experience-4quc4n59hs

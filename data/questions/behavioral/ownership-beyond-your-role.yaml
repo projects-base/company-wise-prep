@@ -1,0 +1,19 @@
+slug: ownership-beyond-your-role
+title: Ownership beyond your responsibility
+type: BEHAVIORAL
+difficulty: medium
+tags:
+- values
+leetcode: null
+prompt: |
+  Tell me about a time you took ownership beyond your role.
+follow_ups: []
+academy:
+- H6
+sightings:
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Hiring manager and values
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4

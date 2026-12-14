@@ -7,6 +7,7 @@ tags:
 - hashmap
 - linked-list
 - doubly-linked-list
+- company-tag-list
 leetcode: lru-cache
 prompt: |
   Implement get/put in O(1) with least-recently-used eviction.
@@ -56,3 +57,15 @@ sightings:
   seen_on: 2024-07
   confidence: claimed
   source: https://www.glassdoor.co.in/Interview/Entain-India-SDE-2-Interview-Questions-EI_IE257530.0,12_KO13,18.htm
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

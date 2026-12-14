@@ -1,0 +1,28 @@
+slug: find-k-closest-elements
+title: Find K Closest Elements
+type: DSA
+difficulty: medium
+tags:
+- array
+- two-pointers
+- binary-search
+- sliding-window
+- company-tag-list
+leetcode: find-k-closest-elements
+prompt: |
+  Given a sorted array, an integer k and a target x, return the k elements closest to x in ascending order, preferring the smaller value on ties.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

@@ -1,0 +1,38 @@
+slug: why-doordash
+title: Why DoorDash?
+type: BEHAVIORAL
+difficulty: easy
+tags:
+- motivation
+leetcode: null
+prompt: |
+  Why do you want to work at DoorDash?
+follow_ups:
+- Describe a collaboration conflict
+- How do you handle a fast-paced environment?
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer L4 (India)
+  round: Recruiter screen (month estimated)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://www.aced.io/experiences/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer, Mid level
+  round: Recruiter screen
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer, Mid level
+  round: Recruiter screen
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-b3414f
+- company: doordash
+  role: New Grad 2026 (26NG)
+  round: Behavioral round 5
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8

@@ -1,0 +1,19 @@
+slug: store-busiest-interval
+title: Store busiest interval
+type: DSA
+difficulty: medium
+tags:
+- sweep-line
+leetcode: null
+prompt: |
+  Find the max-traffic interval from entry/exit times, including same-second entry and exit.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Phone screen)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

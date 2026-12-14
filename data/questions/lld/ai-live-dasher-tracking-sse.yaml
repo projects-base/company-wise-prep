@@ -1,0 +1,29 @@
+slug: ai-live-dasher-tracking-sse
+title: 'AI Code Craft: live Dasher location over server-sent events'
+type: LLD
+difficulty: medium
+tags:
+- ai-assisted
+- sse
+- real-time
+leetcode: null
+prompt: |
+  Build a feature showing a Dasher's location live over server-sent events on a starter Node backend, in milestones.
+follow_ups:
+- Later milestones add real-time updates
+- Validation with unit tests and Playwright, PR structure
+academy:
+- W4
+sightings:
+- company: doordash
+  role: Software Engineer E4 full stack
+  round: AI Code Craft
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://www.codingkaro.in/jobs-internships/leetcode-interview-experience/Doordash
+- company: doordash
+  role: Full-stack engineer E4
+  round: AI Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/doordash-ai-codecraft-interview-8-experiences-3dy1ej4o0y

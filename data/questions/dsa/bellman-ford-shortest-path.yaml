@@ -18,3 +18,9 @@ sightings:
   seen_on: 2022-01
   confidence: claimed
   source: https://leetcode.com/discuss/post/1702584/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Onsite)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

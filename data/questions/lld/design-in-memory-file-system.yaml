@@ -6,10 +6,13 @@ tags:
 - design
 - trie
 - oop
+- company-tag-list
 leetcode: design-in-memory-file-system
 prompt: |
   Design an in-memory file system with ls, mkdir, addContentToFile, readContentFromFile.
-follow_ups: []
+follow_ups:
+- Multithreading
+- Serialization
 academy: []
 sightings:
 - company: tower-research
@@ -18,3 +21,27 @@ sightings:
   seen_on: '2026'
   confidence: claimed
   source: https://www.techprep.app/blog/tower-research-interview-process
+- company: doordash
+  role: Software Engineer
+  round: Onsite coding
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-virtual-onsite-has-been-approved-the-difficulty-level-was-average
+- company: doordash
+  role: Software Engineer
+  round: LeetCode company-tag list (all time, October 2026 snapshot)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer
+  round: Onsite coding
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7422619
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

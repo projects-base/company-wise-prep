@@ -1,0 +1,18 @@
+slug: number-of-visible-people-in-a-queue
+title: Number of Visible People in a Queue
+type: DSA
+difficulty: hard
+tags:
+- company-tag-list
+leetcode: number-of-visible-people-in-a-queue
+prompt: |
+  People stand in a line with distinct heights. For each person, count how many people to their right they can see: someone is visible if everyone in between is shorter than both.
+follow_ups: []
+academy: [T2]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

@@ -1,0 +1,22 @@
+slug: most-profit-assigning-work
+title: Most Profit Assigning Work
+type: DSA
+difficulty: medium
+tags:
+- array
+- two-pointers
+- binary-search
+- greedy
+leetcode: most-profit-assigning-work
+prompt: |
+  Each job has a difficulty and a profit, and each worker has an ability. Every worker takes at most one job they can do, jobs can be repeated, so find the maximum total profit.
+follow_ups: []
+academy:
+- T6
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

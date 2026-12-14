@@ -1,0 +1,19 @@
+slug: design-messaging-system
+title: Design a messaging system
+type: HLD
+difficulty: medium
+tags:
+- messaging
+- queue
+leetcode: null
+prompt: |
+  Design a messaging system.
+follow_ups: []
+academy: [F1, F5, I1]
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7422619

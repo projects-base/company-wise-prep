@@ -1,0 +1,21 @@
+slug: design-alert-notification-system
+title: Design an alert notification system for downstream services
+type: HLD
+difficulty: medium
+tags:
+- notifications
+- retries
+leetcode: null
+prompt: |
+  Design a system delivering alerts to downstream services, with concrete retry and failure handling.
+follow_ups: []
+academy:
+- E8
+- F4
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (System design)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

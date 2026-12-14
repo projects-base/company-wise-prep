@@ -1,0 +1,22 @@
+slug: 01-matrix
+title: 01 Matrix
+type: DSA
+difficulty: medium
+tags:
+- array
+- dynamic-programming
+- breadth-first-search
+- matrix
+leetcode: 01-matrix
+prompt: |
+  Given a grid of 0s and 1s, return a grid where each cell holds the distance to the nearest 0 (moves are up, down, left, right).
+follow_ups: []
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

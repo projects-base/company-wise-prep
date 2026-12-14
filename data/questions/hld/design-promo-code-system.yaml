@@ -1,0 +1,21 @@
+slug: design-promo-code-system
+title: Design a promo code system
+type: HLD
+difficulty: medium
+tags:
+- concurrency
+- locking
+leetcode: null
+prompt: |
+  Design a promo code system that survives a 50% off code drop: atomic redemption, DB locking, thundering herd.
+follow_ups: []
+academy:
+- F3
+- I2
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Onsite system design)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

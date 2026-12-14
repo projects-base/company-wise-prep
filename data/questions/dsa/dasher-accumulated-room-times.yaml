@@ -1,0 +1,22 @@
+slug: dasher-accumulated-room-times
+title: Accumulated time per room from enter/exit events
+type: DSA
+difficulty: medium
+tags:
+- stack
+- simulation
+leetcode: null
+prompt: |
+  Given time-sorted enter/exit events for nested rooms (exiting returns to the previous room), compute time spent in each room.
+follow_ups:
+- Return an empty result when begin/end events do not match
+- Design unit tests with full branch coverage
+academy:
+- T2
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Interviewer exercise repo (2021, older)
+  seen_on: 2021-04
+  confidence: claimed
+  source: https://github.com/kirtanpatel811/ExampleQuestion

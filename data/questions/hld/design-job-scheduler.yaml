@@ -9,6 +9,10 @@ tags:
 - microservices
 - metrics
 - alerting
+- scheduler
+- partitioning
+- reliability
+- cron
 leetcode: null
 prompt: |
   Manage n job types, unique jobRunId per request, some types must never run concurrently; parallelism, no SPOF, Redis locks/leader election, observability.
@@ -27,3 +31,27 @@ sightings:
   seen_on: 2025-03
   confidence: claimed
   source: https://roundz.substack.com/p/microsoft-senior-software-engineer-63
+- company: doordash
+  role: Backend SDE-2 (India)
+  round: System design & domain knowledge
+  seen_on: 2026-05
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+- company: doordash
+  role: Software Engineer E4
+  round: System design & domain knowledge
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-e4-and-data-analyst-loops-2-experiences-543b5hlgi2
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: Software Engineer (senior candidate)
+  round: Systems design and domain knowledge round (75 min)
+  seen_on: 2024-12
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-enginner-interview-dkgo8z7n

@@ -1,0 +1,37 @@
+slug: sudoku-solver
+title: Sudoku Solver
+type: DSA
+difficulty: hard
+tags:
+- company-tag-list
+leetcode: sudoku-solver
+prompt: |
+  Fill the empty cells of a 9x9 Sudoku board in place so that every row, column and 3x3 box holds the digits 1 to 9 exactly once. The puzzle has exactly one solution.
+follow_ups: []
+academy:
+- T5
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

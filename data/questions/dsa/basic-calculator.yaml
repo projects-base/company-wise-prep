@@ -7,6 +7,8 @@ tags:
 - string
 - recursion
 - parsing
+- math
+- company-tag-list
 leetcode: basic-calculator
 prompt: |
   Vague calculator-style expression evaluation; clarify grammar first.
@@ -26,3 +28,15 @@ sightings:
   seen_on: 2026-07
   confidence: claimed
   source: https://www.techinterview.org/post/3233476792/how-tower-research-capital-interviews-engineers/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

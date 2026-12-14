@@ -1,0 +1,46 @@
+slug: count-orders
+title: Count valid orderings of n pickups and deliveries
+type: DSA
+difficulty: medium
+tags:
+- math
+- dp
+- dynamic-programming
+- combinatorics
+- company-tag-list
+leetcode: count-all-valid-pickup-and-delivery-options
+prompt: |
+  Count orderings of n pickup/delivery pairs where each delivery follows its pickup.
+follow_ups: []
+academy: [T6]
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

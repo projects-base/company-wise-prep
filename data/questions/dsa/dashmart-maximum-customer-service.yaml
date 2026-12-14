@@ -1,0 +1,20 @@
+slug: dashmart-maximum-customer-service
+title: DashMart that serves the most customers
+type: DSA
+difficulty: medium
+tags:
+- bfs
+- matrix
+leetcode: null
+prompt: |
+  Follow-up to the closest-DashMart grid: find the DashMart that is closest to the largest number of customers.
+follow_ups: []
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2025-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7291490

@@ -5,6 +5,7 @@ difficulty: easy
 tags:
 - stack
 - string
+- company-tag-list
 leetcode: valid-parentheses
 prompt: |
   Check whether a bracket string is balanced.
@@ -18,3 +19,9 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://leetcode.com/discuss/post/7541629/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

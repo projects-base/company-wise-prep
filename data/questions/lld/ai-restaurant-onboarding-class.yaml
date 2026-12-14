@@ -1,0 +1,20 @@
+slug: ai-restaurant-onboarding-class
+title: 'AI-assisted: restaurant onboarding with five all-or-nothing calls'
+type: LLD
+difficulty: medium
+tags:
+- ai-assisted
+- transactions
+- idempotency
+leetcode: null
+prompt: |
+  Implement a restaurant onboarding class with five internal/external calls where onboarding succeeds only if all succeed; record a restaurant id and a separate onboarding id.
+follow_ups: []
+academy: [I3]
+sightings:
+- company: doordash
+  role: Senior Software Engineer
+  round: AI-assisted coding
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/doordash-senior-swe-onsite-interview-experience-1-experience-4quc4n59hs

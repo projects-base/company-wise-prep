@@ -1,0 +1,19 @@
+slug: how-you-validate-ai-output
+title: How you validate AI-generated code, and tool and model choice
+type: BEHAVIORAL
+difficulty: medium
+tags:
+- ai
+- validation
+leetcode: null
+prompt: |
+  Why this AI tool and model, how do you validate its output, have you written skills or agents at work, what would you optimise for in production?
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: AI Code Craft discussion
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4

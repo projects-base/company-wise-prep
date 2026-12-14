@@ -1,0 +1,27 @@
+slug: design-ads-click-aggregator
+title: Design an ads click aggregator
+type: HLD
+difficulty: hard
+tags:
+- streaming
+- aggregation
+- counters
+leetcode: null
+prompt: |
+  Design a real-time ads click aggregation pipeline that handles huge event streams with low latency and accurate reporting metrics.
+follow_ups:
+- Follow-ups drifted to peripheral areas
+academy: [I1, I9, F3]
+sightings:
+- company: doordash
+  role: Backend Engineer
+  round: System design & domain knowledge
+  seen_on: 2025-09
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7203153
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://dataford.io/interview-guides/doordash-usa/software-engineer

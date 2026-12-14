@@ -5,6 +5,7 @@ difficulty: medium
 tags:
 - simulation
 - design
+- company-tag-list
 leetcode: design-tic-tac-toe
 prompt: |
   Write a complete working Tic-Tac-Toe playGame; then compare with ChatGPT's version.
@@ -17,3 +18,9 @@ sightings:
   seen_on: 2025-12
   confidence: claimed
   source: https://leetcode.com/discuss/post/7423217/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

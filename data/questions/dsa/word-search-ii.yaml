@@ -1,0 +1,19 @@
+slug: word-search-ii
+title: Word Search II
+type: DSA
+difficulty: hard
+tags:
+- company-tag-list
+leetcode: word-search-ii
+prompt: |
+  Given a grid of letters and a list of words, return every word that can be traced through adjacent cells (up, down, left, right) without reusing a cell within one word.
+follow_ups: []
+academy:
+- T5
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

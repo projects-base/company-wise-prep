@@ -1,0 +1,22 @@
+slug: design-photo-video-sharing
+title: Design a photo/video sharing system
+type: HLD
+difficulty: medium
+tags:
+- media
+- storage
+- feed
+leetcode: null
+prompt: |
+  Design a photo and video sharing system; described as a pretty standard onsite design question.
+follow_ups: []
+academy:
+- F3
+- F5
+sightings:
+- company: doordash
+  role: Software Engineer, E4
+  round: Onsite system design (attribution of the commenter is unclear)
+  seen_on: 2024-02
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-onsite-interview-e4-tnzreuwx

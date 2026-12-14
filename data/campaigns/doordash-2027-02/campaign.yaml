@@ -1,0 +1,205 @@
+id: doordash-2027-02
+name: DoorDash Software Engineer, Backend, Hyderabad (8 weeks)
+role: Software Engineer, Backend (DoorDash India, Hyderabad)
+companies:
+  doordash: 1.0
+start: 2026-12-14
+interview: 2027-02-08        # PLACEHOLDER: 8 weeks from 2026-12-14; no application or date yet
+minutes:
+  weekday: 30
+  weekend: 45
+review_days: 3
+notes: >-
+  Started on 14 Dec 2026, side by side with the Deliveroo plan. Each plan takes half of the 60 / 90 minutes a day.
+  The interview date is a placeholder: tell Claude a real date and the plan moves. Days without a fixed session
+  are filled from the DoorDash question bank by priority.
+guide: |
+  ## How this plan works
+
+  - **Two plans, one hour.** DoorDash takes 30 minutes on weekdays and 45 at weekends. Deliveroo takes the other half.
+  - **AI is expected here and banned at Deliveroo.** DoorDash's AI-assisted session (Mar 2026) has you use your own
+    machine and AI tools. Deliveroo bans AI in live rounds. Practise both modes and don't mix them up.
+  - **Weekends are build sessions.** They cover the AI Code Craft builds and the system designs.
+  - **Weekdays are short drills.** They cover debugging, DSA and behavioural.
+  - **Placeholder date:** 8 Feb 2027. When you get a real one, tell Claude and the plan moves.
+  - **Repeat sessions** (mocks, rehearsal, final review) have no question attached, so tick them by hand.
+
+  ## How to work with the AI tool in the session
+
+  - **Say the plan before you prompt.** Cover the inputs, the outputs, the edge cases and the tests you will write.
+  - **Prompt in small steps** and read every line it writes.
+  - **Run the tests after each change**, and say what you checked.
+  - **Name the trade-offs out loud**, such as timeouts, retries, partial failure and idempotency.
+sessions:
+  # Week 1
+  - date: 2026-12-14
+    minutes: 30
+    title: "DoorDash · Read the dossier, set up your AI workspace"
+    detail: "10: Read the dossier TL;DR, the loop and how it differs from Deliveroo; 15: Set up your IDE and AI tool on a small Java project and run its tests; 5: Write your 'why DoorDash' in three bullets"
+    questions: [why-doordash]
+    floor: true
+  - date: 2026-12-15
+    minutes: 30
+    title: "DoorDash · Coding: closest DashMart in a grid"
+    detail: "5: Say the multi-source BFS plan out loud; 20: Code it with tests, no AI; 5: Compare with the model answer"
+    questions: [closest-dashmart-in-grid]
+    floor: true
+  - date: 2026-12-17
+    minutes: 30
+    title: "DoorDash · Debugging: round-robin router"
+    detail: "5: Read the code and the failing tests first; 20: Find and fix each bug, one verified change at a time; 5: Compare with the model answer"
+    questions: [debug-round-robin-router]
+    floor: true
+  - date: 2026-12-19
+    minutes: 45
+    title: "DoorDash · AI Code Craft: resilient API aggregator"
+    detail: "5: Say the plan: parallel calls, timeouts, partial results, tests; 30: Build it with your AI tool, narrating each step; 10: Review the generated code line by line and compare with the model answer"
+    questions: [resilient-api-aggregator]
+    floor: true
+  - date: 2026-12-20
+    minutes: 45
+    title: "DoorDash · Design: food reviews, votes and rewards"
+    detail: "5: Clarify and estimate; 30: Blank-page design out loud; 10: Compare with the model answer and list what you missed"
+    questions: [design-review-system]
+    floor: true
+  # Week 2
+  - date: 2026-12-22
+    minutes: 30
+    title: "DoorDash · Coding: maximum profit in job scheduling"
+    detail: "5: Say sort plus DP plus binary search; 20: Code it with tests; 5: Compare with the model answer"
+    questions: [maximum-profit-in-job-scheduling]
+    floor: true
+  - date: 2026-12-23
+    minutes: 30
+    title: "DoorDash · Debugging: Dasher assignment service"
+    detail: "5: Read the code and reproduce the bug; 20: Fix the logic bugs, keeping the tests green; 5: Compare with the model answer"
+    questions: [debug-dasher-assignment-service]
+    floor: true
+  - date: 2026-12-26
+    minutes: 45
+    title: "DoorDash · AI Code Craft: order refund workflow (DAG engine)"
+    detail: "5: Say the plan: the DAG model, the status API and the decision rules; 30: Build it with your AI tool and test every branch; 10: Review and compare with the model answer"
+    questions: [order-refund-workflow-dag-engine]
+    floor: true
+  - date: 2026-12-27
+    minutes: 45
+    title: "DoorDash · Design: 3-day donations platform"
+    detail: "5: Clarify and estimate; 30: Blank-page design out loud: the payment provider, idempotency and reconciliation; 10: Compare with the model answer"
+    questions: [design-donations-platform]
+    floor: true
+  # Week 3
+  - date: 2026-12-28
+    minutes: 30
+    title: "DoorDash · Coding: binary tree maximum path sum"
+    detail: "5: Say the post-order plan; 20: Code it with tests; 5: Compare with the model answer"
+    questions: [binary-tree-maximum-path-sum]
+    floor: true
+  - date: 2026-12-30
+    minutes: 30
+    title: "DoorDash · Behavioural: how you use AI, and how you check it"
+    detail: "20: STAR notes for one real story of using AI at work and one of catching its mistake; 10: Say both out loud in two minutes each"
+    questions: [how-you-use-ai-tools, how-you-validate-ai-output]
+    floor: true
+  - date: 2027-01-02
+    minutes: 45
+    title: "DoorDash · AI Code Craft: Dasher payout service"
+    detail: "5: Say the plan: pay rules, rounding and edge cases; 30: Build it with your AI tool, tests first; 10: Review and compare with the model answer"
+    questions: [dasher-payout-service]
+    floor: true
+  - date: 2027-01-03
+    minutes: 45
+    title: "DoorDash · Design: distributed job scheduler"
+    detail: "5: Clarify and estimate; 30: Blank-page design out loud: triggering, leases and retries; 10: Compare with the model answer"
+    questions: [design-job-scheduler]
+    floor: true
+  # Week 4
+  - date: 2027-01-05
+    minutes: 30
+    title: "DoorDash · Coding: time for a tree to be infected"
+    detail: "5: Say the graph-plus-BFS plan; 20: Code it with tests; 5: Compare with the model answer"
+    questions: [amount-of-time-for-binary-tree-to-be-infected]
+    floor: true
+  - date: 2027-01-07
+    minutes: 30
+    title: "DoorDash · Debugging: bug bash in a map-based codebase"
+    detail: "5: Run the tests and list the failures; 20: Fix them one at a time, saying why each failed; 5: Compare with the model answer"
+    questions: [bug-bash-map-based-codebase]
+    floor: true
+  - date: 2027-01-09
+    minutes: 45
+    title: "DoorDash · AI Code Craft: live Dasher tracking with SSE"
+    detail: "5: Say the plan: the event stream, reconnects and back-pressure; 30: Build it with your AI tool; 10: Review and compare with the model answer"
+    questions: [ai-live-dasher-tracking-sse]
+    floor: true
+  - date: 2027-01-10
+    minutes: 45
+    title: "DoorDash · Design: ads click aggregator"
+    detail: "5: Clarify and estimate; 30: Blank-page design out loud: streaming, dedupe and late events; 10: Compare with the model answer"
+    questions: [design-ads-click-aggregator]
+    floor: true
+  # Week 5
+  - date: 2027-01-12
+    minutes: 30
+    title: "DoorDash · Coding: assign Dashers to orders"
+    detail: "5: Say the approach and its complexity; 20: Code it with tests; 5: Compare with the model answer"
+    questions: [assign-dashers-to-orders]
+    floor: true
+  - date: 2027-01-14
+    minutes: 30
+    title: "DoorDash · Behavioural: four values stories"
+    detail: "25: STAR notes for a conflict, a production incident, ownership beyond your role and a 1% better improvement; 5: Add a number to each"
+    questions: [tell-me-about-a-conflict, production-incident-story, ownership-beyond-your-role, one-percent-better-improvement]
+    floor: true
+  - date: 2027-01-16
+    minutes: 45
+    title: "DoorDash · Coding craft: in-memory file system"
+    detail: "5: Say the classes and the API; 30: Build it with tests; 10: Compare with the model answer"
+    questions: [design-in-memory-file-system]
+    floor: true
+  - date: 2027-01-17
+    minutes: 45
+    title: "DoorDash · Design: Dasher dispatch"
+    detail: "5: Clarify and estimate; 30: Blank-page design out loud: matching, location updates and fairness; 10: Compare with the model answer"
+    questions: [design-dasher-dispatch]
+    floor: true
+  # Week 6
+  - date: 2027-01-19
+    minutes: 30
+    title: "DoorDash · Coding: nearest coordinate with binary search"
+    detail: "5: Say the sort-and-search plan; 20: Code it with tests; 5: Compare with the model answer"
+    questions: [nearest-coordinate-binary-search]
+    floor: true
+  - date: 2027-01-21
+    minutes: 30
+    title: "DoorDash · Behavioural out loud"
+    detail: "20: Say a hard project, a failure and one AI story in two minutes each; 5: Answer 'why DoorDash' again, tighter; 5: Write five questions for them"
+    questions: [most-challenging-project, tell-me-about-a-failure]
+    floor: true
+  - date: 2027-01-23
+    minutes: 45
+    title: "DoorDash · Mock AI Code Craft"
+    detail: "5: Pick an unseen prompt from the dossier's list; 35: Build it with your AI tool, narrating as if an interviewer were watching; 5: Score yourself on plan, verification and trade-offs"
+    floor: true
+  - date: 2027-01-24
+    minutes: 45
+    title: "DoorDash · Design mock: real-time Dasher tracking"
+    detail: "35: A full design round against the clock; 10: Compare, then redraw the weakest part"
+    questions: [design-dasher-realtime-tracking]
+    floor: true
+  # Week 7
+  - date: 2027-01-30
+    minutes: 45
+    title: "DoorDash · Mock debugging and coding"
+    detail: "20: Debug an unseen small codebase with failing tests; 20: One timed problem from the bank; 5: Score both and list the gaps"
+    floor: true
+  - date: 2027-01-31
+    minutes: 45
+    title: "DoorDash · Full loop rehearsal"
+    detail: "15: Add one extension to your DAG engine with AI, narrating; 20: Review the review-system design from memory; 10: Two stories out loud"
+    floor: true
+  # Last days: review only
+  - date: 2027-02-07
+    minutes: 45
+    title: "DoorDash · Final review"
+    detail: "15: Re-read your AI Code Craft builds and what you checked; 15: Redraw the review-system design; 15: Say the two best stories out loud"
+    floor: true

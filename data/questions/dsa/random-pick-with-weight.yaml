@@ -1,0 +1,20 @@
+slug: random-pick-with-weight
+title: Random Pick with Weight
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: random-pick-with-weight
+prompt: |
+  Given an array of positive weights, implement a pick that returns index i with probability w[i] divided by the sum of all weights.
+follow_ups: []
+academy:
+- T1
+- T2
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

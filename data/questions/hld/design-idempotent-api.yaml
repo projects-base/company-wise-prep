@@ -7,6 +7,8 @@ tags:
 - consistency
 - failure-handling
 - transactions
+- payments
+- retries
 leetcode: null
 prompt: |
   Design an API that handles idempotency: duplicate requests, data consistency, failure scenarios.
@@ -26,3 +28,9 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://leetcode.com/discuss/post/7545165/
+- company: doordash
+  role: New Grad 2026 (26NG)
+  round: System design round 4
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8

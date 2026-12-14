@@ -1,0 +1,19 @@
+slug: nxn-grid-dasher-least-time
+title: Dasher least time on an NxN grid
+type: DSA
+difficulty: medium
+tags:
+- bfs
+- grid
+leetcode: null
+prompt: |
+  Find the least time for a Dasher to travel across an N by N grid.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

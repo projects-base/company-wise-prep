@@ -1,0 +1,28 @@
+slug: mice-and-cheese
+title: Mice and Cheese
+type: DSA
+difficulty: medium
+tags:
+- array
+- greedy
+- sorting
+- heap-(priority-queue)
+- company-tag-list
+leetcode: mice-and-cheese
+prompt: |
+  Two mice share n pieces of cheese, each piece worth a known amount to each mouse. The first mouse must eat exactly k pieces and the second eats the rest: maximise the total reward.
+follow_ups: []
+academy: [T3, T6]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

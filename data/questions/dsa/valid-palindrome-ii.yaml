@@ -1,0 +1,20 @@
+slug: valid-palindrome-ii
+title: Palindrome after deleting at most one character
+type: DSA
+difficulty: easy
+tags:
+- string
+- two-pointers
+leetcode: valid-palindrome-ii
+prompt: |
+  Return true if the string can become a palindrome after deleting at most one character.
+follow_ups: []
+academy:
+- T1
+sightings:
+- company: doordash
+  role: Software Engineer, Entry level
+  round: Online assessment
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-d385f3

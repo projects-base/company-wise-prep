@@ -1,0 +1,29 @@
+slug: largest-rectangle-in-histogram
+title: Largest Rectangle in Histogram
+type: DSA
+difficulty: hard
+tags:
+- array
+- stack
+- monotonic-stack
+- range-minimum/maximum-query
+- company-tag-list
+leetcode: largest-rectangle-in-histogram
+prompt: |
+  Given bar heights of a histogram where each bar has width 1, return the area of the largest rectangle that fits inside it.
+follow_ups: []
+academy:
+- T2
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

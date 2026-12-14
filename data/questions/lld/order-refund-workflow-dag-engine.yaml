@@ -1,0 +1,89 @@
+slug: order-refund-workflow-dag-engine
+title: 'AI Code Craft: order-refund workflow engine over a DAG of rules'
+type: LLD
+difficulty: hard
+tags:
+- dag
+- workflow
+- ai-assisted
+- rules-engine
+- api
+prompt: |
+  With your own IDE and AI tools, build a running service that reads an order's status from an API and evaluates a DAG of rules to choose an action (refund, close, escalate). Minimum: a late order triggers a refund.
+follow_ups:
+- Support partial refunds
+- 'Repeated upstream API calls: reduce the impact and the user wait time'
+- Run it, curl it, explain the response and show the refund triggered
+- Add new node types such as cancel
+- Repeated upstream API calls and shorter user wait when slow
+- Recap design and draw an ASCII architecture diagram
+academy:
+- E5
+- F7
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: AI Code Craft
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+- company: doordash
+  role: Software Engineer
+  round: AI Code Craft
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+- company: doordash
+  role: Software Engineer
+  round: AI Code Craft
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Software Engineer
+  round: AI Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-rounds-debugging-food-review-design-ai-coding-with-a-dag-bq
+- company: doordash
+  role: Software Engineer
+  round: AI Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-refund-server-donation-design-and-debugging
+- company: doordash
+  role: Software Engineer (USA)
+  round: AI Code Craft
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7401147
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: AI Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Software Engineer (general)
+  round: AI Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/doordash-ai-codecraft-interview-8-experiences-3dy1ej4o0y
+- company: doordash
+  role: Software Engineer, mid-level SWE II Backend E4 (USA)
+  round: AI Code Craft
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/7401147/usa-doordash-onsite-ai-codecraft-by-anon-bods/
+- company: doordash
+  role: Software Engineer
+  round: Order Support Decision Engine (rule DAG + order status API)
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (AI-assisted onsite)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

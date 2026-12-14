@@ -1,0 +1,20 @@
+slug: debug-code-with-optimizations
+title: Debug code and then optimise it
+type: DOMAIN
+difficulty: medium
+tags:
+- debugging
+- optimization
+leetcode: null
+prompt: |
+  You get a short program that fails its tests for several reasons. Find and fix each bug first, then make it faster and state the new complexity.
+follow_ups: []
+academy:
+- C4
+sightings:
+- company: doordash
+  role: Backend Engineer
+  round: Debugging
+  seen_on: 2025-09
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7203153

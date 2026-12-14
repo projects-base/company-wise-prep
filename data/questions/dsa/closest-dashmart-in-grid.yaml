@@ -1,0 +1,77 @@
+slug: closest-dashmart-in-grid
+title: Closest DashMart for each location in a city grid
+type: DSA
+difficulty: medium
+tags:
+- bfs
+- multi-source-bfs
+- matrix
+- grid
+prompt: |
+  Given a grid of open roads, blocked roads and DashMarts, return for each query location the distance to its closest DashMart, or -1 when none is reachable.
+follow_ups:
+- Return all equidistant closest locations
+- 'Repeated queries: multi-source BFS'
+- Find the DashMart that serves the most customers
+- Equidistant ties
+- Multi-source BFS for repeated queries
+- Why BFS rather than DFS?
+- Batched distance queries
+- New blocked road appears
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-phone-interview
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2025-10
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-interview-question
+- company: doordash
+  role: Senior Engineer (Seattle)
+  round: Coding
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-senior-engineer-details-about-code-craft-and-system-design
+- company: doordash
+  role: Software Engineer
+  round: Phone screen
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6855674
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2025-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7291490
+- company: doordash
+  role: SDE
+  round: Online assessment (Nearest Dashmart) (month estimated)
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://oavoservice.com/en/articles/doordash-2026-interview-experience-summary
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: New Grad 2026 (26NG)
+  round: Coding round 1 (new grad; generic question)
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (OA and phone)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

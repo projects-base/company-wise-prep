@@ -1,0 +1,22 @@
+slug: design-order-tracking-system
+title: Design real-time order tracking
+type: HLD
+difficulty: medium
+tags:
+- websocket
+- kafka
+- geohash
+leetcode: null
+prompt: |
+  Design the backend for real-time order tracking: WebSockets, Kafka location ingestion, geohashing, consistency vs latency.
+follow_ups: []
+academy:
+- W4
+- F3
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Onsite system design)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

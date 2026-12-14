@@ -1,0 +1,21 @@
+slug: code-craft-build-api-from-data
+title: 'Code craft round: write a clean, runnable API on provided data'
+type: LLD
+difficulty: medium
+tags:
+- code-craft
+- api
+- oop
+leetcode: null
+prompt: |
+  Write an API based on provided data; code must be clean, commented and runnable. HR said straight DSA would not be asked, so OOP, design patterns and LLD were the focus.
+follow_ups: []
+academy:
+- E5
+sightings:
+- company: doordash
+  role: Backend SWE, E4
+  round: Onsite code craft round (comment attribution partly unclear)
+  seen_on: 2025-03
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-onsite-debugging-and-code-crafting-nfxykoye

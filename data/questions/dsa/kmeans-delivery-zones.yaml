@@ -1,0 +1,18 @@
+slug: kmeans-delivery-zones
+title: K-means delivery zones
+type: DSA
+difficulty: medium
+tags:
+- clustering
+leetcode: null
+prompt: |
+  Cluster delivery locations into k zones using k-means.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Phone and onsite)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

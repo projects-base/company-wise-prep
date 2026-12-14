@@ -1,0 +1,19 @@
+slug: dasher-city-travel-weighted-nodes
+title: Dasher travel between cities with weighted nodes
+type: DSA
+difficulty: medium
+tags:
+- graph
+- shortest-path
+leetcode: null
+prompt: |
+  Find the cheapest Dasher route between cities where nodes carry weights.
+follow_ups: []
+academy: [T4]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

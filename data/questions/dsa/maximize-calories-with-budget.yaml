@@ -1,0 +1,19 @@
+slug: maximize-calories-with-budget
+title: Maximize calories within a budget (knapsack variant)
+type: DSA
+difficulty: medium
+tags:
+- dp
+- knapsack
+leetcode: null
+prompt: |
+  Choose items to maximise total calories without exceeding a budget.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer E4 (USA)
+  round: Phone screen
+  seen_on: 2025-04
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6637658

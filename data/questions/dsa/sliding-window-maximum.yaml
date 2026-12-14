@@ -9,6 +9,7 @@ tags:
 - aggregate-list
 - monotonic-queue
 - streaming
+- company-tag-list
 leetcode: sliding-window-maximum
 prompt: |
   Maximum of every window of k consecutive elements.
@@ -34,3 +35,9 @@ sightings:
   seen_on: 2026-07
   confidence: claimed
   source: https://www.techinterview.org/post/3233476792/how-tower-research-capital-interviews-engineers/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

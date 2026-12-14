@@ -1,0 +1,20 @@
+slug: dasher-minimum-vehicle-capacity
+title: Minimum vehicle capacity from weighted pickup and drop-off events
+type: DSA
+difficulty: easy
+tags:
+- prefix-sum
+- intervals
+leetcode: null
+prompt: |
+  Given weighted pickup and drop-off events, find the minimum vehicle capacity required (maximum running load).
+follow_ups: []
+academy:
+- T1
+sightings:
+- company: doordash
+  role: SDE
+  round: Online assessment (month estimated)
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://oavoservice.com/en/articles/doordash-2026-interview-experience-summary

@@ -1,0 +1,26 @@
+slug: buddy-strings
+title: Buddy Strings
+type: DSA
+difficulty: easy
+tags:
+- string
+- hash-map
+leetcode: buddy-strings
+prompt: |
+  Can two letters of s be swapped so that it equals goal?
+follow_ups: []
+academy:
+- T1
+sightings:
+- company: doordash
+  role: SDE
+  round: Onsite coding
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://roundz.substack.com/p/interview-experience-89-doordash-sde
+- company: doordash
+  role: Software Engineer
+  round: LeetCode company-tag list (all time, October 2026 snapshot)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

@@ -6,6 +6,11 @@ tags:
 - storage
 - bitmap
 - os
+- hash-table
+- string
+- design
+- trie
+- company-tag-list
 leetcode: null
 prompt: |
   How a file is stored on disk, free-space tracking (bitmaps, chunks) - storage fundamentals rather than scale buzzwords.
@@ -18,3 +23,21 @@ sightings:
   seen_on: 2026-05
   confidence: claimed
   source: https://leetcode.com/discuss/post/8300781/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/six-months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

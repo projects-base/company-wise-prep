@@ -5,6 +5,7 @@ difficulty: medium
 tags:
 - failure
 - ownership
+- values
 leetcode: null
 prompt: |
   Tell me about an instance where you failed to deliver what you were supposed to and how you handled it.
@@ -29,3 +30,15 @@ sightings:
   seen_on: 2021-03
   confidence: claimed
   source: https://www.glassdoor.com/Interview/Deliveroo-Interview-E1053365-RVW44703029.htm
+- company: doordash
+  role: Software Engineer
+  round: Hiring manager
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Hiring manager and values
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4

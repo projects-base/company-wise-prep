@@ -1,0 +1,74 @@
+slug: resilient-api-aggregator
+title: 'Code Craft: aggregate user, payment and address services with partial failure'
+type: LLD
+difficulty: medium
+tags:
+- rest-api
+- resilience
+- timeouts
+- retries
+- concurrency
+- api
+prompt: |
+  Implement an endpoint that takes a user id, calls the consumer, payment and address services and returns one combined response. A consumer failure returns 500; payment or address failures return partial data.
+follow_ups:
+- 'Timeouts: retry or drop?'
+- Check HTTP status as well as exceptions
+- Call the services in parallel
+- Test each upstream failing on its own
+- Parse a fixed text response from one upstream
+- Multithreading
+- Retries per status code
+academy:
+- I3
+- B5
+- W7
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Code Craft
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+- company: doordash
+  role: Software Engineer
+  round: Code Craft
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Software Engineer
+  round: Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-code-craft-bootstrap-and-partial-responses
+- company: doordash
+  role: Software Engineer E4 full stack (Seattle)
+  round: Code Craft
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-e4-full-stack-oct-2026
+- company: doordash
+  role: SDE2 Backend
+  round: Code Craft
+  seen_on: 2024-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/5876691/Doordash-onsite-or-SDE2-Backend-or-Reject/
+- company: doordash
+  role: Software Engineer (general)
+  round: Phone screen (Bootstrap API)
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/doordash-swe-phone-screen-bootstrap-api-parsing-1-experience-1aendmhxyb
+- company: doordash
+  role: Software Engineer
+  round: Code Craft
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Phone and onsite code craft)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

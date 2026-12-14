@@ -6,12 +6,18 @@ tags:
 - tree
 - dfs
 - recursion
+- binary-tree
+- dp
+- company-tag-list
 leetcode: binary-tree-maximum-path-sum
 prompt: |
   Maximum sum of any path in a binary tree.
 follow_ups:
 - All-negative trees.
 - How would you unit-test these edge cases?
+- Only leaf nodes are live
+- A valid path must contain exactly two live nodes
+- Any node can be live
 academy: []
 sightings:
 - company: microsoft
@@ -26,3 +32,33 @@ sightings:
   seen_on: 2025-03
   confidence: claimed
   source: https://roundz.substack.com/p/microsoft-senior-software-engineer-63
+- company: doordash
+  role: SDE
+  round: Onsite coding
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://roundz.substack.com/p/interview-experience-89-doordash-sde
+- company: doordash
+  role: Software Engineer
+  round: LeetCode company-tag list (all time, October 2026 snapshot)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: SDE
+  round: Online assessment (Alive Nodes Max Path Sum) (month estimated)
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://oavoservice.com/en/articles/doordash-2026-interview-experience-summary
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

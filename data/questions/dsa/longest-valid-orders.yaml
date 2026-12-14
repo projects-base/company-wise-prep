@@ -1,0 +1,19 @@
+slug: longest-valid-orders
+title: Longest valid orders
+type: DSA
+difficulty: medium
+tags:
+- sliding-window
+leetcode: null
+prompt: |
+  Given a sequence of orders flagged valid or invalid, return the length of the longest contiguous run of valid orders. The original is only a title, so confirm the validity rule with the interviewer.
+follow_ups: []
+academy:
+- T1
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

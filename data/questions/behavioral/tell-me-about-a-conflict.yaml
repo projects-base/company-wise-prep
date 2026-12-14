@@ -6,6 +6,7 @@ tags:
 - googleyness
 - conflict
 - teamwork
+- values
 leetcode: null
 prompt: |
   Describe a disagreement with a colleague or manager, how you resolved it and the outcome.
@@ -72,3 +73,33 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/
+- company: doordash
+  role: SDE
+  round: Hiring manager / values
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://roundz.substack.com/p/interview-experience-89-doordash-sde
+- company: doordash
+  role: Software Engineer
+  round: Hiring manager / values
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Senior Engineer (Seattle)
+  round: Hiring manager / values
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-senior-engineer-details-about-code-craft-and-system-design
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Hiring manager and values
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: New Grad 2026 (26NG)
+  round: Behavioral round 5
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8

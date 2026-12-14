@@ -1,0 +1,21 @@
+slug: making-a-large-island
+title: Making A Large Island
+type: DSA
+difficulty: hard
+tags:
+- array
+- depth-first-search
+- breadth-first-search
+- union-find
+leetcode: making-a-large-island
+prompt: |
+  In a binary grid you may change at most one 0 to 1. Return the size of the largest island of connected 1s you can end up with.
+follow_ups: []
+academy: [T4]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

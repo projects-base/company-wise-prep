@@ -1,0 +1,19 @@
+slug: restaurant-menu-path-tree
+title: Restaurant menu paths in a tree
+type: DSA
+difficulty: medium
+tags:
+- tree
+- dfs
+leetcode: null
+prompt: |
+  Return the path to menu items in a restaurant menu tree.
+follow_ups: []
+academy: [T4]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

@@ -1,0 +1,19 @@
+slug: maximum-path-quality-of-a-graph
+title: Maximum Path Quality of a Graph
+type: DSA
+difficulty: hard
+tags:
+- company-tag-list
+leetcode: maximum-path-quality-of-a-graph
+prompt: |
+  In an undirected graph with node values and timed edges, find the best total value of distinct nodes on a trip that starts and ends at node 0 within a time limit.
+follow_ups: []
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

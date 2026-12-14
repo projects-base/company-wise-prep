@@ -1,0 +1,18 @@
+slug: implement-trie-prefix-tree
+title: Implement Trie (Prefix Tree)
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: implement-trie-prefix-tree
+prompt: |
+  Build a trie that supports inserting a word, checking whether a whole word is stored, and checking whether any stored word starts with a given prefix.
+follow_ups: []
+academy: [T5]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

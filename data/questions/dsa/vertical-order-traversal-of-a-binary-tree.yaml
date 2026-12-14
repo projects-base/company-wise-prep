@@ -8,6 +8,10 @@ tags:
 - sorting
 - tree
 - hashmap
+- hash-table
+- depth-first-search
+- breadth-first-search
+- company-tag-list
 leetcode: vertical-order-traversal-of-a-binary-tree
 prompt: |
   Return the vertical order traversal of a binary tree, sorting nodes that share a row and column by value.
@@ -27,3 +31,15 @@ sightings:
   seen_on: 2024-07
   confidence: claimed
   source: https://www.glassdoor.co.nz/Interview/Deliveroo-Interview-E1053365-RVW89819495.htm
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

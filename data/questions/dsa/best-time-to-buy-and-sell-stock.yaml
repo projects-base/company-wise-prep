@@ -5,6 +5,7 @@ difficulty: easy
 tags:
 - array
 - dp
+- company-tag-list
 leetcode: best-time-to-buy-and-sell-stock
 prompt: |
   Maximum profit with at most one transaction.
@@ -19,3 +20,9 @@ sightings:
   seen_on: 2025-04
   confidence: claimed
   source: https://leetcode.com/discuss/post/6603526/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

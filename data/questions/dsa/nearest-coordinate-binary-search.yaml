@@ -1,0 +1,27 @@
+slug: nearest-coordinate-binary-search
+title: Find the nearest coordinate efficiently
+type: DSA
+difficulty: medium
+tags:
+- hash-map
+- binary-search
+- geometry
+- sorting
+prompt: |
+  Given coordinates, find the nearest coordinate efficiently (solved with a hash map and binary search).
+follow_ups: []
+academy:
+- T2
+sightings:
+- company: doordash
+  role: Backend SDE-2 (India)
+  round: Technical screen
+  seen_on: 2026-05
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+- company: doordash
+  role: SDE
+  round: Online assessment (Closest Straight City) (month estimated)
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://oavoservice.com/en/articles/doordash-2026-interview-experience-summary

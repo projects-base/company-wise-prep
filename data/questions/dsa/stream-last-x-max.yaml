@@ -1,0 +1,20 @@
+slug: stream-last-x-max
+title: Maximum over the last X items of a stream
+type: DSA
+difficulty: medium
+tags:
+- monotonic-deque
+- stream
+leetcode: null
+prompt: |
+  Maintain the maximum of the last X values in a data stream.
+follow_ups: []
+academy:
+- T2
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

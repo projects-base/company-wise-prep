@@ -1,0 +1,25 @@
+slug: meeting-scheduler
+title: Meeting Scheduler
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: meeting-scheduler
+prompt: |
+  Two people each list their free time slots. Return the earliest slot that fits both and lasts at least a given duration, or an empty result if there is none.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

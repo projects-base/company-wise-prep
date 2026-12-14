@@ -1,0 +1,35 @@
+slug: longest-increasing-path-in-a-matrix
+title: Longest Increasing Path in a Matrix
+type: DSA
+difficulty: hard
+tags:
+- dfs
+- memoization
+- matrix
+- company-tag-list
+leetcode: longest-increasing-path-in-a-matrix
+prompt: |
+  Find the length of the longest strictly increasing path in a matrix.
+follow_ups: []
+academy:
+- T4
+- T6
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: LeetCode company-tag list (all time, October 2026 snapshot)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/six-months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

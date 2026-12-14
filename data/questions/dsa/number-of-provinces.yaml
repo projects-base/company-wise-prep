@@ -1,0 +1,30 @@
+slug: number-of-provinces
+title: Number of Provinces
+type: DSA
+difficulty: medium
+tags:
+- graph
+- dfs
+- union-find
+- dsu
+leetcode: number-of-provinces
+prompt: |
+  Count the connected components (provinces) in an adjacency matrix.
+follow_ups:
+- Solve with DFS, then with union-find
+- Solve with DFS, then discuss the DSU optimisation.
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer 2 (Pune, India)
+  round: Technical screen
+  seen_on: 2025-01
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6352727/DoorDash-or-SE2-or-India-or-Rejected/
+- company: doordash
+  role: Software Engineer 2 (Pune)
+  round: Technical screen (month estimated)
+  seen_on: 2025-02
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6352727/

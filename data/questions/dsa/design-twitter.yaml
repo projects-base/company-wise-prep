@@ -1,0 +1,19 @@
+slug: design-twitter
+title: Design Twitter
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: design-twitter
+prompt: |
+  Design a small Twitter with post, follow, unfollow and a news feed that returns the 10 most recent tweets from the user and the people they follow.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

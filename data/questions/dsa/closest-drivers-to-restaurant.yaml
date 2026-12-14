@@ -1,0 +1,20 @@
+slug: closest-drivers-to-restaurant
+title: Closest drivers to a restaurant
+type: DSA
+difficulty: medium
+tags:
+- heap
+- geometry
+leetcode: null
+prompt: |
+  Return the k drivers closest to a given restaurant location.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

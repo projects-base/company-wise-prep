@@ -1,0 +1,18 @@
+slug: team-formation
+title: Team formation
+type: DSA
+difficulty: medium
+tags:
+- greedy
+leetcode: null
+prompt: |
+  The statement is not published beyond its title. Treat it as: split players with given skill levels into teams of size k under a grouping rule (commonly consecutive skill levels), and decide or count what is possible.
+follow_ups: []
+academy: [T6]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Online assessment)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

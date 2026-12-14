@@ -6,10 +6,13 @@ tags:
 - ai
 - why-microsoft
 - productivity
+- ai-assisted
+- code-craft
 leetcode: null
 prompt: |
   Why Microsoft? How are AI tools helping you in your projects? One non-technical skill you want to improve.
-follow_ups: []
+follow_ups:
+- Ask the recruiter what AI access is provided; one candidate's API key expired after 3 hours
 academy: []
 sightings:
 - company: microsoft
@@ -24,3 +27,40 @@ sightings:
   seen_on: 2025-05
   confidence: claimed
   source: https://leetcode.com/discuss/post/6857757/deliveroo-interview-experience-l6-staff-wmn08/
+- company: doordash
+  role: Software Engineer
+  round: Hiring manager / values
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Software Engineer E4 full stack (Seattle)
+  round: Hiring manager / values
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-e4-full-stack-oct-2026
+- company: doordash
+  role: Software Engineer L4 (India)
+  round: Recruiter screen (month estimated)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://www.aced.io/experiences/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer, Mid level
+  round: Recruiter screen
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Hiring manager
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Software Engineer (level not stated)
+  round: 'Virtual onsite (4 rounds: AI Code Craft, debugging, system design, behavioral); year of report
+    not stated, estimated'
+  seen_on: 2025-09
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-virtual-onsite-interview-zhq0owce

@@ -1,0 +1,18 @@
+slug: jump-game-ii
+title: Jump Game II
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: jump-game-ii
+prompt: |
+  Each array value is the maximum jump length from that index. Return the minimum number of jumps needed to reach the last index, which is always reachable.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

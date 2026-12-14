@@ -78,8 +78,9 @@ Published examples: a [missed deadline](#/q/missed-a-deadline), a [challenge you
 ## 6d. If it turns out to be DoorDash's process
 
 - DoorDash (Mar 2026): one 60-minute AI-assisted session replaces traditional coding; agent mode allowed, starter code in your language. Whether India uses it is unknown.
-- Reported recurring rounds, held in `data/_staging/held/doordash.json` (not merged): food review and voting system design, API aggregator, refund workflow DAG, Dasher payout, and debugging broken services.
-- Practice then: one timed session with your AI tool where you state the plan, verify every change and narrate trade-offs.
+- DoorDash now has its own company page, dossier and plan (researched 14 Dec 2026): see the DoorDash dossier and the `doordash-2027-02` campaign.
+- Its reported rounds are in the bank: food review and voting system design, API aggregator, refund workflow DAG, Dasher payout, and debugging broken services.
+- Both plans run side by side. If the referral turns out to use DoorDash's process, shift the Deliveroo time to the DoorDash plan.
 
 ## 7. Strategy
 

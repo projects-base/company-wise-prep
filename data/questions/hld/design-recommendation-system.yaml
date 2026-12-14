@@ -1,0 +1,18 @@
+slug: design-recommendation-system
+title: Design a recommendation system
+type: HLD
+difficulty: medium
+tags:
+- recommendation
+leetcode: null
+prompt: |
+  Design a recommendation system.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer, Entry level
+  round: System design (month estimated)
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-ad8fea

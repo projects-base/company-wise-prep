@@ -1,0 +1,18 @@
+slug: design-add-and-search-words-data-structure
+title: Design Add and Search Words Data Structure
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: design-add-and-search-words-data-structure
+prompt: |
+  Design a structure that supports adding words and searching for a word where a dot in the search pattern matches any single letter.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

@@ -1,0 +1,27 @@
+slug: minimum-number-of-steps-to-make-two-strings-anagram
+title: Minimum Number of Steps to Make Two Strings Anagram
+type: DSA
+difficulty: medium
+tags:
+- hash-table
+- string
+- counting
+- company-tag-list
+leetcode: minimum-number-of-steps-to-make-two-strings-anagram
+prompt: |
+  Given two strings of equal length, find the minimum number of characters in the second string that must be replaced to make it an anagram of the first.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

@@ -1,0 +1,19 @@
+slug: time-range-five-minute-increments
+title: Time range in 5 minute increments
+type: DSA
+difficulty: medium
+tags:
+- time
+- simulation
+leetcode: null
+prompt: |
+  Given a start time and an end time, list the time slots at 5 minute increments between them (assume HH:mm input, start rounded up to the next 5 minutes, end included, wrapping past midnight).
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

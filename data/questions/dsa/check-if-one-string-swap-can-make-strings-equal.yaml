@@ -1,0 +1,20 @@
+slug: check-if-one-string-swap-can-make-strings-equal
+title: Check if One String Swap Can Make Strings Equal
+type: DSA
+difficulty: easy
+tags:
+- hash-table
+- string
+- counting
+leetcode: check-if-one-string-swap-can-make-strings-equal
+prompt: |
+  Given two equal-length strings, return true if they can be made equal by swapping at most one pair of characters in one of them.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

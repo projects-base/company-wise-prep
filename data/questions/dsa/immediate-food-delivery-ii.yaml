@@ -1,0 +1,31 @@
+slug: immediate-food-delivery-ii
+title: Immediate Food Delivery II
+type: DSA
+difficulty: medium
+tags:
+- database
+- company-tag-list
+leetcode: immediate-food-delivery-ii
+prompt: |
+  In a Delivery table, an order is immediate when its order date equals the preferred delivery date. Return the percentage of customers whose first order was immediate, rounded to two decimals.
+follow_ups: []
+academy: [Q2, Q3]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

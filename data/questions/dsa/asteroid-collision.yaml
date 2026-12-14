@@ -1,0 +1,21 @@
+slug: asteroid-collision
+title: Asteroid Collision
+type: DSA
+difficulty: medium
+tags:
+- array
+- stack
+- simulation
+leetcode: asteroid-collision
+prompt: |
+  Asteroids in a row move left (negative) or right (positive) at the same speed, and the smaller one explodes in a collision (both if equal). Return the asteroids that survive.
+follow_ups: []
+academy:
+- T2
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

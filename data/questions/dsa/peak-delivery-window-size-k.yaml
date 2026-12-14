@@ -1,0 +1,19 @@
+slug: peak-delivery-window-size-k
+title: Peak delivery window of size K
+type: DSA
+difficulty: medium
+tags:
+- sliding-window
+leetcode: null
+prompt: |
+  Find the peak delivery window of size K from timestamped orders.
+follow_ups: []
+academy:
+- T1
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Online assessment)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

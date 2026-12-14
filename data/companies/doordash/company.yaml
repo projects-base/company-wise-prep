@@ -1,0 +1,858 @@
+slug: doordash
+name: DoorDash
+aliases:
+- DoorDash India
+- Caviar
+leetcode_company: DoorDash
+researched_on: '2026-12-14'
+domain_notes: Local commerce marketplace (consumers, merchants, Dashers) that also owns Wolt (2022) and Deliveroo (Oct 2025). India
+  engineering is a new Product Engineering team in Hyderabad (plus Pune data-platform roles). The Hyderabad backend postings are language-agnostic,
+  Pune names Go, Java or Python, and the engineering blog shows Kotlin microservices on gRPC, Kafka, CockroachDB and Redis (2020-2024).
+  Every 2026 posting expects AI coding tools as the default way of working, and the interview now lets you use them.
+values:
+- name: Be an owner
+  source: https://careers.doordash.com/?p=13
+- name: Dream big, start small
+  source: https://careers.doordash.com/?p=13
+- name: Choose optimism, and have a plan
+  source: https://careers.doordash.com/?p=13
+- name: Customer-obsessed
+  source: https://careers.doordash.com/?p=13
+- name: Get 1% better every day (third-party Comparably only)
+  source: https://www.comparably.com/companies/doordash/mission
+roles:
+- role: Software Engineer, Backend (Hyderabad, 3+ years)
+  level: SWE (E3/E4 range)
+  loop:
+  - round: Recruiter screen
+    type: HIRING_MANAGER
+    duration_min: 30
+    assesses: Background, interest and logistics; the 30 minutes is from a third-party guide.
+    confidence: claimed
+    source: https://www.tryexponent.com/guides/doordash-software-engineer-interview
+    seen_on: 2026-12
+  - round: Technical screen (older format, may be replaced)
+    type: DSA
+    duration_min: 60
+    assesses: Coding on a shared platform; third-party only. DoorDash says traditional coding rounds are being replaced by the AI-assisted
+      session.
+    confidence: claimed
+    source: https://tryexponent.com/blog/doordash-interview-process
+    seen_on: 2026-12
+  - round: AI-assisted engineering working session (Code Craft)
+    type: LLD
+    duration_min: 60
+    assesses: 'Announced 19 Mar 2026 as replacing the traditional coding rounds. Bring your own machine, IDE and AI tools (Cursor, Claude
+      Code, Codex) for a realistic task. Judged on working in an unfamiliar codebase, trade-offs, ambiguity, checking AI output rigorously
+      and explaining your reasoning. Reported tasks: an order-refund rules engine over a DAG, a Dasher payout service, an API aggregator
+      with partial failure, live Dasher location over SSE. Read through a mirror and search snippets, not the original post.'
+    confidence: claimed
+    source: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+    seen_on: 2026-03
+  - round: Debugging round
+    type: DOMAIN
+    assesses: 'Open a small unfamiliar codebase, find and fix the bugs, make failing tests pass and sometimes optimise afterwards. Reported
+      repeatedly: a broken round-robin router, a Dasher assignment service (random pick and remove), a map-based bug bash.'
+    confidence: claimed
+    source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+    seen_on: 2026-07
+  - round: System design and domain knowledge
+    type: HLD
+    duration_min: 60
+    assesses: 'Most-reported prompts: food review, voting and reward system; distributed job scheduler; ads click aggregator; donation
+      platform. One India SDE-2 report (3.5 years) was rejected after a table-count follow-up although the design went well.'
+    confidence: claimed
+    source: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+    seen_on: 2026-05
+  - round: Hiring manager and values
+    type: HIRING_MANAGER
+    assesses: Project deep dive plus values stories (ownership, conflict, failure, production incident) and "how do AI tools help you?".
+    confidence: claimed
+    source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+    seen_on: 2026-09
+  - round: 'Reported, India SDE-2 backend (3.5 years), May 2026: debugging, system design and domain, hiring manager'
+    type: HLD
+    assesses: The only India backend loop found in full; rejected after the design follow-up.
+    confidence: claimed
+    source: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+    seen_on: 2026-05
+  - round: Reported, four-round virtual onsite with an AI-assisted round (Aug 2026)
+    type: LLD
+    assesses: Debugging, food review design, AI coding with a DAG, behavioural.
+    confidence: claimed
+    source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+    seen_on: 2026-08
+  bar: 'No bar is published for India. The posting asks for ownership, bias for action, pragmatic speed and quality trade-offs, product
+    sense and SOA with unit testing (Dec 2026). Inference from the reports: a working, tested solution in an hour, explained out loud,
+    with AI output checked rather than trusted, beats raw algorithm speed.'
+official:
+  hiring_process:
+  - step: Recruiter screen (about 30 min)
+    detail: Background and logistics. Duration is from third-party guides.
+    source: https://www.tryexponent.com/guides/doordash-software-engineer-interview
+  - step: Technical screen
+    detail: Reported as about 1 hour on a shared coding tool. Third-party only; DoorDash says traditional coding rounds are being replaced
+      by the AI-assisted session.
+    source: https://tryexponent.com/blog/doordash-interview-process
+  - step: AI-assisted engineering working session (60 min)
+    detail: Replaces traditional algorithmic coding rounds (announced 2026-03-19). Candidate uses own machine, IDE and AI tools (Cursor,
+      Claude Code, Codex) on a realistic task resembling day-to-day work. Assesses working in unfamiliar codebases, practical trade-offs,
+      handling ambiguity, rigorously checking AI output, explaining reasoning.
+    source: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+  - step: Virtual onsite
+    detail: 'Mix depends on level: coding or working session, system design, behavioral/values. Varies by team; confirm with recruiter.
+      Third-party description.'
+    source: https://www.designgurus.io/answers/detail/what-is-the-doordash-interview-process-like-round-by-round
+  interview_tips:
+  - text: Bring your own machine, preferred IDE and AI tools; AI use is expected in the working session.
+    source: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+  - text: Interviewers are trained to judge how you work, not only whether the output is correct. Narrate your reasoning.
+    source: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+  - text: Scope is kept small enough to finish meaningfully in the hour; expectations are set in advance, so ask the recruiter for format
+      details.
+    source: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+  - text: Validate AI-generated code rigorously and state trade-offs when requirements are ambiguous.
+    source: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+  - text: Postings stress ownership, bias for action and pragmatic speed/quality trade-offs; prepare behavioural stories on these.
+    source: https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+  job_postings:
+  - title: Senior Software Engineer, Backend
+    team: Product Engineering (new India team)
+    location: Hyderabad, India
+    url: https://job-boards.greenhouse.io/doordashindia/jobs/8146493
+    accessed: '2026-12-14'
+    required:
+    - B.S./M.S./PhD in CS or equivalent
+    - 5+ years industry experience with backend tech stacks
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC; AI is the default way of working
+    - Ownership and bias for action; idea to production
+    - Product and business sense; pragmatic speed/quality trade-offs
+    - Analyze and improve efficiency, scalability, stability of system resources
+    - Service-oriented architecture, REST or gRPC APIs, unit testing, architectural design
+    - SQL and NoSQL (e.g. Postgres, Redis, Elasticsearch, RabbitMQ)
+    - Clear communication across time zones
+    preferred: []
+    skills:
+    - ai-coding-tools
+    - architecture-design
+    - backend
+    - communication
+    - elasticsearch
+    - grpc
+    - mentoring
+    - nosql
+    - ownership
+    - postgres
+    - rabbitmq
+    - redis
+    - rest
+    - scalability
+    - soa
+    - sql
+    - unit-testing
+  - title: Software Engineer, Backend
+    team: Product Engineering (new India team)
+    location: Hyderabad, India
+    url: https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+    accessed: '2026-12-14'
+    required:
+    - B.S./M.S./PhD in CS or equivalent
+    - 3+ years industry experience with backend tech stacks
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC; AI is the default way of working
+    - Ownership and bias for action; idea to production
+    - Product and business sense; pragmatic speed/quality trade-offs
+    - Analyze and improve efficiency, scalability, stability of system resources
+    - Service-oriented architecture, REST or gRPC APIs, unit testing, architectural design
+    - SQL and NoSQL (e.g. Postgres, Redis, Elasticsearch, RabbitMQ)
+    - Clear communication across time zones
+    preferred: []
+    skills:
+    - ai-coding-tools
+    - architecture-design
+    - backend
+    - communication
+    - elasticsearch
+    - grpc
+    - nosql
+    - ownership
+    - postgres
+    - rabbitmq
+    - redis
+    - rest
+    - scalability
+    - soa
+    - sql
+    - unit-testing
+  - title: Software Engineer, Backend
+    team: Data platform / cost efficiency & governance
+    location: Pune, India
+    url: https://job-boards.greenhouse.io/doordashindia/jobs/8430119
+    accessed: '2026-12-14'
+    required:
+    - B.E./B.Tech/M.E./M.Tech/PhD in CS or equivalent
+    - 3+ years with CS fundamentals and one of Go, Java, Python
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC
+    - Prior experience in big data infrastructure, cost efficiency & governance
+    - Improving efficiency, scalability, stability of data platforms
+    - Building or operating backend systems in production
+    preferred:
+    - Open-source data tech such as Spark, Clickhouse, Iceberg, Airflow
+    skills:
+    - ai-coding-tools
+    - airflow
+    - backend
+    - big-data
+    - clickhouse
+    - go
+    - iceberg
+    - java
+    - python
+    - scalability
+    - spark
+  - title: Senior Software Engineer, Backend
+    team: Data platform / cost efficiency & governance
+    location: Pune, India
+    url: https://job-boards.greenhouse.io/doordashindia/jobs/8325375
+    accessed: '2026-12-14'
+    required:
+    - B.E./B.Tech/M.E./M.Tech/PhD in CS or equivalent
+    - 6+ years with CS fundamentals and one of Go, Java, Python
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC
+    - Prior experience in big data infrastructure, cost efficiency & governance
+    - Improving efficiency, scalability, stability of data platforms
+    - Building or operating backend systems in production
+    preferred:
+    - Open-source data tech such as Spark, Clickhouse, Iceberg, Airflow
+    skills:
+    - ai-coding-tools
+    - airflow
+    - backend
+    - big-data
+    - clickhouse
+    - go
+    - iceberg
+    - java
+    - python
+    - scalability
+    - spark
+  - title: Software Engineer, Data Engineering
+    team: Data Engineering
+    location: Hyderabad, India
+    url: https://job-boards.greenhouse.io/doordashindia/jobs/8200625
+    accessed: '2026-12-14'
+    required:
+    - 3+ years in data engineering, data platform or backend engineering
+    - Strong coding in Python, Scala or similar
+    - Strong SQL, data modeling, warehousing
+    - Spark and cloud data platforms (Snowflake or Databricks)
+    - Workflow orchestration such as Airflow
+    - 'Reliable data: testing, monitoring, data quality, SLAs'
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC
+    - Clear communication with technical and non-technical partners
+    preferred:
+    - 'Streaming: Kafka, Flink, Spark Streaming'
+    - Iceberg or Delta Lake, dbt
+    - BI tools Sigma or Tableau
+    - Marketplace/logistics data familiarity
+    skills:
+    - ai-coding-tools
+    - airflow
+    - communication
+    - data-modeling
+    - databricks
+    - dbt
+    - flink
+    - iceberg
+    - kafka
+    - python
+    - scala
+    - snowflake
+    - spark
+    - sql
+  - title: Software Engineer, Backend (All Teams)
+    team: Backend (all teams)
+    location: 'US: San Francisco, New York, Sunnyvale, Seattle'
+    url: https://job-boards.greenhouse.io/doordashusa/jobs/8138486
+    accessed: '2026-12-14'
+    required:
+    - 2+ years industry experience with backend tech stacks
+    - B.S./M.S./PhD in CS or equivalent
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC
+    - Improve efficiency, scalability, stability of system resources
+    - SOA, REST APIs, unit testing, architectural design
+    - Modern web stacks (HTTP, REST)
+    - SQL and NoSQL (e.g. Postgres, Redis, Elasticsearch, RabbitMQ)
+    preferred: []
+    skills:
+    - ai-coding-tools
+    - architecture-design
+    - backend
+    - elasticsearch
+    - nosql
+    - postgres
+    - rabbitmq
+    - redis
+    - rest
+    - scalability
+    - soa
+    - sql
+    - unit-testing
+  - title: Senior Software Engineer, Backend (All Teams)
+    team: Backend (all teams)
+    location: 'US: San Francisco, New York, Sunnyvale, Seattle'
+    url: https://job-boards.greenhouse.io/doordashusa/jobs/8136498
+    accessed: '2026-12-14'
+    required:
+    - 5+ years industry experience with backend tech stacks
+    - B.S./M.S./PhD in CS or equivalent
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC
+    - Improve efficiency, scalability, stability of system resources
+    - SOA, REST APIs, unit testing, architectural design
+    - Modern web stacks (HTTP, REST)
+    - SQL and NoSQL (e.g. Postgres, Redis, Elasticsearch, RabbitMQ)
+    preferred: []
+    skills:
+    - ai-coding-tools
+    - architecture-design
+    - backend
+    - elasticsearch
+    - nosql
+    - postgres
+    - rabbitmq
+    - redis
+    - rest
+    - scalability
+    - soa
+    - sql
+    - unit-testing
+  - title: Software Engineer, Backend - Product Engineering (Brazil)
+    team: Product Engineering
+    location: Sao Paulo, Brazil
+    url: https://job-boards.greenhouse.io/doordashinternational/jobs/8139089
+    accessed: '2026-12-14'
+    required:
+    - 2+ years backend experience
+    - B.S./M.S./PhD in CS or equivalent
+    - Proficiency with AI coding tools (Claude Code, Codex, Cursor) across the SDLC
+    - Improve efficiency, scalability, stability of system resources
+    - SOA, REST APIs, unit testing, architectural design
+    - Modern web stacks (HTTP, REST)
+    - SQL and NoSQL (e.g. Postgres, Redis, Elasticsearch, RabbitMQ)
+    preferred: []
+    skills:
+    - ai-coding-tools
+    - architecture-design
+    - backend
+    - elasticsearch
+    - nosql
+    - postgres
+    - rabbitmq
+    - redis
+    - rest
+    - scalability
+    - soa
+    - sql
+    - unit-testing
+  - title: Software Engineer, Reliability Platform
+    team: Reliability Platform
+    location: 'US: San Francisco, Sunnyvale, Seattle, New York'
+    url: https://job-boards.greenhouse.io/doordashusa/jobs/8304878
+    accessed: '2026-12-14'
+    required:
+    - 2+ years infrastructure/platform/backend
+    - Fluent in Go (or similar) for scalable services
+    - AWS primitives, security, containerization, IaC (Terraform or Pulumi)
+    - SLOs, error budgets, incident response
+    - Embrace AI tools in coding and planning
+    preferred: []
+    skills:
+    - ai-coding-tools
+    - aws
+    - backend
+    - containers
+    - go
+    - pulumi
+    - scalability
+    - slo
+    - terraform
+  - title: Software Engineer, Backend - DoorDash Air
+    team: DoorDash Air (drone delivery)
+    location: San Francisco, CA
+    url: https://job-boards.greenhouse.io/doordashusa/jobs/6599474
+    accessed: '2026-12-14'
+    required:
+    - 6+ years backend, robotics or autonomous systems
+    - Path planning algorithms
+    - Kotlin or C++
+    - Distributed systems efficiency, scalability, stability
+    - SOA, REST APIs, unit testing, architectural design
+    - Networking protocols (TCP/IP, UDP, MQTT)
+    - SQL or NoSQL
+    preferred:
+    - Kotlin
+    - gRPC, Kafka, Redis, Postgres, Cassandra
+    - AWS, Kubernetes, Docker
+    - ROS
+    - GIS
+    skills:
+    - architecture-design
+    - aws
+    - backend
+    - cassandra
+    - cpp
+    - docker
+    - grpc
+    - kafka
+    - kotlin
+    - kubernetes
+    - nosql
+    - postgres
+    - redis
+    - rest
+    - scalability
+    - soa
+    - sql
+    - unit-testing
+  skill_frequency:
+    ai-coding-tools: 9
+    backend: 9
+    scalability: 9
+    sql: 7
+    architecture-design: 6
+    nosql: 6
+    postgres: 6
+    redis: 6
+    rest: 6
+    soa: 6
+    unit-testing: 6
+    elasticsearch: 5
+    rabbitmq: 5
+    communication: 3
+    grpc: 3
+    airflow: 3
+    go: 3
+    iceberg: 3
+    python: 3
+    spark: 3
+    ownership: 2
+    big-data: 2
+    clickhouse: 2
+    java: 2
+    kafka: 2
+    aws: 2
+    mentoring: 1
+    data-modeling: 1
+    databricks: 1
+    dbt: 1
+    flink: 1
+    scala: 1
+    snowflake: 1
+    containers: 1
+    pulumi: 1
+    slo: 1
+    terraform: 1
+    cassandra: 1
+    cpp: 1
+    docker: 1
+    kotlin: 1
+    kubernetes: 1
+tech_stack:
+- name: Java
+  category: language
+  importance: core
+  evidence: Accepted language (Go, Java or Python) in both Pune backend postings
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8430119
+- name: Go
+  category: language
+  importance: common
+  evidence: Pune backend postings and Reliability Platform posting
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8430119
+  - https://job-boards.greenhouse.io/doordashusa/jobs/8304878
+- name: Python
+  category: language
+  importance: common
+  evidence: Pune postings; legacy Django monolith migrated off
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8430119
+  - https://doordash.engineering/2021/05/04/migrating-from-python-to-kotlin-for-our-backend-services/
+- name: Kotlin
+  category: language
+  importance: common
+  evidence: 'Blog: common backend language for microservices; DoorDash Air posting prefers it'
+  sources:
+  - https://doordash.engineering/2021/05/04/migrating-from-python-to-kotlin-for-our-backend-services/
+  - https://doordash.engineering/2021/02/02/building-a-more-reliable-checkout-service-with-kotlin/
+  - https://job-boards.greenhouse.io/doordashusa/jobs/6599474
+- name: PostgreSQL
+  category: datastore
+  importance: core
+  evidence: Named in every product backend posting; legacy store moved to CockroachDB
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+  - https://doordash.engineering/2023/02/07/how-we-scaled-new-verticals-fulfillment-backend-with-cockroachdb/
+- name: Redis
+  category: datastore
+  importance: core
+  evidence: In every product backend posting; online ML feature store on ElastiCache
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+  - https://doordash.engineering/2020/11/19/building-a-gigascale-ml-feature-store-with-redis/
+- name: Elasticsearch
+  category: datastore
+  importance: core
+  evidence: In every product backend posting; search indexing via Kafka and Flink
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+  - https://doordash.engineering/2021/07/14/open-source-search-indexing/
+- name: CockroachDB
+  category: datastore
+  importance: common
+  evidence: Widely used across DoorDash per inventory and fulfillment posts
+  sources:
+  - https://doordash.engineering/2023/02/22/how-doordash-designed-a-successful-write-heavy-scalable-and-reliable-inventory-platform
+  - https://doordash.engineering/2023/02/07/how-we-scaled-new-verticals-fulfillment-backend-with-cockroachdb/
+- name: Cassandra
+  category: datastore
+  importance: common
+  evidence: Checkout and pricing services used Cassandra; DoorDash Air posting lists it
+  sources:
+  - https://doordash.engineering/2021/02/02/building-a-more-reliable-checkout-service-with-kotlin/
+  - https://job-boards.greenhouse.io/doordashusa/jobs/6599474
+- name: RabbitMQ
+  category: messaging
+  importance: core
+  evidence: In every product backend posting; Celery/RabbitMQ async tasks moved to Kafka
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+- name: Kafka
+  category: messaging
+  importance: common
+  evidence: 'Blog: standard message queue, billions of events, self-serve; Data Eng and Air postings'
+  sources:
+  - https://doordash.engineering/2024/08/13/doordash-engineers-with-kafka-self-serve/
+  - https://doordash.engineering/2021/02/02/building-a-more-reliable-checkout-service-with-kotlin/
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8200625
+- name: gRPC
+  category: framework
+  importance: common
+  evidence: Default inter-service RPC per blog; India postings say REST or gRPC APIs
+  sources:
+  - https://doordash.engineering/2022/07/26/functional-core-imperative-shell-using-structured-concurrency-to-write-maintainable-grpc-endpoints-in-kotlin/
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+- name: REST APIs
+  category: framework
+  importance: core
+  evidence: Required in all product backend postings
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+- name: AWS
+  category: cloud
+  importance: common
+  evidence: Reliability Platform and Air postings; ElastiCache and S3 in blog
+  sources:
+  - https://job-boards.greenhouse.io/doordashusa/jobs/8304878
+  - https://doordash.engineering/2024/08/13/doordash-engineers-with-kafka-self-serve/
+- name: Kubernetes
+  category: infra
+  importance: common
+  evidence: Flink jobs run on Kubernetes clusters; Air posting lists it
+  sources:
+  - https://doordash.engineering/2021/03/04/building-a-declarative-real-time-feature-engineering-framework/
+  - https://job-boards.greenhouse.io/doordashusa/jobs/6599474
+- name: Flink
+  category: tool
+  importance: mentioned
+  evidence: Real-time feature pipelines and search indexing; Data Eng nice-to-have
+  sources:
+  - https://doordash.engineering/2021/03/04/building-a-declarative-real-time-feature-engineering-framework/
+- name: Spark / Iceberg / Airflow / Clickhouse
+  category: tool
+  importance: mentioned
+  evidence: Pune backend postings (data infrastructure focus) and Data Eng posting
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8430119
+- name: Microservices / service-oriented architecture
+  category: architecture-pattern
+  importance: core
+  evidence: SOA required in postings; monolith-to-microservices migration
+  sources:
+  - https://doordash.engineering/2020/12/02/how-doordash-transitioned-from-a-monolith-to-microservices/
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+- name: Event-driven processing
+  category: architecture-pattern
+  importance: common
+  evidence: Kafka-decoupled order workflow; Cadence fallback for event-driven processing
+  sources:
+  - https://doordash.engineering/2020/08/14/workflows-cadence-event-driven-processing/
+  - https://doordash.engineering/2021/02/02/building-a-more-reliable-checkout-service-with-kotlin/
+- name: Cadence workflows
+  category: architecture-pattern
+  importance: mentioned
+  evidence: Used in the checkout service for reliable workflows
+  sources:
+  - https://doordash.engineering/2021/02/02/building-a-more-reliable-checkout-service-with-kotlin/
+- name: Cell-based architecture
+  category: architecture-pattern
+  importance: mentioned
+  evidence: Pods deployed in isolated cells, no cross-cell traffic, limits blast radius
+  sources:
+  - https://doordash.engineering/2024/01/16/staying-in-the-zone-how-doordash-used-a-service-mesh-to-manage-data-transfer-reducing-hops-and-cloud-spend
+- name: Service mesh
+  category: infra
+  importance: mentioned
+  evidence: Zone-aware routing to cut cross-AZ data transfer cost
+  sources:
+  - https://doordash.engineering/2024/01/16/staying-in-the-zone-how-doordash-used-a-service-mesh-to-manage-data-transfer-reducing-hops-and-cloud-spend
+- name: Functional core, imperative shell + structured concurrency
+  category: architecture-pattern
+  importance: mentioned
+  evidence: Kotlin gRPC endpoint design guidance
+  sources:
+  - https://doordash.engineering/2022/07/26/functional-core-imperative-shell-using-structured-concurrency-to-write-maintainable-grpc-endpoints-in-kotlin/
+- name: AI coding tools (Claude Code, Codex, Cursor)
+  category: ai-tools
+  importance: core
+  evidence: Required proficiency in every 2026 posting; used in the interview itself
+  sources:
+  - https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+  - https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+frameworks_to_prepare:
+  revise:
+  - name: AI-assisted coding workflow
+    why: AI is the default way of working in every 2026 posting and the format of the new coding round
+    academy:
+    - H2
+    - H3
+    plan: 'Run two timed 60-minute sessions in your own IDE and AI tool: state the plan, review every diff, write one test per change,
+      narrate trade-offs.'
+  - name: REST API design and SOA
+    why: Required in every product backend posting; the API aggregator and idempotent API prompts
+    academy:
+    - W2
+    - W3
+    - S8
+    plan: Redo an aggregator of three services with timeouts, partial failure and idempotency keys, in Spring Boot.
+  - name: PostgreSQL and SQL
+    why: Named in 6 of 10 postings; table-count follow-up in one India rejection
+    academy:
+    - Q5
+    - Q6
+    - Q7
+    plan: Explain indexes, isolation and locking for the payout and refund services; practise counting and grouping queries.
+  - name: Testing and debugging habits
+    why: Unit testing in 6 postings; a whole round is debugging
+    academy:
+    - D12
+    - H3
+    - H2
+    plan: Fix a seeded bug in an unfamiliar repo with failing tests, saying your hypothesis before each change.
+  - name: System design method and workflow engines
+    why: Review/voting, job scheduler and refund DAG recur
+    academy:
+    - F3
+    - F7
+    - H4
+    - I13
+    plan: One timed review-system design and one job scheduler design from a blank page, with failure modes.
+  - name: Resilience patterns
+    why: Partial failure, retries and idempotency show up in code craft and design
+    academy:
+    - I3
+    plan: Add timeouts, retries with backoff and a circuit breaker to your aggregator and explain each.
+  - name: Collections and concurrency basics
+    why: Debugging prompts (round robin, random pick and remove, consistent hashing) test data structures
+    academy:
+    - J6
+    - B3
+    - B7
+    plan: Rebuild insert, delete, getRandom in O(1) and a thread-safe round-robin router.
+  - name: Behavioural stories
+    why: Hiring manager and values round; "how do AI tools help you?"
+    academy:
+    - H6
+    plan: 'Six STAR stories: ownership, conflict, failure, incident, AI use, a 1% improvement.'
+  learn:
+  - name: Redis
+    why: In 6 of 10 postings; basic in the profile
+    academy:
+    - I2
+    plan: Atomic counters, TTL, caching patterns and what happens when Redis loses data.
+  - name: Elasticsearch
+    why: In 5 of 10 postings; not in the profile
+    academy:
+    - Q11
+    plan: Index a small catalog, run match and filter queries, know inverted indexes and shard basics.
+  - name: RabbitMQ and Kafka
+    why: RabbitMQ in 5 of 10 postings, Kafka is the standard queue per the blog; basic in the profile
+    academy:
+    - I1
+    plan: Queues vs logs, acks, redelivery, consumer groups, then one outbox flow.
+  - name: gRPC
+    why: Default inter-service RPC per the blog; India postings say REST or gRPC
+    academy:
+    - W6
+    - W3
+    plan: Define a proto, call it from Spring, compare with REST.
+    resources:
+    - https://grpc.io/docs/what-is-grpc/introduction/
+  - name: AWS and Kubernetes basics
+    why: Common in Reliability Platform and Air postings; basic in the profile
+    academy:
+    - I8
+    - I4
+    plan: 'One page: ECS vs EKS, S3, ElastiCache, SQS, probes and autoscaling.'
+sources:
+- url: https://job-boards.greenhouse.io/doordashindia/jobs/8411698
+  title: DoorDash India Software Engineer, Backend (Hyderabad)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashindia/jobs/8146493
+  title: DoorDash India Senior Software Engineer, Backend (Hyderabad)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashindia/jobs/8430119
+  title: DoorDash India Software Engineer, Backend (Pune)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashindia/jobs/8325375
+  title: DoorDash India Senior Software Engineer, Backend (Pune)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashindia/jobs/8200625
+  title: DoorDash India Software Engineer, Data Engineering (Hyderabad)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashusa/jobs/8138486
+  title: DoorDash US Software Engineer, Backend (All Teams)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashusa/jobs/8136498
+  title: DoorDash US Senior Software Engineer, Backend (All Teams)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashinternational/jobs/8139089
+  title: DoorDash Brazil Software Engineer, Backend
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashusa/jobs/8304878
+  title: DoorDash Software Engineer, Reliability Platform
+  accessed: '2026-12-14'
+  kind: official
+- url: https://job-boards.greenhouse.io/doordashusa/jobs/6599474
+  title: DoorDash Air Software Engineer, Backend
+  accessed: '2026-12-14'
+  kind: official
+- url: https://careersatdoordash.com/?p=15763
+  title: DoorDash careers blog on AI-assisted interviews (403, not read; content via mirror)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://careers.doordash.com/?p=13
+  title: DoorDash values page (403, search snippets only)
+  accessed: '2026-12-14'
+  kind: official
+- url: https://daily.dev/posts/why-doordash-is-rebuilding-its-engineering-interviews-around-ai-7molfavfy
+  title: daily.dev mirror of "DoorDash is rebuilding its engineering interviews around AI" (Mar 2026)
+  accessed: '2026-12-14'
+  kind: article
+- url: https://www.tryexponent.com/guides/doordash-software-engineer-interview
+  title: Exponent DoorDash SWE interview guide
+  accessed: '2026-12-14'
+  kind: article
+- url: https://tryexponent.com/blog/doordash-interview-process
+  title: Exponent DoorDash interview process
+  accessed: '2026-12-14'
+  kind: article
+- url: https://www.designgurus.io/answers/detail/what-is-the-doordash-interview-process-like-round-by-round
+  title: DesignGurus round-by-round
+  accessed: '2026-12-14'
+  kind: article
+- url: https://www.comparably.com/companies/doordash/mission
+  title: Comparably DoorDash mission and values
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2020/12/02/how-doordash-transitioned-from-a-monolith-to-microservices/
+  title: Monolith to microservices
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2021/05/04/migrating-from-python-to-kotlin-for-our-backend-services/
+  title: Python to Kotlin migration
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2021/02/02/building-a-more-reliable-checkout-service-with-kotlin/
+  title: Checkout service with Kotlin
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2023/02/07/how-we-scaled-new-verticals-fulfillment-backend-with-cockroachdb/
+  title: CockroachDB fulfillment backend
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2024/08/13/doordash-engineers-with-kafka-self-serve/
+  title: Kafka self-serve
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2022/07/26/functional-core-imperative-shell-using-structured-concurrency-to-write-maintainable-grpc-endpoints-in-kotlin/
+  title: gRPC endpoints in Kotlin
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2020/11/19/building-a-gigascale-ml-feature-store-with-redis/
+  title: Redis feature store
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2021/07/14/open-source-search-indexing/
+  title: Search indexing
+  accessed: '2026-12-14'
+  kind: article
+- url: https://doordash.engineering/2024/01/16/staying-in-the-zone-how-doordash-used-a-service-mesh-to-manage-data-transfer-reducing-hops-and-cloud-spend
+  title: Service mesh and cells
+  accessed: '2026-12-14'
+  kind: article
+- url: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+  title: 'PracHub: four-round virtual onsite (Jul 2026)'
+  accessed: '2026-12-14'
+  kind: interview-report
+- url: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+  title: 'PracHub: four-round onsite with AI-assisted round (Aug 2026)'
+  accessed: '2026-12-14'
+  kind: interview-report
+- url: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+  title: 'PracHub: five onsite rounds with live AI coding (Sep 2026)'
+  accessed: '2026-12-14'
+  kind: interview-report
+- url: https://interviewexperiences.in/experience/doordash/doordash-interview-experience-rejected
+  title: 'interviewexperiences.in: India backend SDE-2 rejected (May 2026)'
+  accessed: '2026-12-14'
+  kind: interview-report
+- url: https://interviewexperiences.in/experience/doordash/doordash-e4-full-stack-oct-2026
+  title: 'interviewexperiences.in: E4 full stack (Oct 2026)'
+  accessed: '2026-12-14'
+  kind: interview-report
+- url: https://www.fastprep.io/experience/doordash-ai-codecraft-interview-8-experiences-3dy1ej4o0y
+  title: 'FastPrep: AI CodeCraft, 8 experiences (Nov 2026)'
+  accessed: '2026-12-14'
+  kind: interview-report
+- url: https://www.codingkaro.in/jobs-internships/leetcode-interview-experience/Doordash
+  title: 'CodingKaro: DoorDash LeetCode reports'
+  accessed: '2026-12-14'
+  kind: forum
+- url: https://leetcode.com/discuss/interview-experience/7203153
+  title: 'LeetCode: backend ads click aggregator (Sep 2025; 403, snippet)'
+  accessed: '2026-12-14'
+  kind: forum
+- url: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8
+  title: dev.to new-grad report (Feb 2026)
+  accessed: '2026-12-14'
+  kind: forum
+- url: https://roundz.substack.com/p/interview-experience-89-doordash-sde
+  title: Roundz SDE report (Jun 2025)
+  accessed: '2026-12-14'
+  kind: forum
+- url: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+  title: 'LeetCode company list: DoorDash all time (Oct 2026)'
+  accessed: '2026-12-14'
+  kind: forum
+- url: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv
+  title: LeetCode company list mirror (Aug 2026)
+  accessed: '2026-12-14'
+  kind: forum

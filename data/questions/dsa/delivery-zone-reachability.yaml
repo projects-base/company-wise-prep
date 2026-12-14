@@ -1,0 +1,18 @@
+slug: delivery-zone-reachability
+title: Delivery zone reachability within X minutes
+type: DSA
+difficulty: medium
+tags:
+- bfs
+leetcode: null
+prompt: |
+  Decide whether a driver can reach all assigned restaurants within X minutes.
+follow_ups: []
+academy: [T4]
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Onsite coding)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

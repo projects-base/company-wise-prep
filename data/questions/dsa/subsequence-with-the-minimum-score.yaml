@@ -1,0 +1,27 @@
+slug: subsequence-with-the-minimum-score
+title: Subsequence With the Minimum Score
+type: DSA
+difficulty: hard
+tags:
+- two-pointers
+- string
+- binary-search
+- company-tag-list
+leetcode: subsequence-with-the-minimum-score
+prompt: |
+  Remove one contiguous block of characters from t so that the rest is a subsequence of s. The score is the length of the span from the first to the last removed index (0 if nothing is removed): find the minimum.
+follow_ups: []
+academy: [T1]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

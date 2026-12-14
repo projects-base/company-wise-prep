@@ -1,0 +1,66 @@
+slug: design-donations-platform
+title: Design a donation platform for a 3-day charity event
+type: HLD
+difficulty: hard
+tags:
+- payments
+- reliability
+- scalability
+- burst-traffic
+prompt: |
+  Design a donation platform for a 3-day event (one report: target 100 million dollars), focusing on scalability and reliability.
+follow_ups:
+- Reliable payment state and idempotency
+- Provider integration and reconciliation
+academy:
+- F3
+- W2
+sightings:
+- company: doordash
+  role: SDE
+  round: System design
+  seen_on: 2025-06
+  confidence: claimed
+  source: https://roundz.substack.com/p/interview-experience-89-doordash-sde
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-refund-server-donation-design-and-debugging
+- company: doordash
+  role: Backend E4
+  round: System design
+  seen_on: 2024-04
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-question/5024675/Doordash-or-Onsite-or-2024/
+- company: doordash
+  role: Software Engineer E4
+  round: System design
+  seen_on: 2024-08
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/5637233/Doordash-onsite-or-E4-SWE-or-reject/
+- company: doordash
+  role: Software Engineer L4 (India)
+  round: Final round, system design (month estimated)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://www.aced.io/experiences/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Software Engineer, Mid level
+  round: Final onsite
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Software Engineer
+  round: System design
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer

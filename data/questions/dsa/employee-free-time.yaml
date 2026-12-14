@@ -1,0 +1,31 @@
+slug: employee-free-time
+title: Employee Free Time
+type: DSA
+difficulty: hard
+tags:
+- company-tag-list
+leetcode: employee-free-time
+prompt: |
+  Each employee has a sorted list of busy time intervals. Return the finite time ranges when every employee is free.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

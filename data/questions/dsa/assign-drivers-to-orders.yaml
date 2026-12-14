@@ -1,0 +1,20 @@
+slug: assign-drivers-to-orders
+title: Assign drivers to orders by proximity and availability
+type: DSA
+difficulty: medium
+tags:
+- greedy
+- heap
+leetcode: null
+prompt: |
+  Assign drivers to orders by proximity and availability.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Online assessment)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

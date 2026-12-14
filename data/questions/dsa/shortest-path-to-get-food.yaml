@@ -1,0 +1,18 @@
+slug: shortest-path-to-get-food
+title: Shortest Path to Get Food
+type: DSA
+difficulty: medium
+tags:
+- company-tag-list
+leetcode: shortest-path-to-get-food
+prompt: |
+  In a grid with your start cell, food cells, open cells and walls, return the fewest steps from the start to any food cell, or -1 if none is reachable.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

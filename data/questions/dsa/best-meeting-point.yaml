@@ -1,0 +1,18 @@
+slug: best-meeting-point
+title: Best Meeting Point
+type: DSA
+difficulty: hard
+tags:
+- company-tag-list
+leetcode: best-meeting-point
+prompt: |
+  Given a grid where 1 marks a person's home, choose a meeting cell that minimises the total Manhattan distance everyone travels, and return that total.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

@@ -1,0 +1,63 @@
+slug: debug-round-robin-router
+title: 'Debugging round: fix a broken round-robin router'
+type: DOMAIN
+difficulty: medium
+tags:
+- debugging
+- load-balancing
+- testing
+prompt: |
+  Given a round-robin assignment/router implementation with several bugs, find and fix them until all tests pass.
+follow_ups:
+- Implement or sketch consistent hashing
+- Replace routing with a consistent-hash ring so one user sticks to one pod
+academy: [H3]
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-virtual-onsite-rejected-in-three-days
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round
+- company: doordash
+  role: Software Engineer E4
+  round: Debugging
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-e4-and-data-analyst-loops-2-experiences-543b5hlgi2
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://interviewexperiences.in/experience/doordash/doordash-phone-screen-and-virtual-onsite-interview-2025
+- company: doordash
+  role: SDE2 Backend
+  round: Debugging
+  seen_on: 2024-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/5876691/Doordash-onsite-or-SDE2-Backend-or-Reject/
+- company: doordash
+  role: Software Engineer, experienced (general)
+  round: Debugging (day 2)
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: doordash
+  role: Senior Software Engineer
+  round: Debugging (dasher picker, no consistent hashing follow-up)
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://www.fastprep.io/experience/doordash-senior-swe-onsite-interview-experience-1-experience-4quc4n59hs
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer

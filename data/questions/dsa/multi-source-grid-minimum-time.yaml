@@ -1,0 +1,20 @@
+slug: multi-source-grid-minimum-time
+title: Minimum time for any robot to reach each grid cell with obstacles
+type: DSA
+difficulty: medium
+tags:
+- bfs
+- matrix
+leetcode: null
+prompt: |
+  Compute the minimum time for any of several robots to reach every cell of a grid with obstacles.
+follow_ups: []
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer

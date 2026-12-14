@@ -1,0 +1,21 @@
+slug: minimum-size-subarray-sum
+title: Minimum Size Subarray Sum
+type: DSA
+difficulty: medium
+tags:
+- array
+- binary-search
+- sliding-window
+- prefix-sum
+leetcode: minimum-size-subarray-sum
+prompt: |
+  Given an array of positive integers and a target, return the length of the shortest contiguous subarray whose sum is at least the target, or 0 if none exists.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

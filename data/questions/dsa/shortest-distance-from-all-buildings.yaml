@@ -1,0 +1,35 @@
+slug: shortest-distance-from-all-buildings
+title: Shortest Distance from All Buildings (phone screen, LeetCode 317)
+type: DSA
+difficulty: hard
+tags:
+- bfs
+- grid
+- array
+- breadth-first-search
+- matrix
+- company-tag-list
+leetcode: shortest-distance-from-all-buildings
+prompt: |
+  Phone-screen LeetCode Hard: find the empty cell with the minimum total walking distance to all buildings; no time left for the follow-up.
+follow_ups: []
+academy: [T4]
+sightings:
+- company: doordash
+  role: Backend SWE, E4
+  round: Phone screen
+  seen_on: 2025-03
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-onsite-debugging-and-code-crafting-nfxykoye
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

@@ -1,0 +1,18 @@
+slug: find-nearest-point-that-has-the-same-x-or-y-coordinate
+title: Find Nearest Point That Has the Same X or Y Coordinate
+type: DSA
+difficulty: easy
+tags:
+- array
+leetcode: find-nearest-point-that-has-the-same-x-or-y-coordinate
+prompt: |
+  Given your location and a list of points, return the index of the nearest point that shares your x or your y coordinate (Manhattan distance, smallest index on ties), or -1.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv

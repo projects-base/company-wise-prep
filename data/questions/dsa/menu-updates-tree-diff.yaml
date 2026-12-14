@@ -1,0 +1,19 @@
+slug: menu-updates-tree-diff
+title: Menu updates over a tree of menu nodes
+type: DSA
+difficulty: medium
+tags:
+- tree
+leetcode: null
+prompt: |
+  Given a restaurant menu as a tree of nodes, apply and report updates or changes between versions.
+follow_ups: []
+academy:
+- T4
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

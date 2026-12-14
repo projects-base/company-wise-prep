@@ -1,0 +1,34 @@
+slug: next-greater-element-iii
+title: Next Greater Element III
+type: DSA
+difficulty: medium
+tags:
+- next-permutation
+- math
+- two-pointers
+- string
+- company-tag-list
+leetcode: next-greater-element-iii
+prompt: |
+  Given a positive integer, return the smallest larger integer that uses exactly the same digits, or -1 if none exists or it does not fit in 32 bits. Start with brute force, then optimise.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer 2 (Pune)
+  round: Onsite DSA (month estimated)
+  seen_on: 2025-02
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/6352727/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

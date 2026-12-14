@@ -7,11 +7,14 @@ tags:
 - array
 - randomized
 - design
+- hash-table
 leetcode: insert-delete-getrandom-o1
 prompt: |
   Design a set supporting insert, delete and getRandom in O(1) average time.
 follow_ups:
 - Make it thread-safe and explain what that costs.
+- 'Thread safety: method vs block synchronization'
+- Distributed version
 academy: []
 sightings:
 - company: tower-research
@@ -20,3 +23,9 @@ sightings:
   seen_on: 2026-07
   confidence: claimed
   source: https://www.techinterview.org/post/3233476792/how-tower-research-capital-interviews-engineers/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Aggregator repo README (Onsite debugging)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/wzzhzmc/doordash-interview-questions

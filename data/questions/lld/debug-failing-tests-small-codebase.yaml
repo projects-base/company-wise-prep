@@ -1,0 +1,28 @@
+slug: debug-failing-tests-small-codebase
+title: 'Debugging round: make the failing tests pass'
+type: LLD
+difficulty: medium
+tags:
+- debugging
+- tests
+- unit-tests
+leetcode: null
+prompt: |
+  Given test cases and a small piece of code, fix the failing tests.
+follow_ups: []
+academy:
+- H3
+- D12
+sightings:
+- company: doordash
+  role: Software Engineer L4 (India)
+  round: Debugging (month estimated)
+  seen_on: 2026-07
+  confidence: claimed
+  source: https://www.aced.io/experiences/doordash-software-engineer-interview-a198ff
+- company: doordash
+  role: Backend SWE, E4
+  round: Onsite debugging round (comment attribution partly unclear)
+  seen_on: 2025-03
+  confidence: claimed
+  source: https://www.teamblind.com/post/doordash-onsite-debugging-and-code-crafting-nfxykoye

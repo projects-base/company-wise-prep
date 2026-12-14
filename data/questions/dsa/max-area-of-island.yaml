@@ -8,6 +8,11 @@ tags:
 - bfs
 - matrix
 - grid
+- array
+- depth-first-search
+- breadth-first-search
+- union-find
+- company-tag-list
 leetcode: max-area-of-island
 prompt: |
   Return the size of the largest 4-connected island of 1s in a binary grid.
@@ -28,3 +33,27 @@ sightings:
   seen_on: 2025-01
   confidence: claimed
   source: https://www.glassdoor.co.in/Interview/Deliveroo-Interview-E1053365-RVW94173800.htm
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

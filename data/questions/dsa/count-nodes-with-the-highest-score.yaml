@@ -1,0 +1,28 @@
+slug: count-nodes-with-the-highest-score
+title: Count Nodes With the Highest Score
+type: DSA
+difficulty: medium
+tags:
+- array
+- tree
+- depth-first-search
+- binary-tree
+- company-tag-list
+leetcode: count-nodes-with-the-highest-score
+prompt: |
+  Given a rooted binary tree as a parent array, a node's score is the product of the sizes of the pieces left when that node is removed. Count how many nodes share the highest score.
+follow_ups: []
+academy: [T4]
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/DoorDash/5.%20All.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time)
+  seen_on: 2026-08
+  confidence: claimed
+  source: https://github.com/snehasishroy/leetcode-companywise-interview-questions/blob/master/doordash/all.csv

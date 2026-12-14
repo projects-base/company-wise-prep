@@ -1,0 +1,21 @@
+slug: pickup-multiple-orders-grid-bitmask
+title: Shortest grid path to pick up multiple orders and return to depot
+type: DSA
+difficulty: hard
+tags:
+- bfs
+- bitmask
+leetcode: null
+prompt: |
+  Find the shortest path for a driver to pick up several orders on a grid and return to the depot.
+follow_ups: []
+academy:
+- T4
+- T6
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Onsite coding)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

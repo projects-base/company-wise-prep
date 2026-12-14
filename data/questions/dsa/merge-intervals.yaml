@@ -5,6 +5,7 @@ difficulty: medium
 tags:
 - intervals
 - sorting
+- company-tag-list
 leetcode: merge-intervals
 prompt: |
   Merge overlapping rental bookings and return the consolidated schedule.
@@ -23,3 +24,15 @@ sightings:
   seen_on: 2026-01
   confidence: claimed
   source: https://leetcode.com/discuss/post/7537838/
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (last 6 months, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_6months.csv
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Company tag list (all time, 2023 snapshot)
+  seen_on: 2023-04
+  confidence: claimed
+  source: https://github.com/krishnadey30/LeetCode-Questions-CompanyWise/blob/master/doordash_alltime.csv

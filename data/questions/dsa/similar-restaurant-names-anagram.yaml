@@ -1,0 +1,20 @@
+slug: similar-restaurant-names-anagram
+title: Restaurant names that become anagrams with at most 2 character changes
+type: DSA
+difficulty: easy
+tags:
+- string
+- hash-map
+leetcode: null
+prompt: |
+  Decide whether two restaurant names can become anagrams with at most two character changes.
+follow_ups: []
+academy:
+- T1
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer

@@ -1,0 +1,30 @@
+slug: production-incident-story
+title: A production incident you handled
+type: BEHAVIORAL
+difficulty: medium
+tags:
+- incident
+- ownership
+prompt: |
+  Have you caused or handled a major production incident or bug? What happened and how did you fix it?
+follow_ups: []
+academy: [H5]
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Hiring manager / values
+  seen_on: 2026-09
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge
+- company: doordash
+  role: Software Engineer
+  round: Hiring manager / values
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-refund-server-donation-design-and-debugging
+- company: doordash
+  role: Software Engineer E4
+  round: Hiring manager / values
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-e4-and-data-analyst-loops-2-experiences-543b5hlgi2

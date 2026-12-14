@@ -1,0 +1,19 @@
+slug: diagnose-production-bug
+title: How would you diagnose a bug in production?
+type: DOMAIN
+difficulty: medium
+tags:
+- debugging
+- production
+leetcode: null
+prompt: |
+  How would you diagnose a bug in production?
+follow_ups: []
+academy: [H3, I7]
+sightings:
+- company: doordash
+  role: Senior Software Engineer
+  round: Final onsite
+  seen_on: 2026-05
+  confidence: claimed
+  source: https://toptechtransition.com/e/doordash-senior-software-engineer-interview-bd1842

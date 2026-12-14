@@ -1,0 +1,28 @@
+slug: assign-dashers-to-orders
+title: Assign Dashers to orders to minimise total delivery time
+type: DSA
+difficulty: hard
+tags:
+- graph
+- assignment
+- greedy
+- dispatch
+- matching
+leetcode: null
+prompt: |
+  Assign Dashers to orders so total delivery time is minimised.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Coding
+  seen_on: 2026-11
+  confidence: claimed
+  source: https://prachub.com/companies/doordash/positions/software-engineer
+- company: doordash
+  role: New Grad 2026 (26NG)
+  round: Coding + dispatch logic round 2
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8

@@ -1,0 +1,19 @@
+slug: dasher-active-time
+title: Get active time of a Dasher
+type: DSA
+difficulty: medium
+tags:
+- intervals
+leetcode: null
+prompt: |
+  Compute the total active time of a Dasher from their delivery/shift records.
+follow_ups: []
+academy:
+- T3
+sightings:
+- company: doordash
+  role: Software Engineer (role not stated)
+  round: Practice repo README (title-only list; details inferred from the title)
+  seen_on: 2024-01
+  confidence: claimed
+  source: https://github.com/AnudeepBalla10/DoorDash

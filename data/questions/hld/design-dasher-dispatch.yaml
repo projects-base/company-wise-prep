@@ -1,0 +1,22 @@
+slug: design-dasher-dispatch
+title: Design Dasher dispatch
+type: HLD
+difficulty: hard
+tags:
+- dispatch
+- matching
+- eta
+leetcode: null
+prompt: |
+  Design Dasher dispatch covering order matching, ETA, dispatch optimisation and batching (sample prompt from a prep site, not confirmed as asked).
+follow_ups: []
+academy:
+- F3
+- I1
+sightings:
+- company: doordash
+  role: SDE
+  round: System design (sample) (month estimated)
+  seen_on: 2026-01
+  confidence: claimed
+  source: https://oavoservice.com/en/articles/doordash-2026-interview-experience-summary

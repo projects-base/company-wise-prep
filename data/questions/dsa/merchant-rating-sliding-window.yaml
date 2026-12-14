@@ -1,0 +1,19 @@
+slug: merchant-rating-sliding-window
+title: Merchant rating system over the last N days
+type: DSA
+difficulty: medium
+tags:
+- hash-table
+- deque
+leetcode: null
+prompt: |
+  Support adding (merchant, rating, timestamp) and the average rating over the last N days.
+follow_ups: []
+academy: [T1]
+sightings:
+- company: doordash
+  role: Software Engineer (new grad, 2026 loops)
+  round: Aggregator repo README, new-grad (Phone screen)
+  seen_on: 2026-12
+  confidence: claimed
+  source: https://github.com/boi72974/doordash-interview-prep

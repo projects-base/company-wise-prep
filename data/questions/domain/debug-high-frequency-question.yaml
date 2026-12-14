@@ -1,0 +1,18 @@
+slug: debug-high-frequency-question
+title: Debugging high-frequency question
+type: DOMAIN
+difficulty: medium
+tags:
+- debugging
+leetcode: null
+prompt: |
+  Debug a short program for a well-known interview problem that passes some tests and fails others: find the bugs, fix them and explain each fix.
+follow_ups: []
+academy: []
+sightings:
+- company: doordash
+  role: Software Engineer
+  round: Debugging
+  seen_on: 2025-12
+  confidence: claimed
+  source: https://leetcode.com/discuss/interview-experience/7422619

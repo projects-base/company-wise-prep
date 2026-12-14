@@ -1,0 +1,21 @@
+slug: design-dasher-realtime-tracking
+title: Real-time dasher location tracking (GPS every 3 seconds)
+type: HLD
+difficulty: medium
+tags:
+- realtime
+- tracking
+- websocket
+leetcode: null
+prompt: |
+  Design real-time tracking for a dasher who sends a GPS update every 3 seconds, with customers watching the delivery live.
+follow_ups: []
+academy:
+- F3
+sightings:
+- company: doordash
+  role: New Grad 2026 (26NG)
+  round: System design round 3
+  seen_on: 2026-02
+  confidence: claimed
+  source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8
