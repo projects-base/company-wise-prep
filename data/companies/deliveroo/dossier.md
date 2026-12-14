@@ -82,12 +82,138 @@ Published examples: a [missed deadline](#/q/missed-a-deadline), a [challenge you
 - Its reported rounds are in the bank: food review and voting system design, API aggregator, refund workflow DAG, Dasher payout, and debugging broken services.
 - Both plans run side by side. If the referral turns out to use DoorDash's process, shift the Deliveroo time to the DoorDash plan.
 
-## 7. Strategy
+## 7. Strategy: how to think, and what they score
 
-- **Now:** ask the referrer for the job link or ID, the board, and the process.
-- **Before HackerRank:** MCQ sheet, rate limiter and paginated API from a blank editor, one timed 90-minute mock.
-- **Before the loop:** your own cron parser (write it yourself, AI-written submissions are rejected), two extension drills, two blank-page designs, six behavioural stories said aloud.
-- **Last day:** re-read your own code and README, redraw the burger design, sleep.
+Researched 14 Dec 2026. Everything here is `claimed`. "My read" marks Claude's inference, not a source.
+
+### The one-line mindset
+
+- **Deliveroo hires the engineer who writes a small, tested, extensible solution and talks through the trade-offs.** That beats the one who finds a clever trick.
+- **Reported rejections are about missing tests, unstated decisions and too little detail.** Algorithm difficulty is not the pattern (my read of 3-5 reports, below).
+
+### Official tips: what Deliveroo itself says
+
+All tips are paraphrased from Deliveroo's own pages, fetched 14 Dec 2026:
+- [backend interview guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/) (Feb-Mar 2026)
+- [engineers' guide](https://careers.deliveroo.co.uk/interview-guide-for-engineers/) (Feb-Mar 2026)
+- [how we interview](https://deliveroo.engineering/2017/11/23/engineering-interviews.html) (Nov 2017)
+- [architecture interview prep](https://deliveroo.engineering/2022/01/14/preparing-for-the-deliveroo-architecture-interview.html) (Jan 2022)
+
+- **The whole process**
+  - It's a two-way street. Bring real questions about the team.
+  - A hiring committee decides on all the signals together, not one interviewer alone.
+- **HackerRank**
+  - Practise in the HackerRank environment beforehand. Knowing the tool is a big part of success.
+  - You can't go back to a finished section.
+- **Take-home**
+  - Meet every requirement.
+  - Test the happy and the sad paths.
+  - Return it at least 48 hours before the interview.
+  - Don't use AI: AI-generated submissions are rejected.
+  - Trade-offs are fine. They become discussion points.
+- **Review and extension**
+  - Expect to walk through your thinking and the alternatives, then extend your code live.
+  - You aren't expected to finish every extension, so watch the time.
+  - Being asked to change your code is not a failure, and asking for help is welcome.
+- **Architecture**
+  - The goal is a design you could hand to a team.
+  - There are no trick questions.
+  - Give the overview first, and ask before you go deep.
+  - Iterate from a minimal design, and use technology you know from production.
+- **Behavioural**
+  - Use STAR.
+  - Answer the question that was asked.
+  - Use real examples of teamwork, delivery and creative thinking.
+
+### Recruiter screen (20-45 min)
+
+- **What it is:** an informal chat to explain the role and answer your questions. No scoring is published ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **How to think:** treat it as "a two-way street" ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026). Bring questions about the team's priorities and the Hyderabad roadmap.
+- **Ask:** which process applies (Deliveroo or DoorDash), the AI rule, the take-home deadline, and the level.
+
+### HackerRank (90 min, auto-graded)
+
+- **What it is:** 15 MCQs in 20 minutes, then 70 minutes of algorithms and a REST API problem. You cannot go back after a section ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **What scores:** hidden test cases, so correctness and speed. One TreeMap solution timed out on large inputs ([LeetCode](https://leetcode.com/discuss/interview-experience/7082718), 2025, snippet).
+- **How to think:**
+  - Practise inside HackerRank itself. Deliveroo says "a significant percentage of your success" depends on knowing the environment ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+  - Read the limits first and pick the complexity before you code.
+  - Leave the MCQs you're unsure of and move on. The clock matters more than one question.
+
+### Take-home (cron parser): the official four dimensions
+
+Deliveroo's guide scores the take-home on four things ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026):
+
+| Dimension | What they want | What it means for your cron parser |
+|---|---|---|
+| **Coding** | Use your language and framework well | Idiomatic Java 21: records, small classes, one parser per field type |
+| **Problem-solving** | Finish the main task, even if it isn't optimal, and say so | Every required field works before any extras |
+| **Communication** | Ask, and explain your reasoning | Short notes in the README on decisions and what you left out (my read) |
+| **Testing** | Show happy and sad paths | Tests for each field, for errors and for the output format, with no real I/O |
+
+- **Hard rules:**
+  - "All AI-generated submissions will be rejected" ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+  - Send it back **at least 48 hours** before the interview ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **Design it to be extended.** Candidates advise this because the next round extends it live ([LeetCode](https://leetcode.com/discuss/interview-experience/7082718), 2025, snippet).
+- **The README is my read, not theirs.** The guide names tests, not a README. Keep it short: how to run it, the decisions you made, and what you skipped.
+
+### Take-home review and extension (10-15 min walkthrough, then 25-30 min live)
+
+- **What they score:** how you reached the solution and "how resilient and robust your code is". Two engineers each write feedback on their own ([2017 blog](https://deliveroo.engineering/2017/11/23/engineering-interviews.html), Nov 2017).
+- **Where people get cut:** interviewers interrupt and push, and memorised answers backfire ([LeetCode](https://leetcode.com/discuss/interview-experience/7082718), 2025, snippet).
+- **How to think:**
+  - **Walkthrough:** give the shape in one minute (input, field parsers, output), one decision and its alternative, then one thing you'd improve.
+  - **Extension:** say where the change goes *before* typing. Add a test first, then the code, then run everything.
+  - **Interruptions are hints, not attacks.** Stop, answer, and follow their direction.
+  - Being asked to change your code "should not be considered a failure", and asking for help is encouraged ([2017 blog](https://deliveroo.engineering/2017/11/23/engineering-interviews.html), Nov 2017).
+- **Likely extensions:** wrap-around ranges, the year field, day and month names, and the next N run times ([LeetCode](https://leetcode.com/discuss/interview-experience/7082718), 2025, snippet).
+
+### Architecture (about 60 min, about 45 of them designing)
+
+- **What it is:** a product brief in, "a design you could hand off to an engineering team" out. No trick questions and no AI ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **Scored well** ([architecture prep post](https://deliveroo.engineering/2022/01/14/preparing-for-the-deliveroo-architecture-interview.html), Jan 2022):
+  - name several options and their trade-offs before you choose;
+  - use technology you have run in production;
+  - start with a minimal working system, then iterate;
+  - start at low scale and adapt;
+  - treat interruptions as cues for where to go deeper.
+- **Scored badly** (same post): hunting for one trick technology, diving deep too early, aiming for a perfect design up front, using tech you don't know, skipping trade-offs, and treating scale as an afterthought.
+- **How to think:** clarify, estimate, then the core components end to end. Then **ask** "where would you like me to go deeper?", because "we can't cover everything" ([architecture prep post](https://deliveroo.engineering/2022/01/14/preparing-for-the-deliveroo-architecture-interview.html), Jan 2022).
+- **Your edge:** use Postgres, Redis, queues and the Spring patterns you have run in production. Don't name Go or Kafka features you haven't used.
+
+### Behavioural
+
+- **What they score:** communication, problem-solving, flexibility and a can-do attitude, growth mindset, organisation, self-development and decision-making ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **Their own sample prompts:** a missed deadline (root cause, why the decision seemed reasonable, what changed), a challenge completed, and a disagreement (the data you used, how it was resolved, the effect on the relationship) ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **How to think:** use STAR, and **answer the question asked**. Don't recite a prepared story that only half fits ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+- **Values to show:**
+  - The guide's six include "Obsess about operational excellence" and "Be curious and intellectually honest" ([backend guide](https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/), Feb-Mar 2026).
+  - DoorDash, Deliveroo and Wolt now share 14 Global Operating Principles, such as "1% better every day" and "debate and commit" ([Deliveroo values page](https://careers.deliveroo.co.uk/our-values/); [DoorDash Mission & Values](https://careersatdoordash.com/mission-and-values/), read 14 Dec 2026). The guide's six values may predate the merger, so prepare for both.
+  - The engineering principles include "favour simple and incremental", "learn from your mistakes" and "build to last" ([engineering page](https://careers.deliveroo.co.uk/software-engineering-at-deliveroo/), Dec 2026).
+  - Prepare one story each for ownership of an incident, a mistake you learned from, and a disagreement you committed to.
+
+### Why people were rejected (candidate reports, all snippets)
+
+- Unit tests not finished in live coding, and tests that made real network calls instead of mocking ([Taro](https://www.jointaro.com/interviews/companies/deliveroo/experiences/senior-ios-engineer-london-united-kingdom-april-1-2025-no-offer-negative-2614e197/), Apr 2025).
+- No stated architectural decisions, testability or caching, even where the brief didn't ask for them ([Glassdoor](https://www.glassdoor.co.uk/Interview/Deliveroo-Interview-E1053365-RVW89752075.htm), 2025).
+- Too little detail, even though the brief said not to overcomplicate (Glassdoor, 2025).
+- **Lesson (my read):** state your decisions out loud, test without the network, and show depth where the interviewer points.
+
+### SE II versus Senior
+
+- An Engineer II owns pieces of work that affect the team's goals. A Senior's work affects several teams and includes interviewing and mentoring (Deliveroo postings, 2025-26, snippet).
+- **How to pitch yourself:** lead with ownership of a feature end to end, then one example of influence beyond your team.
+
+### Timeline
+
+- **Now:** ask the referrer for the job link or ID, the board, the process and the AI rule.
+- **Before HackerRank:** the MCQ sheet, the rate limiter and the paginated API from a blank editor, and one timed 90-minute mock in HackerRank's own editor.
+- **Before the loop:**
+  - Write your own cron parser, scored against the four dimensions above.
+  - Do two extension drills with someone interrupting you.
+  - Do two blank-page designs, using the good-and-bad list above.
+  - Say six behavioural stories aloud.
+- **Last day:** re-read your code and the decisions you made, redraw the burger design, and sleep.
 
 ## 8. Sources
 

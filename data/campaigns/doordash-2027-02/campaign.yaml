@@ -17,11 +17,13 @@ guide: |
   ## How this plan works
 
   - **Two plans, one hour.** DoorDash takes 30 minutes on weekdays and 45 at weekends. Deliveroo takes the other half.
-  - **AI is expected here and banned at Deliveroo.** DoorDash's AI-assisted session (Mar 2026) has you use your own
-    machine and AI tools. Deliveroo bans AI in live rounds. Practise both modes and don't mix them up.
+  - **AI only where invited.** DoorDash expects AI in the 60-minute working session (Mar 2026 post). Its Oct 2025
+    policy bans AI in every other live round unless the interviewer invites it, and Deliveroo bans it throughout.
+    So the debugging, design and behavioural drills are always AI-free.
   - **Weekends are build sessions.** They cover the AI Code Craft builds and the system designs.
   - **Weekdays are short drills.** They cover debugging, DSA and behavioural.
   - **Placeholder date:** 8 Feb 2027. When you get a real one, tell Claude and the plan moves.
+  - **Scoring yourself:** every AI build ends with a 1-5 score on DoorDash's five signals. Every design ends by naming the options you rejected. See the dossier's strategy playbook.
   - **Repeat sessions** (mocks, rehearsal, final review) have no question attached, so tick them by hand.
 
   ## How to work with the AI tool in the session
@@ -35,7 +37,7 @@ sessions:
   - date: 2026-12-14
     minutes: 30
     title: "DoorDash · Read the dossier, set up your AI workspace"
-    detail: "10: Read the dossier TL;DR, the loop and how it differs from Deliveroo; 15: Set up your IDE and AI tool on a small Java project and run its tests; 5: Write your 'why DoorDash' in three bullets"
+    detail: "10: Read the dossier's strategy playbook and DoorDash's two official interview posts linked there; 15: Set up your IDE and AI tool on a small Java project and run its tests; 5: Write your 'why DoorDash' in three bullets"
     questions: [why-doordash]
     floor: true
   - date: 2026-12-15
@@ -47,19 +49,19 @@ sessions:
   - date: 2026-12-17
     minutes: 30
     title: "DoorDash · Debugging: round-robin router"
-    detail: "5: Read the code and the failing tests first; 20: Find and fix each bug, one verified change at a time; 5: Compare with the model answer"
+    detail: "5: Run the given tests first and list suspects, without restyling their code; 20: Fix one bug at a time, re-running the tests after each, then check empty input; 5: Compare with the model answer"
     questions: [debug-round-robin-router]
     floor: true
   - date: 2026-12-19
     minutes: 45
     title: "DoorDash · AI Code Craft: resilient API aggregator"
-    detail: "5: Say the plan: parallel calls, timeouts, partial results, tests; 30: Build it with your AI tool, narrating each step; 10: Review the generated code line by line and compare with the model answer"
+    detail: "5: Say the plan: parallel calls, timeouts, partial results, tests; 30: Build it with your AI tool, narrating each step; 10: Score yourself 1-5 on the five signals (orientation, AI use and verification, debugging, scope, trade-offs), then compare with the model answer"
     questions: [resilient-api-aggregator]
     floor: true
   - date: 2026-12-20
     minutes: 45
     title: "DoorDash · Design: food reviews, votes and rewards"
-    detail: "5: Clarify and estimate; 30: Blank-page design out loud; 10: Compare with the model answer and list what you missed"
+    detail: "5: Clarify and estimate; 30: Blank-page design out loud; 10: For each choice, name the option you rejected and why, draw the schema, then compare with the model answer"
     questions: [design-review-system]
     floor: true
   # Week 2
@@ -72,13 +74,13 @@ sessions:
   - date: 2026-12-23
     minutes: 30
     title: "DoorDash · Debugging: Dasher assignment service"
-    detail: "5: Read the code and reproduce the bug; 20: Fix the logic bugs, keeping the tests green; 5: Compare with the model answer"
+    detail: "5: Run the given tests first and reproduce the bug; 20: Fix the logic bugs without changing the time complexity, then say what you'd watch for in production; 5: Compare with the model answer"
     questions: [debug-dasher-assignment-service]
     floor: true
   - date: 2026-12-26
     minutes: 45
     title: "DoorDash · AI Code Craft: order refund workflow (DAG engine)"
-    detail: "5: Say the plan: the DAG model, the status API and the decision rules; 30: Build it with your AI tool and test every branch; 10: Review and compare with the model answer"
+    detail: "5: Say the plan: the DAG model, the status API and the decision rules; 30: Build it with your AI tool and test every branch; 10: Score yourself 1-5 on the five signals (orientation, AI use and verification, debugging, scope, trade-offs), then compare with the model answer"
     questions: [order-refund-workflow-dag-engine]
     floor: true
   - date: 2026-12-27
@@ -103,7 +105,7 @@ sessions:
   - date: 2027-01-02
     minutes: 45
     title: "DoorDash · AI Code Craft: Dasher payout service"
-    detail: "5: Say the plan: pay rules, rounding and edge cases; 30: Build it with your AI tool, tests first; 10: Review and compare with the model answer"
+    detail: "5: Say the plan: pay rules, rounding and edge cases; 30: Build it with your AI tool, tests first; 10: Score yourself 1-5 on the five signals (orientation, AI use and verification, debugging, scope, trade-offs), then compare with the model answer"
     questions: [dasher-payout-service]
     floor: true
   - date: 2027-01-03
@@ -128,7 +130,7 @@ sessions:
   - date: 2027-01-09
     minutes: 45
     title: "DoorDash · AI Code Craft: live Dasher tracking with SSE"
-    detail: "5: Say the plan: the event stream, reconnects and back-pressure; 30: Build it with your AI tool; 10: Review and compare with the model answer"
+    detail: "5: Say the plan: the event stream, reconnects and back-pressure; 30: Build it with your AI tool; 10: Score yourself 1-5 on the five signals (orientation, AI use and verification, debugging, scope, trade-offs), then compare with the model answer"
     questions: [ai-live-dasher-tracking-sse]
     floor: true
   - date: 2027-01-10
@@ -178,7 +180,7 @@ sessions:
   - date: 2027-01-23
     minutes: 45
     title: "DoorDash · Mock AI Code Craft"
-    detail: "5: Pick an unseen prompt from the dossier's list; 35: Build it with your AI tool, narrating as if an interviewer were watching; 5: Score yourself on plan, verification and trade-offs"
+    detail: "5: Pick an unseen prompt from the dossier's list; 35: Build it with your AI tool, narrating as if an interviewer were watching; 5: Score yourself 1-5 on the five signals and note the weakest"
     floor: true
   - date: 2027-01-24
     minutes: 45

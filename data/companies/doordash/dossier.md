@@ -152,15 +152,151 @@ Mentioned only: Flink, Spark, Iceberg, Airflow, cell-based architecture, service
 - **gRPC** — one proto, one call from Spring. Academy: W6, W3.
 - **AWS and Kubernetes basics** — one page. Academy: I8, I4.
 
-## 7. Strategy
+## 7. Strategy: how to think, and what they score
 
-- **Now:** ask the recruiter or referrer for the format, whether AI tools are allowed, and which IDE setup to use.
-- **Last 4 weeks:**
-  - Weeks 1-2: two Code Craft tasks per week with your AI tool (refund DAG, payout, aggregator), each timed to 60 minutes.
-  - Weeks 3-4: debugging drills on unfamiliar repos, two designs per week (review system, job scheduler), behavioural stories aloud.
-  - Fill the learn list in evening-sized chunks (Redis, Elasticsearch, RabbitMQ).
-- **Last week:** one full mock of each round, a rehearsed explanation of how you verify AI output, and tool setup tested (keys, IDE, network).
-- **Day before:** reopen your setup, redraw the review-system design, sleep.
+Researched 14 Dec 2026. Everything here is `claimed`. "My read" marks Claude's inference, and "(coaching site)" marks a prep site, not DoorDash.
+
+### The one-line mindset
+
+- **DoorDash hires the engineer who stays in control of the AI.** That means a plan first, small steps, and every output verified and explained.
+- **Coding is a bar, not the decider.** After it, design depth and project depth matter most ([Blind](https://www.teamblind.com/post/doordash-interview-expectations-wnozznf0), Aug 2021). In seven 2025-26 rejection reports, design depth was the problem in 5, debugging in 4, the AI-round process in 3 and the hiring-manager round in 3 (doordash-signals research, Dec 2026).
+
+### Official tips: what DoorDash itself says
+
+Read directly on DoorDash's careers site on 14 Dec 2026. The tips are paraphrased.
+
+**The AI-assisted session** ([Why DoorDash is rebuilding its engineering interviews around AI](https://careersatdoordash.com/blog/doordash-is-rebuilding-its-engineering-interviews-around-ai/), 19 Mar 2026)
+
+- **The format:**
+  - 60 minutes on your own machine and IDE. They give you starter code in your language and a realistic task.
+  - Example tasks: extend an order dispatch system, build a smart menu composer, or automate support-request resolution.
+- **Tools:**
+  - Use an editor-integrated AI assistant, because they want to see the full loop: edit, run, debug, iterate.
+  - Every feature is allowed, including agent mode and one-shotting. Free tiers of Cursor, Claude Code or Codex are enough.
+- **The five things they score:**
+  - how you get oriented;
+  - how you use AI **and verify its output**;
+  - how you debug;
+  - how you manage scope;
+  - how you communicate trade-offs.
+- **Finishing every task matters less than a tight loop and good judgement, though velocity does matter.**
+- **The skills they want:**
+  - get unblocked in an unfamiliar codebase;
+  - make pragmatic trade-offs with merchants, Dashers and consumers in mind;
+  - turn ambiguity into a step-by-step plan;
+  - validate with rigour: a minimal repro, read the logs, targeted checks, never blind trust in the AI;
+  - narrate *why* as you work.
+- **"Explain what success looks like" to the AI.** The post's point is that an agent can't succeed unless you define success for it.
+- **Lessons from their pilots:**
+  - Tasks are now small and focused, because exploring a large codebase ate 15-20 minutes.
+  - Candidates get a guide in advance. Arrive with a **working setup**.
+  - Interviewers are trained to judge workflow, not only output.
+
+**AI rules for every other round** ([Our stance on AI and Interviewing](https://careersatdoordash.com/blog/doordash-stance-ai-interviewing/), Oct 2025)
+
+- **No AI or transcription tools in live interviews unless the interviewer invites you.** Using AI in a way that misrepresents your skills can disqualify you.
+- **Take-homes:** read the instructions, because some ban AI and some allow it. Either way, the core thinking must be yours, and you must be able to explain any AI involvement.
+- **Preparation:** AI help is fine, but don't repeat AI answers word for word. Interviewers may ask how you used AI to prepare.
+- **What this means for you:** AI is expected in the working session only. Debugging, system design and the hiring-manager round are your own head, unless you are told otherwise.
+
+### Recruiter screen (about 30 min)
+
+- **What they check:** background, level fit, motivation and logistics (coaching site: [aced.io](https://www.aced.io/guides/doordash-software-engineer-interview), 2026).
+- **How to think:** tie "why DoorDash" to logistics and marketplace problems such as dispatch, ETAs and three-sided trade-offs, not only to the app (coaching site: [aced.io](https://www.aced.io/guides/doordash-software-engineer-interview), 2026).
+- **Ask:**
+  - does my loop include the AI-assisted session, and which tools are allowed?
+  - is there starter code, or is it on HackerRank? One candidate lost time because pasting was blocked ([PracHub](https://prachub.com/interview-experiences/doordash-senior-software-engineer-interview-experience-rejected-after-the-ai-coding-round-went-badly), Nov 2026).
+  - can you share prep material for the values round ([Blind](https://www.teamblind.com/post/doordash-values-interview-bwaenm8q), Sep 2021)?
+
+### AI-assisted working session (60 min)
+
+- **The five signals** (summarised from the official post by [aceround](https://www.aceround.app/blog/doordash-ai-assisted-engineering-interview/), Oct 2026):
+  - orientation;
+  - AI use and verification;
+  - debugging;
+  - scope management;
+  - explaining trade-offs.
+- **A tight, verified loop beats finishing everything.**
+- **How to think, minute by minute (my read, built from the signals):**
+  - **0-5:** restate the task, the success condition and what you will cut. Ask one or two clarifying questions.
+  - **5-10:** orient. Find the entry point, run the existing tests and the app. Don't spend 15-20 minutes exploring ([aceround](https://www.aceround.app/blog/doordash-ai-assisted-engineering-interview/), Oct 2026).
+  - **10-45:** prompt in small steps, each with a success condition. Read every diff. After each step, run it and check it with a test or a `curl`.
+  - **45-55:** finish end to end. A working thin slice beats a half-built big one ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge), Sep 2026).
+  - **55-60:** say what you would add, the risks, and how you'd test it in production.
+- **What sinks people:**
+  - handing the whole problem to the AI with no plan of your own ([PracHub](https://prachub.com/interview-experiences/doordash-senior-software-engineer-interview-experience-rejected-after-the-ai-coding-round-went-badly), Nov 2026);
+  - not being able to say which of the AI's suggestions fit the codebase ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round), Aug 2026);
+  - leaving output formats undefined ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-ai-system-design-bq-and-debug-rounds-rejected-anyway), Nov 2026);
+  - an unconfigured IDE, or treating AI as cheating ([aceround](https://www.aceround.app/blog/doordash-ai-assisted-engineering-interview/), Oct 2026).
+- **Frame trade-offs for merchants, Dashers and consumers** ([aceround](https://www.aceround.app/blog/doordash-ai-assisted-engineering-interview/), Oct 2026). Example: "a retry here could double-pay a Dasher, so I make the call idempotent."
+
+### Debugging round
+
+- **The task:** a buggy round-robin load balancer, then hand-code consistent hashing. Another variant is a random Dasher picker that must keep its time complexity ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-system-design-debugging-ai-coding-and-hm-over-two-days-rejected), Nov 2026; [PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge), Sep 2026).
+- **What it rewards:** systematic hunting, using the given tests, reading unfamiliar code, and narrating (coaching site: [aced.io](https://www.aced.io/guides/doordash-software-engineer-interview), 2026).
+- **How to think:**
+  - Run the tests first.
+  - Read the code once, top to bottom, and list your suspects.
+  - Fix one bug at a time and re-run after each fix.
+  - **Don't restyle their code.** One candidate broke the given tests that way and ran out of time ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-system-design-debugging-ai-coding-and-hm-over-two-days-rejected), Nov 2026).
+  - Check empty input and other edge cases explicitly; one candidate missed empty input ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-ai-system-design-bq-and-debug-rounds-rejected-anyway), Nov 2026).
+  - Bank time for part 2 (consistent hashing).
+- **Expect PR-style questions** such as "what would you watch for when pushing this to production?" ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge), Sep 2026).
+
+### System design and domain knowledge (about 75 min)
+
+- **The format:** often a project deep dive first, then a design such as the food review and rating system. Follow-ups covered Redis counters, eviction, the schema, and the read and write paths ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-four-round-onsite-with-an-ai-assisted-coding-round), Aug 2026).
+- **What they score:** requirements, high-level design, trade-offs, scale, and how you'd run it (monitoring, reliability). In the deep dive, they also want lessons from projects that failed (coaching site: [aced.io](https://www.aced.io/guides/doordash-software-engineer-interview), 2026).
+- **How to think:**
+  - For every choice, give the option you rejected and **why**. "SQL, either works" was not enough ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-ai-system-design-bq-and-debug-rounds-rejected-anyway), Nov 2026).
+  - Pick two or three areas to go deep in, and say up front which ones (coaching site: [techinterview.org](https://www.techinterview.org/post/3233476844/doordash-software-engineer-interview/?format=md), Jul 2026).
+  - Draw the data model early, because schema follow-ups come.
+- **Project deep dive:** prepare one project at "lowest level of detail": numbers, failure modes, and what you'd do differently.
+
+### Hiring manager and values (about 60 min)
+
+- **Scored, not a formality.** Generic answers land badly, and they expect numbers and real mistakes (coaching site: [techinterview.org](https://www.techinterview.org/post/3233476844/doordash-software-engineer-interview/?format=md), Jul 2026).
+- **Reported prompts:**
+  - a surge of wrong-delivery complaints;
+  - how you use AI at work, and how much of your code it writes;
+  - your proudest project;
+  - a disagreement;
+  - an incident you caused;
+  - validating a big migration;
+  - feedback you received ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-five-onsite-rounds-including-a-live-ai-coding-challenge), Sep 2026).
+- **Also asked:** urgently helping another team's project, which a candidate had no story for ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-ai-system-design-bq-and-debug-rounds-rejected-anyway), Nov 2026). Expect a detailed resume probe ([PracHub](https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-bootstrap-phone-screen-consistent-hashing-debug-round-ai-coding-dag-rejected), Sep 2026).
+- **Values:** since the merger, DoorDash, Deliveroo and Wolt share 14 **Global Operating Principles** ([Mission & Values](https://careersatdoordash.com/mission-and-values/), read 14 Dec 2026). The ones that most often turn into interview stories (my read):
+  - **Customer-obsessed:** work back from the customer, whether consumer, merchant or Dasher.
+  - **Operate at the lowest level of detail:** break a metric into its input drivers and customer cohorts.
+  - **Bias for action:** a clear hypothesis, then ship, because being wrong fast beats being right slowly.
+  - **Truth seek:** look for evidence that disproves your idea. When anecdotes and data disagree, fix your measurement.
+  - **"And", not "either/or":** set goals and constraints, then state the trade-offs.
+  - **1% better every day:** small improvements compound.
+  - **One team, one fight:** company over team over self. Jump in to help, whatever your job description says.
+  - **Earn and maintain trust:** admit mistakes, and argue the other side before your own.
+  - **Debate, then commit:** back the decision maker's call fully once it is made.
+- **One story per principle (my read):**
+
+  | Principle | Story to prepare |
+  |---|---|
+  | One team, one fight | urgent help you gave another team's project (asked in a 2026 loop, see above) |
+  | Earn and maintain trust | an incident you caused, and how you owned it |
+  | Lowest level of detail | your project deep dive: the metric, its inputs, the numbers |
+  | Truth seek | a project that failed, and what the data showed |
+  | Debate, then commit | a disagreement where you argued, lost and committed |
+  | 1% better every day | feedback you acted on |
+
+### E4 versus E5
+
+- No source shows how scoring differs between levels. E5 and above get more design load and harder failure-mode questions (coaching site: [techinterview.org](https://www.techinterview.org/post/3233476844/doordash-software-engineer-interview/?format=md), Jul 2026).
+- **Pitch yourself (my read):** ownership of a service end to end, plus one example of influence across teams. That reads as a strong E4 with a case for E5.
+
+### Timeline
+
+- **Now:** set up your AI workspace (IDE, tool, a Java project whose tests run). Then re-read DoorDash's two official posts linked above.
+- **Weeks 1-4:** build one AI Code Craft task a week and score it against the five signals. Do two debugging drills a week, and run the tests first.
+- **Weeks 5-7:** do one design a week with explicit trade-offs and a schema, and prepare the four values stories.
+- **Last week:** one full mock of each round. Rehearse a two-minute answer to "how do you verify AI output?", and test your setup: keys, IDE, network, screen sharing.
 
 ## 8. Sources
 
