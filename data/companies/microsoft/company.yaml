@@ -1,7 +1,7 @@
 slug: microsoft
 name: Microsoft
 aliases: [MSFT, Microsoft IDC, Microsoft India Development Center, Microsoft India]
-researched_on: 2026-10-07
+researched_on: 2026-12-15
 domain_notes: >-
   India engineering (IDC) sits mainly in Hyderabad, Bengaluru and Noida, across Azure (Compute,
   Storage, AI Search, Data Factory), Microsoft 365 / Copilot (M365 Core, Connectors, ODSP),
@@ -26,11 +26,11 @@ values:
   - name: One Microsoft (collaboration across teams)
     source: https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html
   - name: Respect
-    source: https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html
+    source: https://careers.microsoft.com/us/en/interviewtips
   - name: Integrity
-    source: https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html
+    source: https://careers.microsoft.com/us/en/interviewtips
   - name: Accountability
-    source: https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html
+    source: https://careers.microsoft.com/us/en/interviewtips
   - name: Making a difference / mission ("empower every person and every organization on the planet to achieve more")
     source: https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html
 
@@ -68,6 +68,12 @@ official:
       detail: Recruiting confirms start date and pre-hire requirements (background check); new hires get an onboarding plan and buddy.
       source: https://careers.microsoft.com/v2/global/en/hiring-tips.html
   interview_tips:
+    - text: >-
+        AI rule: use AI tools responsibly while preparing, but in assessments and interviews show your own skills
+        without outside help unless it is explicitly permitted.
+      source: https://careers.microsoft.com/v2/global/en/hiring-tips.html
+    - text: Coding happens in a tool that can compile and run your code, and the page says not to use pseudocode.
+      source: https://careers.microsoft.com/v2/global/en/hiring-tips/technical-interviewing
     - text: Research the role, industry trends and Microsoft's competitive position; prepare questions to ask - the interview is "a two-way conversation".
       source: https://careers.microsoft.com/v2/global/en/hiring-tips/interview-tips.html
     - text: Map your experience to the job description and prepare specific examples using STAR(R) - Situation, Task, Action, Result, Reflection (what you learned).
@@ -913,3 +919,23 @@ sources:
     title: Glassdoor - Microsoft Senior SE interviews (search snippets only; not fetched)
     accessed: 2026-10-07
     kind: forum
+  - url: https://careers.microsoft.com/us/en/interviewtips
+    title: Microsoft Careers - interview tips, US page (AI rule and values)
+    accessed: 2026-12-15
+    kind: official
+  - url: https://leetcode.com/discuss/post/8572881/
+    title: LeetCode Discuss - Microsoft SDE-2, offer (2026-10)
+    accessed: 2026-12-15
+    kind: interview-report
+  - url: https://leetcode.com/discuss/post/8594551/
+    title: LeetCode Discuss - Microsoft SWE II frontend, Redmond (2026-10)
+    accessed: 2026-12-15
+    kind: interview-report
+  - url: https://leetcode.com/discuss/post/8633439/
+    title: LeetCode Discuss - Microsoft Agentic Security loop format, Redmond (2026-12)
+    accessed: 2026-12-15
+    kind: forum
+  - url: https://prachub.com/interview-experiences/microsoft-senior-software-engineer-interview-experience-coreai-loop-with-an-ai-coding-round-after-11-loops-in-a-year
+    title: PracHub - Microsoft CoreAI senior loop with an AI round (2026-10)
+    accessed: 2026-12-15
+    kind: interview-report

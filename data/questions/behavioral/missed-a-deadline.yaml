@@ -24,3 +24,9 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://careers.deliveroo.co.uk/our-interview-guide-backend-engineering/
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R4 AA / hiring manager (90 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

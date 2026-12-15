@@ -4,10 +4,15 @@ type: LLD
 difficulty: medium
 tags:
 - oop
+- lld
+- state
 leetcode: null
 prompt: |
   Classes, interfaces and enums for a music player; pseudocode only.
-follow_ups: []
+follow_ups:
+- Shuffle
+- Player state management
+- Offline capability
 academy: []
 sightings:
 - company: microsoft
@@ -16,3 +21,9 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://leetcode.com/discuss/post/7545165/
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R3 DSA + LLD (70 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

@@ -1,0 +1,22 @@
+slug: sql-effective-date-rate-join
+title: 'SQL: join transactions to rates that only have start dates'
+type: DOMAIN
+difficulty: medium
+tags:
+- sql
+- window-functions
+- cte
+prompt: |
+  A rates table stores a currency, a start date and a rate, but no end date. Join a transactions table to it and return the total per day in one currency.
+follow_ups:
+- LEAD/LAG with PARTITION BY
+- CTEs
+academy:
+- Q3
+sightings:
+- company: microsoft
+  role: SWE II IC3, Frontend-heavy full stack (Redmond)
+  round: Round 4 hiring manager (technical questions)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8594551/

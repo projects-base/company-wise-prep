@@ -64,3 +64,9 @@ sightings:
   seen_on: 2025-09
   confidence: claimed
   source: https://www.teamblind.com/post/doordash-virtual-onsite-interview-zhq0owce
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R4 AA / hiring manager (90 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

@@ -1,8 +1,8 @@
 # Microsoft (IDC India) — interview dossier
 
 Target: Software Engineer II (level 61–62), possibly Senior Software Engineer (63), in Hyderabad,
-Bengaluru or Noida. Candidate: about 7 years of Java/Spring Boot backend. Interviews in January 2027.
-Researched 2026-10-07. Everything here is `claimed` (web research) until Akhil verifies it.
+Bengaluru or Noida. No interview date yet (placeholder 9 Mar 2027).
+Researched 2026-10-07, refreshed 2026-12-15. Everything here is `claimed` (web research) until Akhil verifies it.
 
 **Source quality.** Microsoft's careers site gives the official hiring steps, interview tips,
 technical-interview topics and culture, and the Eightfold job API returned 17 current India
@@ -151,8 +151,8 @@ proofs), `design-url-shortener` (3), `design-metrics-monitoring-system` (3), `de
 ## 5. Behavioural
 
 Microsoft's official culture is **growth mindset, customer obsessed, diverse and inclusive, One
-Microsoft**, with values **respect, integrity, accountability**
-([culture](https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html)). Every India
+Microsoft**, ([culture](https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html)),
+with values **respect, integrity, accountability** ([interview tips, US page](https://careers.microsoft.com/us/en/interviewtips)). Every India
 job posting repeats "we come together with a growth mindset … respect, integrity, and accountability".
 Microsoft asks for **STAR(R)**, which adds a *Reflection* (what you learned) to STAR
 ([interview tips](https://careers.microsoft.com/v2/global/en/hiring-tips/interview-tips.html)). Always
@@ -265,30 +265,49 @@ The stack varies by org; this is the union across India SE II / Senior postings.
 
 ## 8. Strategy
 
-Interviews in January 2027, at about 25 minutes a day. Order of work follows COMPANY-PREP §4
-priority. This is the narrative.
+The day-by-day plan is the campaign `microsoft-2027-03`: 15 Dec 2026 to a placeholder date of 9 Mar 2027, 30 minutes on
+weekdays and 45 at weekends. It runs coding, then LLD and concurrency, then system design, then mocks.
 
-**Now → 4 weeks before (Oct–Dec):** cycle the reported DSA set by pattern: sliding window → heap/intervals →
-graphs (BFS/topo/DSU) → trees → design-a-DS (LRU/LFU/min-stack/trie). Every time, write *runnable
-Java with a main and 3–4 tests* inside 25 minutes. Alternate days with LLD in Java: rate limiter
-(with pluggable algorithms and multi-tenant), notification system, cache with pluggable eviction and
-TTL, parking lot, message queue / logger with producer–consumer. Each LLD needs a thread-safety
-pass.
+**What Microsoft itself says** (read 2026-12-15)
+- **AI:** use it to prepare. In assessments and interviews, show your own skills without outside help unless it is
+  explicitly permitted ([hiring tips](https://careers.microsoft.com/v2/global/en/hiring-tips.html)). Ask the recruiter
+  which rounds allow it, and assume none do.
+- **Code:** the tool compiles and runs it, and the page says not to use pseudocode. They look at how you break down the
+  problem, your design, clean code and your testing, so name your corner cases
+  ([technical interviewing](https://careers.microsoft.com/v2/global/en/hiring-tips/technical-interviewing)).
+- **Before solving:** ask about anything unclear and say your plan first (same page).
+- **Stories:** use STAR(R) and finish with what you learned
+  ([interview tips](https://careers.microsoft.com/v2/global/en/hiring-tips/interview-tips.html)).
 
-**Last 4 weeks:** HLD every other day. Rotate URL shortener (ID generation, DDoS),
-Google Docs (OT vs CRDT), distributed KV/cache, OTP/notification, proximity, payment/idempotency,
-monitoring/telemetry, job scheduler. Each one ends with failure handling and observability. Draw your own
-flagship system twice with numbers. If the team is Windows or Azure Storage/Compute, add OS: process vs thread,
-virtual memory, mutex vs semaphore, file-system internals.
+Microsoft publishes no scoring guide that I could find. In the table, the minute splits are suggestions and the reasons come
+from the candidate reports in sections 1 to 3.
 
-**Last week:** write 8 STAR(R) stories mapped to the table in §5. Do one timed mock of
-R1+R2 back to back. Ask the recruiter for the org/team, the level (push for 62 or 63 using YOE), and
-whether the LLD round expects runnable code. Re-do LRU with TTL + thread-safety and Meeting Rooms II
-from scratch.
+| Round | How to spend the time | What loses it |
+|---|---|---|
+| Coding, 60 min | 5 clarify and examples, 5 approach and complexity, 25 code, 10 run tests, then follow-ups | Slow or non-running code; solving a different problem from the one asked |
+| LLD, 60 to 75 min | 10 requirements, 10 classes, 30 code the core, 10 threads and extension | Naming a pattern before asking what is needed |
+| System design, 60 min | 10 requirements and numbers, 15 high level, 25 two deep parts, 10 failure and monitoring | A textbook diagram with no depth or trade-offs |
+| Final round (AA), 30 to 100 min | Project walk-through with numbers, two or three stories, and possibly code | Thin answers to "why"; treating it as behavioural only |
 
-**Day before:** no new problems. Re-read the "why" for your flagship design, test your
-HackerRank/Codility Java setup, and keep the AA questions handy (team, on-call, how success is
-measured). On the day, clarify requirements before choosing a pattern, and say the trade-off out loud.
+**AI-assisted rounds, if your team has one.** A Redmond security team used one AI-free design round and one AI-assisted
+round ([2026-12](https://leetcode.com/discuss/post/8633439/)). A CoreAI candidate had to debug a multi-file repo while the
+AI kept returning broken code
+([2026-10](https://prachub.com/interview-experiences/microsoft-senior-software-engineer-interview-experience-coreai-loop-with-an-ai-coding-round-after-11-loops-in-a-year)).
+Say what you want before prompting, read every line, run the tests, and say when the AI is wrong.
+
+**New since October**
+- An SDE-2 offer at 3 years' experience had two coding rounds, a coding and LLD round, then a 90-minute AA round
+  ([8572881](https://leetcode.com/discuss/post/8572881/)). It included a CSS selector engine, a min stack extended to max,
+  thread-safe and async, and a music player. The AA round asked how you use AI and avoid its mistakes.
+- In a Redmond loop, a hiring-manager round described as behavioural also had SQL and DP
+  ([8594551](https://leetcode.com/discuss/post/8594551/)).
+
+**If the team is Windows or Azure Storage/Compute,** add OS depth: processes and threads, virtual memory, locks and
+file-system internals.
+
+**Last week:** ask the recruiter for the team, the level, which rounds need running code, and where AI is allowed.
+
+**Day before:** no new problems. Test your editor and Teams, and re-read your own system's trade-offs.
 
 ## 9. Sources
 
@@ -333,3 +352,8 @@ Interview reports (date = post date):
   [consolidated SDE-2 questions (2025-02)](https://leetcode.com/discuss/post/6403987/),
   [CodingKaro digest (2025-12)](https://www.codingkaro.in/jobs-internships/leetcode-interview-experience/Microsoft)
 - Blocked / snippets only: Glassdoor, Blind, 1point3acres, Medium ([rohitverma 2026](https://medium.com/@rohitverma_87831/microsoft-senior-engineer-interview-experience-2026-the-offer-that-took-me-three-attempts-e0d6e052bdb1)). LeetCode web pages return 403; content was read via its GraphQL API.
+
+Refresh of 2026-12-15:
+- LeetCode Discuss only: 32 posts from Oct to Dec 2026 listed, 15 read, 2 with usable questions (linked in section 8).
+  Not searched: Reddit, GeeksforGeeks, Medium, Glassdoor, AmbitionBox, interviewexperiences.in.
+- Microsoft's hiring-tips, interview-tips, technical-interviewing and culture pages re-read. Postings were not re-fetched.

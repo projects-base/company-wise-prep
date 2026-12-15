@@ -103,3 +103,9 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://dev.to/programhelp-cs/doordash-26ng-interview-experience-real-questions-answers-from-a-recent-candidate-12h8
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R4 AA / hiring manager (90 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

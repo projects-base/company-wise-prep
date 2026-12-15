@@ -28,3 +28,9 @@ sightings:
   seen_on: 2018-02
   confidence: claimed
   source: https://www.glassdoor.com/Interview/Entain-Senior-Java-Software-Engineer-Interview-Questions-EI_IE341832.0,6_KO7,36.htm
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R4 AA / hiring manager (90 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

@@ -1,0 +1,534 @@
+id: microsoft-2027-03
+name: Microsoft SDE II / Senior SDE, India (12 weeks)
+role: Software Engineer II (61-62), Senior (63) if the design mocks land
+companies:
+  microsoft: 1.0
+start: 2026-12-15
+interview: 2027-03-09        # PLACEHOLDER: 12 weeks from 2026-12-15; no application or date yet
+minutes:
+  weekday: 30
+  weekend: 45
+review_days: 3
+notes: >-
+  Started on 15 Dec 2026, on top of the DoorDash and Deliveroo plans. Every day has one fixed session, from coding
+  basics through LLD to system design. The interview date is a placeholder: tell Claude a real date and the plan moves.
+guide: |
+  ## The map
+
+  | Phase | Dates | What you do |
+  |---|---|---|
+  | 1. Coding | 15 Dec to 24 Jan | One pattern a week: windows, intervals and heaps, LRU and stacks, binary search and graphs, trees and backtracking, DP. Saturdays are timed. Sundays start LLD, then design. |
+  | 2. LLD and concurrency | 25 Jan to 7 Feb | Locks, producer-consumer, rate limiter, caches, queue, logger. |
+  | 3. System design | 8 Feb to 28 Feb | Building blocks, then the designs Microsoft candidates report most, each with failure handling and monitoring. |
+  | 4. Mocks and review | 1 Mar to 8 Mar | One mock per round type, then three review-only days. |
+
+  ## The rules
+
+  - **Runnable code.** End every coding session with a `main`, three tests and the complexity. Reports say slow or
+    non-running code is a common reason for rejection.
+  - **Go past brute force quickly.** Say it in one minute, then write the better solution.
+  - **Ask before you design.** Spend the first five minutes on requirements, in LLD and system design alike.
+  - **Two options, one choice.** For each design decision, say what you rejected and what would change your mind.
+  - **No AI by default.** Microsoft bans outside help in assessments and interviews unless it is explicitly permitted. Only
+    the session marked AI-assisted uses it, because some teams now run such a round.
+  - **Friday is the flex day.** If you missed a session this week, do that one instead. Never do two to catch up.
+  - **Busy day?** Do the first step only and move on. Three company plans together take about 90 minutes on weekdays until 7 Feb.
+  - **If an online assessment arrives early,** stay in phase 1 and repeat the Saturday timed sessions.
+sessions:
+  # Week 1: windows and hashing (from 15 Dec)
+  - date: 2026-12-15
+    minutes: 30
+    title: "Microsoft · Start here: the loop, your setup, first problem"
+    detail: "10: Read sections 1 to 3 of the Microsoft dossier; 10: Set up a Java file with a main and a small test helper to reuse every day; 10: Solve Two Sum in it, timed"
+    questions: [two-sum]
+    floor: true
+  - date: 2026-12-16
+    minutes: 30
+    title: "Microsoft · Lesson: hashing, two pointers and windows"
+    detail: "25: Read Academy DSA-PAT-1; 5: Say out loud when you would pick a window over prefix sums"
+    floor: true
+  - date: 2026-12-17
+    minutes: 30
+    title: "Microsoft · Coding: longest substring without repeats"
+    detail: "5: Say what the window holds and when it shrinks; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [longest-substring-without-repeating-characters]
+    floor: true
+  - date: 2026-12-18
+    minutes: 30
+    title: "Microsoft · Coding: longest repeating character replacement"
+    detail: "5: Say why the window is valid while length minus top count is at most k; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [longest-repeating-character-replacement]
+    floor: true
+  - date: 2026-12-19
+    minutes: 45
+    title: "Microsoft · Timed pair: two window problems"
+    detail: "15: Max consecutive ones III, timed; 25: Permutation in string, timed; 5: Compare both with the model answers"
+    questions: [max-consecutive-ones-iii, permutation-in-string]
+    floor: true
+  - date: 2026-12-20
+    minutes: 45
+    title: "Microsoft · LLD basics: SOLID"
+    detail: "30: Read Academy LLD-DESIGN-1; 15: Explain each principle out loud with one example from your own code"
+    questions: [solid-principles]
+    floor: true
+  # Week 2: two pointers, intervals and heaps
+  - date: 2026-12-21
+    minutes: 30
+    title: "Microsoft · Coding: 3Sum"
+    detail: "5: Say how sorting plus two pointers avoids duplicates; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [3sum]
+    floor: true
+  - date: 2026-12-22
+    minutes: 30
+    title: "Microsoft · Coding: subarray sum equals K"
+    detail: "5: Say why the map must start with sum 0 counted once; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [subarray-sum-equals-k]
+    floor: true
+  - date: 2026-12-23
+    minutes: 30
+    title: "Microsoft · Lesson: linked lists, intervals and heaps"
+    detail: "25: Read Academy DSA-PAT-3; 5: Say out loud what the heap holds in a top-K problem"
+    floor: true
+  - date: 2026-12-24
+    minutes: 30
+    title: "Microsoft · Coding: Meeting Rooms II (asked often)"
+    detail: "5: Say the heap and the sweep-line approaches, then pick one; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [meeting-rooms-ii]
+    floor: true
+  - date: 2026-12-25
+    minutes: 30
+    title: "Microsoft · Behavioural: why Microsoft, why now"
+    detail: "10: Read the model answer; 15: Write your own in five lines, with no complaints about your current job; 5: Say it out loud twice"
+    questions: [why-are-you-looking-for-a-change]
+    floor: true
+  - date: 2026-12-26
+    minutes: 45
+    title: "Microsoft · Timed pair: intervals and top K"
+    detail: "20: Merge intervals, timed; 20: Top K frequent elements, timed; 5: Compare both with the model answers"
+    questions: [merge-intervals, top-k-frequent-elements]
+    floor: true
+  - date: 2026-12-27
+    minutes: 45
+    title: "Microsoft · LLD basics: the interview method"
+    detail: "25: Read Academy LLD-DESIGN-5; 20: Practise only the first steps on a library system: questions, entities, services"
+    floor: true
+  # Week 3: LRU cache and stacks
+  - date: 2026-12-28
+    minutes: 30
+    title: "Microsoft · Coding: LRU cache (asked often)"
+    detail: "5: Draw the map plus doubly linked list and the two helper methods; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [lru-cache]
+    floor: true
+  - date: 2026-12-29
+    minutes: 30
+    title: "Microsoft · Coding: LRU follow-ups, TTL and threads"
+    detail: "5: Rewrite the LRU skeleton from memory; 10: Add an expiry time per entry; 10: Make it thread-safe and say why a ConcurrentHashMap alone is not enough; 5: Compare with the follow-ups in the model answer"
+    floor: true
+  - date: 2026-12-30
+    minutes: 30
+    title: "Microsoft · Lesson: stacks and binary search"
+    detail: "25: Read Academy DSA-PAT-2; 5: Say out loud how to spot a binary search on the answer"
+    floor: true
+  - date: 2026-12-31
+    minutes: 30
+    title: "Microsoft · Coding: min stack and its follow-ups (asked Oct 2026)"
+    detail: "5: Say how each entry remembers the minimum below it; 15: Code it in Java with tests; 10: Say how you would add a max and make it thread-safe, then compare"
+    questions: [min-stack]
+    floor: true
+  - date: 2027-01-01
+    minutes: 30
+    title: "Microsoft · Behavioural: how you use AI tools"
+    detail: "10: Read the model answer; 15: Write your own: how you prompt, review and verify, with one bug you caught; 5: Say it in 90 seconds"
+    questions: [how-you-use-ai-tools]
+    floor: true
+  - date: 2027-01-02
+    minutes: 45
+    title: "Microsoft · Timed pair: stack and scheduling"
+    detail: "10: Valid parentheses, timed; 30: Single-threaded CPU, timed; 5: Compare both with the model answers"
+    questions: [valid-parentheses, single-threaded-cpu]
+    floor: true
+  - date: 2027-01-03
+    minutes: 45
+    title: "Microsoft · LLD: parking lot"
+    detail: "10: Ask the requirement questions out loud; 25: Write the classes and the park method in Java; 10: Make spot assignment thread-safe, then compare"
+    questions: [design-parking-lot]
+    floor: true
+  # Week 4: binary search and graphs
+  - date: 2027-01-04
+    minutes: 30
+    title: "Microsoft · Coding: Koko eating bananas"
+    detail: "5: Say the range of speeds and the check that is monotonic; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [koko-eating-bananas]
+    floor: true
+  - date: 2027-01-05
+    minutes: 30
+    title: "Microsoft · Coding: search in a rotated array"
+    detail: "5: Say how you know which half is sorted; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [search-in-rotated-sorted-array]
+    floor: true
+  - date: 2027-01-06
+    minutes: 30
+    title: "Microsoft · Lesson: trees and graphs"
+    detail: "25: Read Academy DSA-PAT-4; 5: Say out loud when BFS beats DFS"
+    floor: true
+  - date: 2027-01-07
+    minutes: 30
+    title: "Microsoft · Coding: number of islands (asked often)"
+    detail: "5: Say DFS, BFS and union-find in one line each, then pick; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [number-of-islands]
+    floor: true
+  - date: 2027-01-08
+    minutes: 30
+    title: "Microsoft · Coding: rotting oranges"
+    detail: "5: Say why all rotten cells start in the queue together; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [rotting-oranges]
+    floor: true
+  - date: 2027-01-09
+    minutes: 45
+    title: "Microsoft · Online assessment mock 1"
+    detail: "15: Heaters, timed; 25: Course Schedule II, timed; 5: Score yourself on whether it ran, passed edge cases and finished in time"
+    questions: [heaters, course-schedule-ii]
+    floor: true
+  - date: 2027-01-10
+    minutes: 45
+    title: "Microsoft · LLD: patterns that Microsoft rounds use"
+    detail: "30: Read Academy LLD-DESIGN-4; 15: Name one real use each for Strategy, Observer, State and Command"
+    floor: true
+  # Week 5: trees and backtracking
+  - date: 2027-01-11
+    minutes: 30
+    title: "Microsoft · Coding: zigzag level order"
+    detail: "5: Say how you track level size and direction; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [binary-tree-zigzag-level-order-traversal]
+    floor: true
+  - date: 2027-01-12
+    minutes: 30
+    title: "Microsoft · Coding: binary tree maximum path sum"
+    detail: "5: Say what the recursion returns and what it records; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [binary-tree-maximum-path-sum]
+    floor: true
+  - date: 2027-01-13
+    minutes: 30
+    title: "Microsoft · Lesson: backtracking and tries"
+    detail: "25: Read Academy DSA-PAT-5; 5: Say the choose, explore, undo template out loud"
+    floor: true
+  - date: 2027-01-14
+    minutes: 30
+    title: "Microsoft · Coding: generate parentheses"
+    detail: "5: Say the two rules that keep a prefix valid; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [generate-parentheses]
+    floor: true
+  - date: 2027-01-15
+    minutes: 30
+    title: "Microsoft · Behavioural: tech debt against a deadline"
+    detail: "10: Read the model answer; 15: Write your own story in STAR(R), ending with what you learned; 5: Say it in two minutes"
+    questions: [tech-debt-vs-deadline]
+    floor: true
+  - date: 2027-01-16
+    minutes: 45
+    title: "Microsoft · Timed pair: graph and tries"
+    detail: "20: Is the graph bipartite, timed; 20: Search suggestions system, timed; 5: Compare both with the model answers"
+    questions: [is-graph-bipartite, search-suggestions-system]
+    floor: true
+  - date: 2027-01-17
+    minutes: 45
+    title: "Microsoft · System design: the method"
+    detail: "25: Read Academy SYS-DES-2; 20: Estimate traffic, storage and cache size for a URL shortener"
+    floor: true
+  # Week 6: dynamic programming
+  - date: 2027-01-18
+    minutes: 30
+    title: "Microsoft · Lesson: dynamic programming and greedy"
+    detail: "25: Read Academy DSA-PAT-6; 5: Say the four DP questions out loud: state, choice, base case, order"
+    floor: true
+  - date: 2027-01-19
+    minutes: 30
+    title: "Microsoft · Coding: edit distance"
+    detail: "5: Say the state and the three choices; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [edit-distance]
+    floor: true
+  - date: 2027-01-20
+    minutes: 30
+    title: "Microsoft · Coding: coin change (asked Oct 2026)"
+    detail: "5: Say why greedy fails and what marks an impossible amount; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [coin-change]
+    floor: true
+  - date: 2027-01-21
+    minutes: 30
+    title: "Microsoft · Coding: maximum subarray"
+    detail: "5: Say the one-line rule for extending or restarting; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [maximum-subarray]
+    floor: true
+  - date: 2027-01-22
+    minutes: 30
+    title: "Microsoft · Coding: trie with counts"
+    detail: "5: Say what each trie node must count; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [implement-trie-ii-prefix-tree]
+    floor: true
+  - date: 2027-01-23
+    minutes: 45
+    title: "Microsoft · Online assessment mock 2"
+    detail: "20: Container with most water, timed; 20: Minimum difficulty of a job schedule, get as far as a working recursion with memo; 5: Score yourself and list the two weakest patterns"
+    questions: [container-with-most-water, minimum-difficulty-of-a-job-schedule]
+    floor: true
+  - date: 2027-01-24
+    minutes: 45
+    title: "Microsoft · System design: URL shortener (asked often)"
+    detail: "5: Requirements and numbers; 30: Design it out loud, including how IDs are made; 10: Cover abuse and cache failure, then compare"
+    questions: [design-url-shortener]
+    floor: true
+  # Week 7: concurrency and rate limiting
+  - date: 2027-01-25
+    minutes: 30
+    title: "Microsoft · Lesson: locks and deadlock"
+    detail: "25: Read Academy JAVA-CONC-2; 5: Explain mutex, semaphore and deadlock out loud"
+    questions: [mutex-vs-semaphore-deadlock]
+    floor: true
+  - date: 2027-01-26
+    minutes: 30
+    title: "Microsoft · Concurrency: producer and consumer"
+    detail: "15: Read the bounded queue part of Academy JAVA-CONC-7; 15: Write a bounded queue with wait and notifyAll, then run it with two threads"
+    questions: [producer-consumer-problem]
+    floor: true
+  - date: 2027-01-27
+    minutes: 30
+    title: "Microsoft · LLD: rate limiter, part 1 (asked most)"
+    detail: "5: Ask the requirement questions out loud; 20: Write a token bucket in Java behind an interface; 5: Test a burst and a refill"
+    questions: [design-rate-limiter]
+    floor: true
+  - date: 2027-01-28
+    minutes: 30
+    title: "Microsoft · LLD: rate limiter, part 2"
+    detail: "10: Add a second algorithm without editing the first; 10: Give each tenant its own limits; 10: Make it thread-safe, then compare with the model answer"
+    floor: true
+  - date: 2027-01-29
+    minutes: 30
+    title: "Microsoft · Fundamentals: processes, threads and memory"
+    detail: "15: Explain process against thread, then check; 15: Explain virtual memory and paging, then check"
+    questions: [process-vs-thread, virtual-memory-and-paging]
+    floor: true
+  - date: 2027-01-30
+    minutes: 45
+    title: "Microsoft · LLD: cache with pluggable eviction"
+    detail: "5: Ask the requirement questions; 30: Build it with LRU and LFU as strategies; 10: Say how you would lock it, then compare"
+    questions: [design-cache-pluggable-eviction]
+    floor: true
+  - date: 2027-01-31
+    minutes: 45
+    title: "Microsoft · LLD to design: notification system (asked often)"
+    detail: "5: Ask requirements before naming a pattern; 25: Design classes for channels, templates and retries; 15: Scale it with a queue and no duplicate sends, then compare"
+    questions: [design-notification-system]
+    floor: true
+  # Week 8: more LLD, with concurrency
+  - date: 2027-02-01
+    minutes: 30
+    title: "Microsoft · Coding with LLD: CSS selector engine (asked Oct 2026)"
+    detail: "5: Ask which selectors to support, then name the classes; 20: Code tag, class and descendant matching; 5: Say greedy against backtracking, then compare"
+    questions: [css-query-selector-engine]
+    floor: true
+  - date: 2027-02-02
+    minutes: 30
+    title: "Microsoft · Concurrency: volatile and synchronized"
+    detail: "20: Answer it out loud in four layers: what, how inside, where you used it, what goes wrong; 10: Compare, then write the broken counter and fix it"
+    questions: [java-volatile-and-synchronized]
+    floor: true
+  - date: 2027-02-03
+    minutes: 30
+    title: "Microsoft · LLD: key-value store with TTL"
+    detail: "5: Ask the requirement questions; 20: Write get, put and lazy expiry; 5: Say how you would clean up expired keys, then compare"
+    questions: [design-key-value-store-with-ttl]
+    floor: true
+  - date: 2027-02-04
+    minutes: 30
+    title: "Microsoft · LLD: logging framework"
+    detail: "5: Ask the requirement questions; 20: Write levels, sinks and an async buffer; 5: Say what happens when the buffer is full, then compare"
+    questions: [design-logging-framework]
+    floor: true
+  - date: 2027-02-05
+    minutes: 30
+    title: "Microsoft · Behavioural: feedback you acted on"
+    detail: "10: Read the model answer; 15: Write your own story in STAR(R), ending with the habit it produced; 5: Say it in two minutes"
+    questions: [receiving-negative-feedback]
+    floor: true
+  - date: 2027-02-06
+    minutes: 45
+    title: "Microsoft · LLD: in-memory message queue"
+    detail: "5: Ask the requirement questions; 30: Build topics, offsets and blocking consumers; 10: Test with two consumers, then compare"
+    questions: [design-message-queue]
+    floor: true
+  - date: 2027-02-07
+    minutes: 45
+    title: "Microsoft · LLD mock: alert monitoring system"
+    detail: "5: Requirements, no notes; 30: Code it against the clock with clear states; 10: Compare and list what you missed"
+    questions: [design-alert-monitoring-system]
+    floor: true
+  # Week 9: system design foundations
+  - date: 2027-02-08
+    minutes: 30
+    title: "Microsoft · Lesson: the building blocks"
+    detail: "25: Read Academy SYS-DES-1; 5: Say when you would add a cache, a queue and a replica"
+    floor: true
+  - date: 2027-02-09
+    minutes: 30
+    title: "Microsoft · Lesson: CAP and consistency"
+    detail: "25: Read Academy SYS-DES-3; 5: Explain CAP out loud with one real system on each side"
+    questions: [cap-theorem]
+    floor: true
+  - date: 2027-02-10
+    minutes: 30
+    title: "Microsoft · Design: distributed key-value store, part 1"
+    detail: "5: Requirements and numbers; 20: Design partitioning and replication; 5: Name the option you rejected for each"
+    questions: [design-distributed-key-value-store]
+    floor: true
+  - date: 2027-02-11
+    minutes: 30
+    title: "Microsoft · Design: distributed key-value store, part 2"
+    detail: "10: Walk through a node failure; 10: Walk through two conflicting writes; 10: Compare with the model answer"
+    floor: true
+  - date: 2027-02-12
+    minutes: 30
+    title: "Microsoft · Coding: minimum window substring"
+    detail: "5: Say when the window is valid and when it shrinks; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [minimum-window-substring]
+    floor: true
+  - date: 2027-02-13
+    minutes: 45
+    title: "Microsoft · Design: collaborative editor (asked often)"
+    detail: "5: Requirements and numbers; 25: Design the edit flow over WebSocket; 15: Explain OT against CRDT, pick one, then compare"
+    questions: [design-collaborative-editor]
+    floor: true
+  - date: 2027-02-14
+    minutes: 45
+    title: "Microsoft · Design: metrics and monitoring (asked often)"
+    detail: "5: Requirements and numbers; 30: Design ingest, storage, queries and alerts; 10: Say what breaks first at ten times the load, then compare"
+    questions: [design-metrics-monitoring-system]
+    floor: true
+  # Week 10: data, money and messages
+  - date: 2027-02-15
+    minutes: 30
+    title: "Microsoft · Design: idempotent API"
+    detail: "5: Say what goes wrong when a client retries; 20: Design the key, the table and the race between two identical calls; 5: Compare with the model answer"
+    questions: [design-idempotent-api]
+    floor: true
+  - date: 2027-02-16
+    minutes: 30
+    title: "Microsoft · Design: payment system"
+    detail: "5: Requirements and the money rules; 20: Design the states, the ledger and the retries; 5: Compare with the model answer"
+    questions: [design-payment-system]
+    floor: true
+  - date: 2027-02-17
+    minutes: 30
+    title: "Microsoft · Lesson: scaling databases"
+    detail: "25: Read Academy DB-SQL-10; 5: Say how you would pick a partition key"
+    floor: true
+  - date: 2027-02-18
+    minutes: 30
+    title: "Microsoft · Design: unique ID generator"
+    detail: "5: Requirements: order, size and rate; 20: Compare UUID, database ranges and Snowflake, then design one; 5: Say what happens when a clock moves back, then compare"
+    questions: [design-unique-id-generator]
+    floor: true
+  - date: 2027-02-19
+    minutes: 30
+    title: "Microsoft · Behavioural: your most challenging project"
+    detail: "10: Write the project in STAR(R) with its real numbers; 15: Answer five whys about your design choices; 5: Say what you would redo"
+    questions: [most-challenging-project]
+    floor: true
+  - date: 2027-02-20
+    minutes: 45
+    title: "Microsoft · Design: chat application"
+    detail: "5: Requirements and numbers; 30: Design delivery, ordering and offline sync; 10: Say how you recover from a lost connection server, then compare"
+    questions: [design-chat-application]
+    floor: true
+  - date: 2027-02-21
+    minutes: 45
+    title: "Microsoft · Design: proximity service"
+    detail: "5: Requirements and numbers; 30: Design the location index with geohash or quadtree; 10: Handle a crowded city cell, then compare"
+    questions: [design-proximity-service]
+    floor: true
+  # Week 11: caching, operations and a design mock
+  - date: 2027-02-22
+    minutes: 30
+    title: "Microsoft · Design: distributed cache"
+    detail: "5: Requirements and numbers; 20: Design sharding, replication and eviction; 5: Explain a hot key and a stampede, then compare"
+    questions: [design-distributed-cache]
+    floor: true
+  - date: 2027-02-23
+    minutes: 30
+    title: "Microsoft · Lesson: observability"
+    detail: "25: Read Academy DIST-SYS-7; 5: Name the four signals you would alert on for any service"
+    floor: true
+  - date: 2027-02-24
+    minutes: 30
+    title: "Microsoft · Live site: debug across services"
+    detail: "15: Talk through a slow request from alert to root cause; 10: Do the same for a falling cache hit ratio; 5: Compare with the model answers"
+    questions: [debugging-across-microservices, diagnose-low-cache-hit-ratio]
+    floor: true
+  - date: 2027-02-25
+    minutes: 30
+    title: "Microsoft · Design: OTP service"
+    detail: "5: Requirements and abuse cases; 20: Design send, verify, expiry and provider failover; 5: Compare with the model answer"
+    questions: [design-otp-service]
+    floor: true
+  - date: 2027-02-26
+    minutes: 30
+    title: "Microsoft · Coding: merge K sorted lists"
+    detail: "5: Say the heap approach and the pairwise merge, then pick; 20: Code it in Java with a main and three tests; 5: State the complexity, then compare with the model answer"
+    questions: [merge-k-sorted-lists]
+    floor: true
+  - date: 2027-02-27
+    minutes: 45
+    title: "Microsoft · Design: job scheduler"
+    detail: "5: Requirements and numbers; 30: Design leases, retries and leader election; 10: Walk through a worker dying mid-job, then compare"
+    questions: [design-job-scheduler]
+    floor: true
+  - date: 2027-02-28
+    minutes: 45
+    title: "Microsoft · Design mock: ticket booking"
+    detail: "35: A full design round against the clock, no notes; 10: Compare, then redraw the weakest part"
+    questions: [design-ticket-booking]
+    floor: true
+  # Week 12: mocks, then review only
+  - date: 2027-03-01
+    minutes: 30
+    title: "Microsoft · Project deep dive"
+    detail: "10: Draw your main system from memory with its numbers; 10: Say each trade-off and the option you rejected; 10: Walk through one failure and what you changed"
+    questions: [system-failure-and-fault-tolerance-story]
+    floor: true
+  - date: 2027-03-02
+    minutes: 30
+    title: "Microsoft · Coding mock"
+    detail: "25: Top K frequent words, timed, with a main and tests; 5: Score yourself on clarity, speed and whether it ran"
+    questions: [top-k-frequent-words]
+    floor: true
+  - date: 2027-03-03
+    minutes: 30
+    title: "Microsoft · AI-assisted LLD mock: vending machine"
+    detail: "5: Requirements, states and tests, before you prompt; 20: Build it with your AI tool, reading and testing each piece out loud; 5: Compare, and name one thing the AI got wrong or left out"
+    questions: [design-vending-machine]
+    floor: true
+  - date: 2027-03-04
+    minutes: 30
+    title: "Microsoft · Final-round mock: manager questions"
+    detail: "10: A customer escalation story; 10: Strengths and weaknesses as your manager, peers and you see them; 10: Write three questions to ask the interviewer"
+    questions: [critical-customer-escalation, strengths-and-weaknesses-three-perspectives]
+    floor: true
+  - date: 2027-03-05
+    minutes: 30
+    title: "Microsoft · Fill the biggest gap"
+    detail: "5: Look at your mock scores and pick the lowest round; 25: Redo one question from that round with no notes"
+    floor: true
+  - date: 2027-03-06
+    minutes: 45
+    title: "Microsoft · Review: coding"
+    detail: "20: Rebuild the LRU cache with TTL from a blank file; 15: Meeting Rooms II from a blank file; 10: Say the plan for five window and graph problems without coding"
+    floor: true
+  - date: 2027-03-07
+    minutes: 45
+    title: "Microsoft · Review: design"
+    detail: "15: Redraw the URL shortener; 15: Redraw the collaborative editor; 15: Redraw the rate limiter classes"
+    floor: true
+  - date: 2027-03-08
+    minutes: 30
+    title: "Microsoft · Review: stories and setup"
+    detail: "15: Say your three best stories out loud; 10: Test your editor, Java version and Teams audio; 5: Re-read your questions for the interviewer"
+    floor: true

@@ -10,6 +10,9 @@ prompt: |
   Implement push, pop and min in O(1).
 follow_ups:
 - OOP follow-up solved with a Factory pattern.
+- Max stack variant
+- Make it thread safe
+- Perform the operations asynchronously
 academy: []
 sightings:
 - company: google
@@ -24,3 +27,9 @@ sightings:
   seen_on: 2026-02
   confidence: claimed
   source: https://leetcode.com/discuss/post/7541629/
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R3 DSA + LLD (70 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

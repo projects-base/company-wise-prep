@@ -1,0 +1,25 @@
+slug: css-query-selector-engine
+title: Build a mini CSS query selector engine
+type: LLD
+difficulty: hard
+tags:
+- tree
+- dfs
+- backtracking
+- oop
+- design
+prompt: |
+  Build a small engine that takes a tree of HTML elements and a CSS selector and returns the matching elements, including ancestor matching such as "div p". Use clean classes and functions.
+follow_ups:
+- Would you match ancestors greedily or with recursive backtracking, and why?
+- How would you add a new selector type?
+academy:
+- E4
+- T5
+sightings:
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R2 DSA with LLD touch (60 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

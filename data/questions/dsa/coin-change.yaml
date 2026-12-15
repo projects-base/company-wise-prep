@@ -1,0 +1,20 @@
+slug: coin-change
+title: Coin Change
+type: DSA
+difficulty: medium
+tags:
+- dp
+leetcode: coin-change
+prompt: |
+  You are given coin values, each usable any number of times, and a target amount. Return the fewest coins that make the amount exactly, or -1 if it cannot be made.
+follow_ups:
+- Why can filling the DP array with Integer.MAX_VALUE overflow?
+academy:
+- T6
+sightings:
+- company: microsoft
+  role: SWE II IC3, Frontend-heavy full stack (Redmond)
+  round: Round 4 hiring manager (technical questions)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8594551/

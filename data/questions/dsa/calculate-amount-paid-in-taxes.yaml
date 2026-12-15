@@ -1,0 +1,24 @@
+slug: calculate-amount-paid-in-taxes
+title: Calculate Amount Paid in Taxes
+type: DSA
+difficulty: easy
+tags:
+- prefix-sum
+- binary-search
+- array
+leetcode: calculate-amount-paid-in-taxes
+prompt: |
+  You are given a progressive rate table, such as tax brackets or commission tiers: each tier has an upper limit and a percentage that applies only to the part of the amount inside it. Compute the total for a given amount.
+follow_ups:
+- Complexity
+- Optimize for repeated queries by precomputing cumulative values per tier
+- Caching
+academy:
+- T2
+sightings:
+- company: microsoft
+  role: SWE II IC3, Frontend-heavy full stack (Redmond)
+  round: Round 2 project deep dive + coding
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8594551/

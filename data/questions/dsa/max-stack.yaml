@@ -8,7 +8,9 @@ tags:
 leetcode: max-stack
 prompt: |
   Stack with push/pop/top/peekMax; give linear and O(1) solutions.
-follow_ups: []
+follow_ups:
+- Make it thread safe
+- Perform operations asynchronously
 academy: []
 sightings:
 - company: microsoft
@@ -17,3 +19,9 @@ sightings:
   seen_on: 2026-01
   confidence: claimed
   source: https://leetcode.com/discuss/post/7770532/
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R3 DSA + LLD (70 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

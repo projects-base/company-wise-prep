@@ -42,3 +42,9 @@ sightings:
   seen_on: 2026-11
   confidence: claimed
   source: https://www.fastprep.io/experience/2026-doordash-experienced-swe-phone-screens-and-onsites-2-experiences-3bdb1suce4
+- company: microsoft
+  role: SDE II (3 YOE, India)
+  round: R4 AA / hiring manager (90 min)
+  seen_on: 2026-10
+  confidence: claimed
+  source: https://leetcode.com/discuss/post/8572881/

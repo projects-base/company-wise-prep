@@ -1,0 +1,272 @@
+[
+ {
+  "slug": "min-stack",
+  "title": "Stack with push/pop/min",
+  "type": "DSA",
+  "difficulty": "medium",
+  "tags": [
+   "stack",
+   "design"
+  ],
+  "leetcode": "min-stack",
+  "prompt": "Min-stack style design, then extended to a max stack.",
+  "follow_ups": [
+   "Max stack variant",
+   "Make it thread safe",
+   "Perform the operations asynchronously"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R3 DSA + LLD (70 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "max-stack",
+  "title": "Max stack",
+  "type": "DSA",
+  "difficulty": "hard",
+  "tags": [
+   "stack",
+   "design"
+  ],
+  "leetcode": "max-stack",
+  "prompt": "Follow-up to a min-stack warm-up: support max alongside push/pop.",
+  "follow_ups": [
+   "Make it thread safe",
+   "Perform operations asynchronously"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R3 DSA + LLD (70 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "design-music-player",
+  "title": "Design a music player (Spotify-like)",
+  "type": "LLD",
+  "difficulty": "medium",
+  "tags": [
+   "lld",
+   "state",
+   "oop"
+  ],
+  "prompt": "Clarify requirements, then design entities and classes for a music player system.",
+  "follow_ups": [
+   "Shuffle",
+   "Player state management",
+   "Offline capability"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R3 DSA + LLD (70 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "css-query-selector-engine",
+  "title": "Build a mini CSS query selector engine",
+  "type": "LLD",
+  "difficulty": "hard",
+  "tags": [
+   "tree",
+   "dfs",
+   "backtracking",
+   "oop",
+   "design"
+  ],
+  "prompt": "Build a small engine that takes a tree of HTML elements and a CSS selector and returns the matching elements, including ancestor matching such as \"div p\". Use clean classes and functions.",
+  "follow_ups": [
+   "Would you match ancestors greedily or with recursive backtracking, and why?",
+   "How would you add a new selector type?"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R2 DSA with LLD touch (60 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  },
+  "academy": [
+   "E4",
+   "T5"
+  ]
+ },
+ {
+  "slug": "calculate-amount-paid-in-taxes",
+  "title": "Calculate Amount Paid in Taxes",
+  "type": "DSA",
+  "difficulty": "easy",
+  "tags": [
+   "prefix-sum",
+   "binary-search",
+   "array"
+  ],
+  "leetcode": "calculate-amount-paid-in-taxes",
+  "prompt": "You are given a progressive rate table, such as tax brackets or commission tiers: each tier has an upper limit and a percentage that applies only to the part of the amount inside it. Compute the total for a given amount.",
+  "follow_ups": [
+   "Complexity",
+   "Optimize for repeated queries by precomputing cumulative values per tier",
+   "Caching"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SWE II IC3, Frontend-heavy full stack (Redmond)",
+   "round": "Round 2 project deep dive + coding",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8594551/"
+  },
+  "academy": [
+   "T2"
+  ]
+ },
+ {
+  "slug": "coin-change",
+  "title": "Coin Change",
+  "type": "DSA",
+  "difficulty": "medium",
+  "tags": [
+   "dp"
+  ],
+  "leetcode": "coin-change",
+  "prompt": "You are given coin values, each usable any number of times, and a target amount. Return the fewest coins that make the amount exactly, or -1 if it cannot be made.",
+  "follow_ups": [
+   "Why can filling the DP array with Integer.MAX_VALUE overflow?"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SWE II IC3, Frontend-heavy full stack (Redmond)",
+   "round": "Round 4 hiring manager (technical questions)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8594551/"
+  },
+  "academy": [
+   "T6"
+  ]
+ },
+ {
+  "slug": "sql-effective-date-rate-join",
+  "title": "SQL: join transactions to rates that only have start dates",
+  "type": "DOMAIN",
+  "difficulty": "medium",
+  "tags": [
+   "sql",
+   "window-functions",
+   "cte"
+  ],
+  "prompt": "A rates table stores a currency, a start date and a rate, but no end date. Join a transactions table to it and return the total per day in one currency.",
+  "follow_ups": [
+   "LEAD/LAG with PARTITION BY",
+   "CTEs"
+  ],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SWE II IC3, Frontend-heavy full stack (Redmond)",
+   "round": "Round 4 hiring manager (technical questions)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8594551/"
+  },
+  "academy": [
+   "Q3"
+  ]
+ },
+ {
+  "slug": "tell-me-about-a-conflict",
+  "title": "Conflict with lead/architect",
+  "type": "BEHAVIORAL",
+  "difficulty": "medium",
+  "tags": [],
+  "prompt": "(existing bank question; see slug)",
+  "follow_ups": [],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R4 AA / hiring manager (90 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "how-you-use-ai-tools",
+  "title": "How do you use AI day to day and avoid hallucinations",
+  "type": "BEHAVIORAL",
+  "difficulty": "medium",
+  "tags": [],
+  "prompt": "(existing bank question; see slug)",
+  "follow_ups": [],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R4 AA / hiring manager (90 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "tell-me-about-a-failure",
+  "title": "Things that did not go well on a project and lessons",
+  "type": "BEHAVIORAL",
+  "difficulty": "medium",
+  "tags": [],
+  "prompt": "(existing bank question; see slug)",
+  "follow_ups": [],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R4 AA / hiring manager (90 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "missed-a-deadline",
+  "title": "Collaboration with stakeholders and deadline slips",
+  "type": "BEHAVIORAL",
+  "difficulty": "medium",
+  "tags": [],
+  "prompt": "(existing bank question; see slug)",
+  "follow_ups": [],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R4 AA / hiring manager (90 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ },
+ {
+  "slug": "ensuring-code-quality",
+  "title": "Precautions to stop bad commits/bugs reaching production",
+  "type": "BEHAVIORAL",
+  "difficulty": "medium",
+  "tags": [],
+  "prompt": "(existing bank question; see slug)",
+  "follow_ups": [],
+  "sighting": {
+   "company": "microsoft",
+   "role": "SDE II (3 YOE, India)",
+   "round": "R4 AA / hiring manager (90 min)",
+   "seen_on": "2026-10",
+   "confidence": "claimed",
+   "source": "https://leetcode.com/discuss/post/8572881/"
+  }
+ }
+]
