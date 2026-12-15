@@ -90,6 +90,32 @@ export function ModeToggle({ s }: { s: StepperState }) {
   )
 }
 
+/** The nearest ancestor that really scrolls (the coding page's problem pane), or null when the page itself does. */
+function scrollPane(el: HTMLElement): HTMLElement | null {
+  for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) {
+    if (p.scrollHeight > p.clientHeight && /auto|scroll/.test(getComputedStyle(p).overflowY)) return p
+  }
+  return null
+}
+
+/**
+ * If you have scrolled past the start of `el`, jumps straight back to it (no long smooth scroll); if it is still on
+ * screen, stays put. The phone's sticky top bar is allowed for; the desktop sidebar is sticky too, but beside the text.
+ */
+function showStart(el: HTMLElement) {
+  const pane = scrollPane(el)
+  if (pane) {
+    const y = el.getBoundingClientRect().top - pane.getBoundingClientRect().top
+    if (y < 0) pane.scrollTo({ top: pane.scrollTop + y - 8, behavior: 'instant' })
+    return
+  }
+  const y = el.getBoundingClientRect().top
+  const bar = document.querySelector('.sidebar')
+  const height = bar && getComputedStyle(bar).position === 'sticky' ? bar.getBoundingClientRect().height : 0
+  const offset = height < window.innerHeight / 2 ? height : 0
+  if (y < offset) window.scrollTo({ top: window.scrollY + y - offset - 8, behavior: 'instant' })
+}
+
 /** The reader. `render` turns Markdown into the page's own elements (diagrams, Run buttons…). */
 export function StepperView({ s, render, full, onFinish, finishLabel, middle, doneParts, onPartDone, lastAction }: {
   s: StepperState
@@ -127,14 +153,8 @@ export function StepperView({ s, render, full, onFinish, finishLabel, middle, do
   const go = (n: number) => {
     if (n < 0 || n >= parts.length) return
     s.setStep(n)
-    // Turn the page: if you have scrolled past the start of the parts, jump straight back to it (no
-    // long smooth scroll); if it is still on screen, stay put. The phone's sticky top bar is allowed for.
-    requestAnimationFrame(() => {
-      const y = top.current?.getBoundingClientRect().top ?? 0
-      const bar = document.querySelector('.sidebar')
-      const offset = bar && getComputedStyle(bar).position === 'sticky' ? bar.getBoundingClientRect().height : 0
-      if (y < offset) window.scrollTo({ top: window.scrollY + y - offset - 8, behavior: 'instant' })
-    })
+    // Turn the page once the new part is on screen.
+    requestAnimationFrame(() => top.current && showStart(top.current))
   }
   const part = parts[step]
   const left = Math.max(1, Math.round(parts.slice(step).reduce((n, p) => n + p.words, 0) / WPM))
