@@ -199,6 +199,8 @@ export interface ModuleSummary {
   written: boolean
   done: boolean
   ready: boolean
+  /** Click-to-answer questions in the lesson (the Game's drill). */
+  quizzes: number
 }
 
 export interface AcademyOverview {
@@ -430,6 +432,9 @@ async function call<T>(path: string, init?: RequestInit): Promise<T> {
   return res.json() as Promise<T>
 }
 
+/** The best result of one Game mission (game.GameService.MissionView); mission is "sim:…", "fix:…" or "drill:…". */
+export type MissionResult = { mission: string; stars: number; plays: number }
+
 const JSON_HEADERS = { 'Content-Type': 'application/json' }
 
 /** The AlgoMaster lists (algomaster.AlgoMasterService views). */
@@ -492,6 +497,9 @@ export const api = {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action, notes }),
     }),
+  missions: () => call<MissionResult[]>('/api/game'),
+  finishMission: (mission: string, stars: number) =>
+    call<MissionResult>(`/api/game/${mission}`, { method: 'PUT', headers: JSON_HEADERS, body: JSON.stringify({ stars }) }),
   academy: () => call<AcademyOverview>('/api/academy'),
   lessonStatus: () => call<LessonStatus[]>('/api/academy/progress'),
   module: (id: string) => call<ModuleView>(`/api/academy/modules/${id}`),

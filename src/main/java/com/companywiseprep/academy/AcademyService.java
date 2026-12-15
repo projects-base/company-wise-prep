@@ -42,9 +42,10 @@ public class AcademyService {
 
 	/**
 	 * @param ready every prerequisite is done — a suggestion, never a lock
+	 * @param quizzes how many click-to-answer questions the lesson has (the Game turns them into a drill)
 	 */
 	public record ModuleSummary(String id, String code, String trackId, String title, int level, int minutes,
-			List<String> prerequisites, boolean written, boolean done, boolean ready) {
+			List<String> prerequisites, boolean written, boolean done, boolean ready, int quizzes) {
 	}
 
 	public record TrackView(String id, String code, String title, String description, List<ModuleSummary> modules) {
@@ -181,7 +182,11 @@ public class AcademyService {
 	private ModuleSummary summary(AcademyModule m, Set<String> done) {
 		List<String> pre = split(m.getPrerequisites());
 		return new ModuleSummary(m.getId(), m.getCode(), m.getTrackId(), m.getTitle(), m.getLevel(), m.getMinutes(), pre,
-				!m.getLesson().isBlank(), done.contains(m.getId()), done.containsAll(pre));
+				!m.getLesson().isBlank(), done.contains(m.getId()), done.containsAll(pre), quizzes(m.getLesson()));
+	}
+
+	private static int quizzes(String lesson) {
+		return (int) lesson.lines().filter(l -> l.strip().equals("```quiz")).count();
 	}
 
 	private Set<String> doneIds() {

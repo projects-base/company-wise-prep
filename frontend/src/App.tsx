@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useState } from 'react'
 import { Celebrations } from './rewards'
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import {
-  BookOpenText, Building2, ChartNoAxesColumnIncreasing, CalendarCheck2, CalendarRange, CircleAlert, Code2, GraduationCap, Layers,
+  BookOpenText, Building2, ChartNoAxesColumnIncreasing, CalendarCheck2, CalendarRange, CircleAlert, Code2, Gamepad2, GraduationCap, Layers,
   Library, ListChecks, Monitor, Moon, NotebookPen, PanelLeftClose, PanelLeftOpen, Settings2, Sun, Waypoints,
 } from 'lucide-react'
 import { api, LOGGED_OUT_EVENT, type CampaignConfig } from './api'
@@ -29,6 +29,10 @@ import MistakesPage from './pages/MistakesPage'
 import ReviewPage, { REVIEW_CHANGED } from './pages/ReviewPage'
 import AlgoMasterPage from './pages/AlgoMasterPage'
 import ConceptsPage from './pages/ConceptsPage'
+import GamePage from './pages/GamePage'
+import SimMission from './game/SimMission'
+import FixMission from './game/FixMission'
+import DrillMission from './game/DrillMission'
 
 const CampaignContext = createContext<CampaignConfig | null>(null)
 export const useCampaign = () => useContext(CampaignContext)
@@ -42,6 +46,7 @@ function pageLabel(pathname: string): string | null {
   const labels: [string, string][] = [
     ['/plan', 'The plan page'],
     ['/academy', 'Academy overview (lesson paths)'],
+    ['/game', 'Game (grow a software company: traffic simulations, refactoring missions and lesson drills)'],
     ['/algomaster', 'AlgoMaster checklist (DSA, LLD, system design) with links to lessons and answers'],
     ['/progress', 'Progress page (readiness, weekly report, wins, stories)'],
     ['/notes', 'My notes (lesson highlights, summaries, Playground snippets, cheat-sheet export)'],
@@ -60,6 +65,7 @@ const NAV: NavItem[] = [
   { to: '/', label: 'Today', icon: CalendarCheck2, end: true },
   { to: '/plan', label: 'Plan', icon: CalendarRange },
   { to: '/academy', label: 'Academy', icon: GraduationCap },
+  { to: '/game', label: 'Game', icon: Gamepad2 },
   { to: '/algomaster', label: 'AlgoMaster', icon: ListChecks },
   { to: '/progress', label: 'Progress', icon: ChartNoAxesColumnIncreasing },
   { to: '/notes', label: 'My notes', icon: NotebookPen },
@@ -220,6 +226,10 @@ export default function App() {
             <Route path="/plan" element={<PlanPage />} />
             <Route path="/academy" element={<AcademyPage />} />
             <Route path="/academy/:id" element={<ModulePage />} />
+            <Route path="/game" element={<GamePage />} />
+            <Route path="/game/run/:id" element={<SimMission />} />
+            <Route path="/game/fix/:id" element={<FixMission />} />
+            <Route path="/game/drill/:id" element={<DrillMission />} />
             <Route path="/algomaster" element={<AlgoMasterPage />} />
             <Route path="/bank" element={<BankPage />} />
             <Route path="/q/:slug" element={<QuestionPage />} />

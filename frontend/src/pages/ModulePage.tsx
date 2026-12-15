@@ -3,7 +3,7 @@ import { AnimBlock, animSource } from '../Anim'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import Markdown from 'react-markdown'
 import { Diagram, mermaidSource } from '../Diagram'
-import { QuizBlock, quizQuestions, QuizReporterContext, quizSource, type QuizReporter } from '../Quiz'
+import { attemptOf, QuizBlock, quizQuestions, QuizReporterContext, quizSource, type QuizReporter } from '../Quiz'
 import remarkGfm from 'remark-gfm'
 import { ArrowLeft, ArrowRight, Check, ChevronRight, Copy, Info, ListTree, NotebookPen, Play, X } from 'lucide-react'
 import { api, type Card, type LessonNotes, type Mistake, type ModuleSummary, type Ref } from '../api'
@@ -211,18 +211,7 @@ export default function ModulePage() {
     onFocused: () => setRetry(undefined),
     report: async (spec, picked) => {
       const chosen = spec.options[picked]
-      const correct = spec.options.find((o) => o.correct)
-      const level = spec.level && ['easy', 'medium', 'hard'].includes(spec.level) ? spec.level : null
-      const result = await api.quizAttempt({
-        moduleId: m.id,
-        question: spec.question,
-        chosen: chosen.text,
-        correct: correct?.text ?? null,
-        why: correct?.why ?? chosen.why ?? null,
-        level,
-        right: !!chosen.correct,
-        code: spec.code?.length ? spec.code.join('\n') : null,
-      })
+      const result = await api.quizAttempt(attemptOf(m.id, spec, picked))
       if (!result) return null
       setNotes((prev) => (prev && prev.moduleId === m.id ? { ...prev, mistakes: upsertMistake(prev.mistakes, result) } : prev))
       return chosen.correct ? 'fixed' : 'saved'

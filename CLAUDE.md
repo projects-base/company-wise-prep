@@ -12,6 +12,7 @@ Read these before doing anything substantial:
   curriculum itself is `data/academy/curriculum.yaml` + `data/academy/lessons/<ID>.md`
 - `docs/STORY-LABS.md` — per-era labs (build / break / case / debate / drill) and the incident library
 - `docs/ANSWERS.md` — model answers (`data/answers/<slug>.md`): format per question type and rules
+- `docs/GAME.md` — the Game (`/game`): missions, scoring and how to add one
 
 ## Preparing for a new company
 

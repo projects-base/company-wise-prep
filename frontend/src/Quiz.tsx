@@ -34,11 +34,11 @@ export function quizSource(children: ReactNode): string | null {
 }
 
 /**
- * The questions of the ```quiz blocks in raw Markdown. Fences follow CommonMark: three or more backticks or tildes,
+ * The ```quiz blocks in raw Markdown. Fences follow CommonMark: three or more backticks or tildes,
  * closed by a fence of the same character at least as long, so a quiz written with ```` is found too.
  */
-export function quizQuestions(markdown: string): string[] {
-  const out: string[] = []
+export function quizSpecs(markdown: string): QuizSpec[] {
+  const out: QuizSpec[] = []
   let open: { fence: string; quiz: boolean; body: string[] } | null = null
   for (const line of markdown.split('\n')) {
     if (!open) {
@@ -49,13 +49,31 @@ export function quizQuestions(markdown: string): string[] {
     const close = /^\s{0,3}(`{3,}|~{3,})\s*$/.exec(line)
     if (close && close[1][0] === open.fence[0] && close[1].length >= open.fence.length) {
       const q = open.quiz ? parseQuiz(open.body.join('\n').trim()) : null
-      if (q) out.push(q.question)
+      if (q) out.push(q)
       open = null
     } else {
       open.body.push(line)
     }
   }
   return out
+}
+
+export const quizQuestions = (markdown: string) => quizSpecs(markdown).map((q) => q.question)
+
+/** One answer as the mistakes notebook stores it. */
+export function attemptOf(moduleId: string, spec: QuizSpec, picked: number) {
+  const chosen = spec.options[picked]
+  const correct = spec.options.find((o) => o.correct)
+  return {
+    moduleId,
+    question: spec.question,
+    chosen: chosen.text,
+    correct: correct?.text ?? null,
+    why: correct?.why ?? chosen.why ?? null,
+    level: spec.level && ['easy', 'medium', 'hard'].includes(spec.level) ? spec.level : null,
+    right: !!chosen.correct,
+    code: spec.code?.length ? spec.code.join('\n') : null,
+  }
 }
 
 export function parseQuiz(source: string): QuizSpec | null {
@@ -88,9 +106,20 @@ export function QuizBlock({ source }: { source: string }) {
   return <Quiz spec={spec} />
 }
 
+/** Option indexes in a random order: authors tend to write the right answer first, which would give it away. */
+function shuffledIndexes(n: number): number[] {
+  const order = Array.from({ length: n }, (_, i) => i)
+  for (let i = n - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[order[i], order[j]] = [order[j], order[i]]
+  }
+  return order
+}
+
 export function Quiz({ spec }: { spec: QuizSpec }) {
   const [picked, setPicked] = useState<number | null>(null)
   const [outcome, setOutcome] = useState<QuizOutcome>(null)
+  const order = useMemo(() => shuffledIndexes(spec.options.length), [spec])
   const reporter = useContext(QuizReporterContext)
   const box = useRef<HTMLDivElement>(null)
   const focused = !!reporter?.focus && reporter.focus === spec.question
@@ -123,12 +152,13 @@ export function Quiz({ spec }: { spec: QuizSpec }) {
       </div>
       {spec.code && <pre className="quiz-code"><code>{spec.code.join('\n')}</code></pre>}
       <div className="quiz-options">
-        {spec.options.map((o, i) => {
+        {order.map((i, position) => {
+          const o = spec.options[i]
           const state = !answered ? '' : o.correct ? 'right' : i === picked ? 'wrong' : 'dim'
           return (
             <button key={i} className={`quiz-opt ${state}`} disabled={answered} onClick={() => pick(i)}>
               <span className="quiz-mark" aria-hidden>
-                {state === 'right' ? <Check size={14} /> : state === 'wrong' ? <X size={14} /> : String.fromCharCode(65 + i)}
+                {state === 'right' ? <Check size={14} /> : state === 'wrong' ? <X size={14} /> : String.fromCharCode(65 + position)}
               </span>
               <span>{o.text}</span>
             </button>
