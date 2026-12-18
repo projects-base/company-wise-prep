@@ -4,6 +4,7 @@ import { ArrowRight, Check, ListOrdered, Network } from 'lucide-react'
 import { api, type ModuleSummary } from '../api'
 import { Bar, LevelChip, Status, useLoad } from '../ui'
 import { LevelTree, OrderList } from '../LessonTree'
+import { MASAI_PAGES } from '../masai'
 
 export const PATH_KEY = 'cwp.academyPath'
 const VIEW_KEY = 'cwp.academyView'
@@ -170,6 +171,37 @@ export default function AcademyPage() {
               </div>
             )
           })}
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="section-head">
+          <h2>Masai AI-ML</h2>
+        </div>
+        <div className="tracks">
+          <div className="card track">
+            <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
+              <h3>Module revision kits</h3>
+              <span className="track-code">MASAI</span>
+            </div>
+            <p className="track-desc">
+              Quiz-first revision pages built from the course's lecture notes, one per module evaluation. Each opens as its own
+              page; use Back to return.
+            </p>
+            <ul>
+              {MASAI_PAGES.map((p) => (
+                <li key={p.href}>
+                  <a href={p.href} title={p.summary}>
+                    <span className="id">{p.module.replace('Module ', 'M')}</span>
+                    <span>
+                      {p.title}
+                      {p.exam && <span className="muted"> · {p.exam}</span>}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
     </div>

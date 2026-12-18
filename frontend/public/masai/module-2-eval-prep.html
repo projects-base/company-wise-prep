@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Module 2 evaluation prep</title>
+<meta name="claude:search" content="A one-page revision kit for a Python data-analysis module: NumPy, Pandas selection, data cleaning, groupby and merge, Matplotlib and Seaborn charts, and exploratory data analysis. It has a predict-the-output quiz with instant explanations and per-topic scores, cheat sheets with code, and an exam-day checklist. Clean white journal layout with ultramarine accents, like a study guide or flashcard quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8f2);--mute:light-dark(#5d5a66,#a3a2b8);--acc:light-dark(#1d2bd8,#8f99ff);--soft:light-dark(#eef0ff,#181b36);--line:light-dark(#dcdde6,#2a2c44);--ok:light-dark(#11734b,#5fd39c);--bad:light-dark(#b3261e,#ff8a80);--code:light-dark(#f5f5f8,#14162a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:21px;margin-top:1.2em}
+p{margin:.4em 0 .8em;max-width:70ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.hero{background:var(--acc);color:#fff}
+.hero .lead{color:#dfe2ff}
+.hero h1{color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:20px}
+.facts b{display:block;font:600 28px/1.1 Spectral,serif}
+.facts span{color:#dfe2ff;font-size:14px}
+nav.scroll{display:flex;gap:8px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--soft)}
+nav a:hover,nav a:focus-visible{background:var(--acc);color:#fff}
+.scroll{overflow-x:auto}
+pre{overflow-x:auto;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font:14px/1.5 "JetBrains Mono",Consolas,monospace;margin:.6em 0}
+code{font-family:"JetBrains Mono",Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
+p code,li code,td code{background:var(--code);padding:1px 5px;border-radius:4px}
+/* map */
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:24px}
+.stop{background:rgba(255,255,255,.12);border-radius:10px;padding:12px;color:#fff;text-decoration:none;display:block}
+.stop small{display:block;color:#cdd2ff;font-size:13px}
+.stop strong{display:block;font-size:15px;margin:2px 0 8px}
+.meter{height:8px;background:rgba(255,255,255,.22);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:#fff;width:0;transition:width .4s}
+.stop em{font-style:normal;font-size:13px;color:#dfe2ff}
+/* quiz */
+.quiz{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:820px){.quiz{grid-template-columns:minmax(0,1fr)}}
+.card{border:1px solid var(--line);border-radius:12px;padding:clamp(16px,3vw,26px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;padding:8px 14px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chip{border-radius:999px;font-size:14px;min-height:40px}
+.chip[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.qmeta{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.qtext{font-size:18px;font-weight:500;margin:10px 0}
+.opts{display:grid;gap:8px;margin:12px 0}
+.opt{text-align:left;display:flex;gap:10px;align-items:flex-start;white-space:pre-wrap}
+.opt kbd{font:600 13px Inter;border:1px solid var(--line);border-radius:4px;padding:1px 6px;flex:none}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.why{border-left:4px solid var(--acc);padding:6px 14px;margin:10px 0;background:var(--soft);border-radius:0 8px 8px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.primary{background:var(--acc);color:#fff;border-color:var(--acc)}
+.score b{font:600 44px/1 Spectral,serif;display:block}
+.bars{display:grid;gap:8px;margin-top:14px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px}
+.bar div{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.muted{color:var(--mute);font-size:14px}
+/* sheets */
+.sheets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:22px 40px}
+.sheet{border-top:2px solid var(--ink);padding-top:12px}
+.sheet h3{margin-top:0}
+.sheet ul{padding-left:1.1em;margin:.4em 0}
+.sheet li{margin:.25em 0}
+.trap{color:var(--bad);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:.6em 0}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.copy{float:right;font-size:13px;min-height:32px;padding:4px 10px}
+.check li{margin:.45em 0}
+.alt{background:var(--soft)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){.meter i{transition:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="wrap">
+<h1>Module 2 evaluation prep</h1>
+<p class="lead">Data analysis with NumPy, Pandas, Matplotlib and Seaborn: Sessions 15 to 26. Quiz yourself first, then patch the weak topics from the cheat sheets below.</p>
+<div class="facts">
+<div><b>Sat 19 Dec, 9 AM–5 PM</b><span>Graded evaluation window (IST)</span></div>
+<div><b>Before 7 AM</b><span>Mock evaluation closes, so take it tonight</span></div>
+<div><b id="cd">–</b><span>Until the window opens</span></div>
+</div>
+<div class="map" id="map"></div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#quiz">Quiz</a><a href="#plan">Tonight's plan</a><a href="#np">NumPy</a><a href="#pd">Series and DataFrames</a><a href="#sel">Selecting and filtering</a><a href="#clean1">Missing and duplicates</a><a href="#clean2">Types and tidying</a><a href="#grp">groupby and merge</a><a href="#viz1">Matplotlib</a><a href="#viz2">Seaborn bivariate</a><a href="#story">Multivariate</a><a href="#eda">EDA pipeline</a><a href="#audit">Audits and AI co-pilot</a><a href="#day">Exam day</a>
+</nav>
+
+<section class="band" id="quiz">
+<div class="wrap quiz">
+<div class="card" aria-live="polite">
+<h2>Predict, then check</h2>
+<div class="chips" id="chips" role="group" aria-label="Topic filter"></div>
+<div id="qbox"></div>
+</div>
+<aside class="card">
+<div class="score"><b id="sc">0 / 0</b><span class="muted" id="scl">answered, first try</span></div>
+<div class="bars" id="bars"></div>
+<div class="row" style="margin-top:16px">
+<button id="miss">Retry my misses</button>
+<button id="reset">Reset progress</button>
+</div>
+<p class="muted" style="margin-top:12px">Keys: 1–4 to answer, Enter for next. Every code answer was run on pandas and NumPy. Progress stays in this browser only.</p>
+</aside>
+</div>
+</section>
+
+<section class="band alt" id="plan">
+<div class="wrap">
+<h2>Tonight's plan, about 3 hours</h2>
+<table class="stack">
+<thead><tr><th>Step</th><th>What</th><th>Time</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Do the full quiz above once (150 questions). Do not look anything up. Short on time? Filter to one topic at a time.</td><td>60 min</td></tr>
+<tr><td>2</td><td>Read the cheat sheets for your two lowest-scoring topics, then hit <b>Retry my misses</b>.</td><td>40 min</td></tr>
+<tr><td>3</td><td>Take the <b>Mock Evaluation: Module 2</b> on the LMS (it is already “In Progress”). It also checks your webcam and proctoring setup. Closes 7 AM.</td><td>45 min</td></tr>
+<tr><td>4</td><td>Skim the traps lines (in red) across all cheat sheets. Sleep.</td><td>15 min</td></tr>
+</tbody>
+</table>
+<p class="muted">The LMS also has an official “Module 2 Evaluation - Student Notes” PDF under Learn → Resources (14 Dec). It is worth a skim if you have time after step 3.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap sheets">
+
+<article class="sheet" id="np">
+<h3>NumPy: arrays and vectorised maths (S15)</h3>
+<ul>
+<li>Arrays hold one type (numbers); mix an int and a float and the whole array becomes <code>float64</code>.</li>
+<li>On lists <code>+</code> concatenates; on arrays it adds element by element. Arrays are faster (compiled C), but the time complexity is the same.</li>
+<li><code>a * b</code> is element-wise (Hadamard) → vector. <code>np.dot(a, b)</code> → scalar (= sum of <code>a*b</code>). <code>np.cross(a, b)</code> → 3D vector.</li>
+<li>Norm (length) <code>np.linalg.norm(v)</code> = √(x²+y²+z²). Negation flips direction and keeps the length.</li>
+<li>Angle = <code>np.degrees(np.arccos(a·b / (|a||b|)))</code>. Projection of a on b = (a·b / |b|²) · b. Unit vector = v / |v|.</li>
+<li>Broadcasting stretches a shape with a 1 or missing dimension: (2,3) + (3,) works; (2,3) + (3,2) raises <code>ValueError</code>.</li>
+<li><code>axis=0</code> collapses rows (one result per column); <code>axis=1</code> collapses columns (one per row).</li>
+<li>Matplotlib for vectors: <code>ax.quiver(x0, y0, x1, y1, angles="xy", scale_units="xy", scale=1)</code>; 3D takes 6 values.</li>
+<li>Cross product is the only one where order matters: v1 × v2 = −(v2 × v1). Only −1 is a pure negation; −2 also doubles the length.</li>
+<li><code>np.linalg</code>: <code>norm</code>, <code>inv</code>, <code>det</code>, <code>eig</code>, <code>solve(A, B)</code> for AX = B. They need NumPy arrays.</li>
+<li><code>arr.argmax()</code> = position of the largest value (busiest day in hands-on 1).</li>
+</ul>
+<pre>np.dot([1,2,5,8,9], [1,0,3,1,5])   # 69
+np.cross([2,3,4], [1,5,7])         # [  1 -10   7]
+np.linalg.norm([3, 4, 12])         # 13.0
+angle([2,3], [4,1])                # 42.27 degrees
+proj = (a @ b / np.linalg.norm(b)**2) * b   # [2.588 0.647]</pre>
+<pre>a, b = np.array([1, 2, 3]), np.array([4, 5, 6])
+a * b          # [ 4 10 18]
+np.dot(a, b)   # 32
+np.cross(a, b) # [-3  6 -3]</pre>
+</article>
+
+<article class="sheet" id="pd">
+<h3>Series and DataFrames, loading and inspecting (S16, S17)</h3>
+<ul>
+<li>NumPy = numbers only. Pandas = mixed text and numbers in a table, with <code>NaN</code> as missing. Series is 1D, DataFrame is 2D; both are mutable.</li>
+<li>Series from a list, tuple, dict (keys become the index), scalar or array. A set must be turned into a list first.</li>
+<li>DataFrame from a dict of lists, a list of dicts, a list of lists (pass <code>columns=</code>), an array or a dict of Series.</li>
+<li>Load: <code>pd.read_csv</code>, <code>pd.read_excel</code>, <code>pd.read_sql_query</code>.</li>
+<li>Inspect at once: <code>head()</code> glance, <code>info()</code> rows, dtypes, non-null counts, <code>describe()</code> numeric stats (count, mean, std, min, quartiles, max), <code>shape</code>, <code>dtypes</code>.</li>
+<li>A <code>None</code> or blank in a number column becomes <code>NaN</code> and forces the column to <code>float64</code>. Use <code>"Int64"</code> (capital I) for whole numbers with gaps.</li>
+<li>Traps: <code>pd.Series(10, 20, 30)</code> errors (use a list); a set must go through <code>list()</code>; <code>pd.Series(5, index=[...])</code> repeats 5; capital S in Series, D and F in DataFrame.</li>
+<li><code>read_csv(f, sep=";")</code>, <code>read_excel(f, sheet_name="Sheet1")</code>, <code>read_sql_query("SELECT ...", conn)</code>. <code>describe()</code> shows numeric columns only, all as floats.</li>
+</ul>
+</article>
+
+<article class="sheet" id="sel">
+<h3>Selecting, filtering, sorting, deriving (S18, S19)</h3>
+<table class="stack">
+<thead><tr><th>Need</th><th>Write</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>By label</td><td><code>df.loc[20:40, "name"]</code></td><td>End <b>included</b></td></tr>
+<tr><td>By position</td><td><code>df.iloc[1:3, 0]</code></td><td>End <b>excluded</b>, zero-based</td></tr>
+<tr><td>One column</td><td><code>df["score"]</code></td><td>Series</td></tr>
+<tr><td>Columns</td><td><code>df[["name", "score"]]</code></td><td>DataFrame</td></tr>
+<tr><td>Rows by value</td><td><code>df[(df.city == "Pune") &amp; (df.score &gt; 85)]</code></td><td><code>&amp;</code> <code>|</code> <code>~</code>, each part in ( )</td></tr>
+<tr><td>Membership</td><td><code>df[df.city.isin(["Pune", "Goa"])]</code></td><td></td></tr>
+<tr><td>Sort with tie-break</td><td><code>df.sort_values(["score", "name"], ascending=[False, True])</code></td><td></td></tr>
+<tr><td>Derive</td><td><code>df["pct"] = df.score / 100</code></td><td>Vectorised, no loop</td></tr>
+<tr><td>Conditional column</td><td><code>np.where(df.score &gt;= 75, "pass", "fail")</code></td><td></td></tr>
+<tr><td>Drop column</td><td><code>df = df.drop("city", axis=1)</code></td><td>Assign it back</td></tr>
+</tbody>
+</table>
+<p class="trap">Trap: <code>and</code>/<code>or</code> or missing parentheses in a filter raise an error. <code>drop()</code> without assigning back changes nothing.</p>
+<ul>
+<li>With index [10, 20, 30], <code>df.loc[0]</code> is a KeyError: integer labels are not positions. <code>iloc[5]</code> past the end is an IndexError, but slices may overrun.</li>
+<li>Filtering and sorting keep the original index labels (you may see 3, 0); <code>reset_index(drop=True)</code> renumbers.</li>
+<li>Wrong axis: <code>df.drop("S2", axis=1)</code> on a row label is a KeyError.</li>
+<li>Brackets: <code>[ ]</code> select from data, <code>( )</code> pass method arguments and group conditions, <code>{ }</code> build dicts and sets.</li>
+</ul>
+</article>
+
+<article class="sheet" id="clean1">
+<h3>Cleaning I: missing values and duplicates (S20)</h3>
+<ul>
+<li>Workflow: inspect (<code>shape</code>, <code>dtypes</code>, <code>info()</code>) → find missing → find duplicates → validate after every step.</li>
+<li><code>df.isna().sum()</code> per column, <code>.sum(axis=1)</code> per row, <code>.mean()*100</code> as a percentage. Prefer <code>isna()</code> to its twin <code>isnull()</code>.</li>
+<li>Why it is missing decides the fix. <b>MCAR</b>: completely at random (median fill is fine). <b>MAR</b>: depends on another observed column (fill by group). <b>MNAR</b>: depends on the missing value itself, such as high earners hiding income (needs special methods).</li>
+<li><code>dropna()</code> any NaN in a row; <code>how="all"</code> only if all NaN; <code>thresh=2</code> keep rows with ≥ 2 non-null; <code>subset=[...]</code>; <code>axis=1</code> drops columns.</li>
+<li>Fill: mean for symmetric numbers, <b>median</b> for skewed or with outliers, <b>mode</b> for categories. Per-group: <code>df["x"] = df.groupby("g")["x"].transform(lambda s: s.fillna(s.mean()))</code>.</li>
+<li>Duplicates: <code>df.duplicated().sum()</code>, <code>drop_duplicates(subset="id", keep="first"|"last"|False)</code>.</li>
+<li>Reshape: <code>pd.melt(df, id_vars=["sensor"])</code> wide → long; <code>pivot(index=, columns=, values=)</code> long → wide.</li>
+</ul>
+<p class="trap">Trap: never write <code>df = df.fillna(0, inplace=True)</code>; inplace returns <code>None</code>.</p>
+<ul>
+<li>Overall missing %: <code>df.isna().sum().sum() / df.size * 100</code>. Rows with any gap: <code>df[df.isna().any(axis=1)]</code>. Drop mostly-empty columns: <code>df.loc[:, df.isna().mean() &lt; 0.25]</code>.</li>
+<li>Mode fill: <code>df["city"].fillna(df["city"].mode()[0])</code>. Group fill: <code>fillna(df.groupby("dept")["marks"].transform("mean"))</code>. Flag first: <code>df["marks_imputed"] = df["marks"].isna()</code>.</li>
+<li><code>np.nan == np.nan</code> is False; <code>type(np.nan)</code> is float; NaN + 10 is NaN. Bare <code>nan</code> in Python is a NameError. In a text column (pandas 2) None stays None.</li>
+<li><code>groupby(..., group_keys=False).apply(f)</code> keeps the original index (no extra group level).</li>
+</ul>
+</article>
+
+<article class="sheet" id="clean2">
+<h3>Cleaning II: type conversion and tidying (S21)</h3>
+<ul>
+<li>Four steps: inspect → convert → standardise → reorganise. Changes live in memory until you save with <code>to_csv</code>.</li>
+<li>Numbers stored as text sort wrong (<code>"100" &lt; "25" &lt; "9"</code>), max wrong (<code>"9"</code>), and block maths. Spot them with <code>dtypes</code>, <code>info()</code>, <code>select_dtypes(include="object")</code>.</li>
+<li>Tidy first, then convert: <code>str.strip()</code>, <code>str.lower()</code>, <code>str.replace(",", "", regex=False)</code>, <code>str.replace(r"\D", "", regex=True)</code> (removes every non-digit).</li>
+<li>Convert: <code>astype(int)</code> fails on any bad value; <code>pd.to_numeric(s, errors="coerce")</code> turns bad values into NaN; <code>pd.to_datetime(s, format="%d/%m/%Y", errors="coerce")</code> turns bad dates into <code>NaT</code>.</li>
+<li><code>%Y</code> = 4-digit year, <code>%y</code> = 2-digit, <code>%m</code> month, <code>%d</code> day. Pandas displays dates as YYYY-MM-DD whatever the input format.</li>
+<li><code>category</code> dtype saves memory for repeated labels.</li>
+</ul>
+<p class="trap">Rule: if a conversion fails, look for placeholders (“N/A”, “-”), symbols (₹, commas) or stray spaces, remove them, convert again.</p>
+</article>
+
+<article class="sheet" id="grp">
+<h3>Aggregating and combining: groupby, merge, reshape (S22)</h3>
+<ul>
+<li>groupby = split → apply → combine, one result per group.</li>
+<li>Aggregations skip NaN except <code>size()</code>, so <code>count</code> and <code>size</code> differ when a group has NaN.</li>
+<li><code>agg(["sum", "mean"])</code>, named: <code>agg(total=("amt", "sum"), n=("amt", "count"))</code>. Flatten with <code>reset_index()</code> or <code>as_index=False</code>.</li>
+<li><code>transform</code> returns one value per <b>row</b> (same length as df), good for share-of-group and group fills. <code>filter(lambda g: ...)</code> keeps whole groups. <code>df.loc[df.groupby("g")["v"].idxmax()]</code> gets the top row per group.</li>
+<li>Mean-of-means trap: averaging group means is not the overall mean when groups differ in size.</li>
+<li><code>merge(on="id", how=...)</code>: inner = matches only; left = all left; right = all right; outer = all. <code>indicator=True</code> adds <code>_merge</code> (left_only / both / right_only). <code>left_on</code>/<code>right_on</code> for different key names; clashing columns get <code>_x</code>/<code>_y</code> (or <code>suffixes=</code>).</li>
+<li>Rule: one answer per category → groupby. Facts in two tables → merge.</li>
+</ul>
+</article>
+
+<article class="sheet" id="viz1">
+<h3>Visualising I: Matplotlib and distributions (S23)</h3>
+<ul>
+<li>Anatomy: figure (canvas) → axes (one plot) → axis, title, labels, ticks, legend.</li>
+<li>First count variables (uni-, bi-, multivariate), then ask: categorical or continuous?</li>
+<li>One categorical: bar from <code>value_counts()</code>; pie for share, up to about 10 categories.</li>
+<li>One continuous: histogram (<code>bins=</code>), KDE (smooth density), box plot.</li>
+<li>Box plot = five-number summary: min, Q1, median, Q3, max; whiskers reach 1.5 × IQR; points beyond are outliers.</li>
+<li>Right (positive) skew: long tail of high values, mean &gt; median. Left skew: mean &lt; median.</li>
+<li>Pie: <code>autopct="%0.2f%%"</code>, <code>startangle=90</code> starts at 12 o'clock (0 = 3 o'clock), <code>explode</code> needs one value per slice.</li>
+<li>Defaults: figsize 6.4 × 4.8 in, bar width 0.8. Fix crowded labels with <code>plt.xticks(rotation=45)</code> or a bigger figsize.</li>
+<li><code>counts, bins, patches = plt.hist(x, bins=4)</code>: per-bin counts, bin edges, bar objects. Never a histogram for categories.</li>
+<li>Box plot limits: Q3 + 1.5 × IQR and Q1 − 1.5 × IQR (Tukey, 1977). Course hand method for 10…90: Q1 25, Q3 75, IQR 50. <code>pandas.quantile</code> interpolates and gives 30 and 70.</li>
+<li><code>sum(axis=0)</code> totals each column; <code>.T</code> transposes.</li>
+</ul>
+<pre>plt.hist(df["rentals"], bins=20)
+plt.title("Daily rentals"); plt.xlabel("Rentals"); plt.ylabel("Days")
+plt.show()</pre>
+</article>
+
+<article class="sheet" id="viz2">
+<h3>Visualising II: Seaborn, two variables (S24)</h3>
+<table class="stack">
+<thead><tr><th>Pair</th><th>Chart</th><th>Seaborn</th></tr></thead>
+<tbody>
+<tr><td>Number vs number, time on x</td><td>Line</td><td><code>sns.lineplot</code></td></tr>
+<tr><td>Number vs number, no time</td><td>Scatter</td><td><code>sns.scatterplot</code></td></tr>
+<tr><td>Category vs category</td><td>Dodged count plot</td><td><code>sns.countplot(x=, hue=)</code></td></tr>
+<tr><td>Category vs category, totals</td><td>Stacked bar</td><td><code>pd.crosstab(a, b).plot(kind="bar", stacked=True)</code></td></tr>
+<tr><td>Number vs category</td><td>Box plot</td><td><code>sns.boxplot(x=cat, y=num)</code></td></tr>
+</tbody>
+</table>
+<ul>
+<li>Seaborn is a statistical wrapper on Matplotlib; it aggregates repeated x values for you (mean line + confidence band).</li>
+<li>Dashboards: <code>fig, axes = plt.subplots(1, 2, figsize=(14, 5))</code>, then <code>ax=axes[0]</code>. <code>plt.tight_layout()</code>.</li>
+<li><code>plt.xlim()</code> zooms without changing data. Give each line <code>label=</code> or the legend is empty.</li>
+<li>Higher median ≠ higher total: the median is the typical item, not the sum.</li>
+</ul>
+<p class="trap">Trap: <code>plt.savefig()</code> after <code>plt.show()</code> or in another cell saves a blank file.</p>
+</article>
+
+<article class="sheet" id="story">
+<h3>Data storytelling: three or more variables (S25)</h3>
+<table class="stack">
+<thead><tr><th>Question shape</th><th>Chart</th><th>How</th></tr></thead>
+<tbody>
+<tr><td>NNC: 2 numbers + 1 category</td><td>Coloured scatter</td><td><code>sns.scatterplot(x, y, hue=cat)</code></td></tr>
+<tr><td>CCN: 2 categories + 1 number</td><td>Grouped box plot</td><td><code>sns.boxplot(x=cat1, y=num, hue=cat2)</code></td></tr>
+<tr><td>NNN: 3 numbers</td><td>Bubble scatter</td><td><code>size=third_num</code></td></tr>
+<tr><td>One pair in detail</td><td>Joint plot</td><td><code>sns.jointplot(kind="reg")</code></td></tr>
+<tr><td>Every numeric pair</td><td>Pair plot</td><td><code>sns.pairplot</code></td></tr>
+<tr><td>All correlations</td><td>Heatmap</td><td><code>sns.heatmap(df.corr(numeric_only=True), annot=True)</code></td></tr>
+</tbody>
+</table>
+<ul>
+<li>Every chart needs at least one numerical variable.</li>
+<li>Box plot beats stacked bar for CCN: five numbers plus outliers per group, and a shared baseline.</li>
+<li>IQR = Q3 − Q1, the middle 50%. Exam answer: IQR is robust, outliers do not enter the formula. (Strictly, adding many extreme values can still move Q1 and Q3.)</li>
+<li><code>.corr()</code> is Pearson: linear only, −1 to +1. A strong curved relationship can show ~0 (y = x² on symmetric x gives 0); use Spearman or Kendall for monotonic non-linear links.</li>
+<li>Correlation is not causation. Tell insights a manager can act on.</li>
+<li>Treat outliers in the data, not by dropping the box plot that shows them.</li>
+<li>CCC (three categories) is avoided: it is static information. Bubble charts with <code>palette=</code> also need <code>hue=</code>. Pair plot of n numbers is n × n (4 → 16); <code>x_vars</code>/<code>y_vars</code> drop the diagonal KDE. Run <code>select_dtypes(include=["float", "int"])</code> before <code>.corr()</code>.</li>
+</ul>
+</article>
+
+<article class="sheet" id="audit">
+<h3>Audits and the AI co-pilot (masterclass, hands-on 1)</h3>
+<ul>
+<li>Clean → Verify → Ask → Discover. AI is fast and covers every column, but code that runs can still be wrong (filling NaN with 0 silently skews the mean). You own the result.</li>
+<li>Good prompt: context, explicit rules (“dept in CSE, ME, ECE, CH; marks 0–100; fill marks with dept median”) and the output you expect. Always run on a copy.</li>
+<li>Verify: row counts in vs out, dtypes, allowed values, ranges, how many values changed per column, what was imputed.</li>
+<li>Tools: <code>difflib</code> (closest match for typos), YData Profiling (<code>minimal=True</code>), scikit-learn <code>SimpleImputer(strategy="median")</code> and <code>StandardScaler</code> (mean 0, sd 1), Pandera (schema validation). Outliers: IQR rule or z-score.</li>
+<li>Hands-on 1 audit pattern: drop duplicates, then dropna vs <code>fillna("unknown")</code>, coerce numbers and dates, validate, split kept and rejected, and report counts that balance.</li>
+</ul>
+<pre>assert len(raw) - len(clean) == raw.duplicated().sum(), "Unexpected row loss"
+unexpected = set(clean["dept"]) - {"CSE", "ME", "ECE", "CH"}
+n = pd.to_numeric(df["count"], errors="coerce")
+ok = (n &gt;= 0) &amp; df["city"].isin(allowed) &amp; n.notna()
+kept, rejected = df[ok], df[~ok]
+assert len(kept) + len(rejected) == len(df)</pre>
+<p class="muted">Hands-on 2 (17 Dec, “From Messy Exports to an Audited Report”) had no recording or summary on the LMS yet when this page was made.</p>
+</article>
+
+<article class="sheet" id="eda">
+<h3>EDA end to end (S26, hands-on 1 and 2)</h3>
+<ol>
+<li>Frame the business question.</li>
+<li>Inspect: <code>pd.read_csv(f, dtype=str, keep_default_na=False)</code> keeps raw text; check shape, empties, <code>nunique()</code>, <code>unique()</code>.</li>
+<li>Clean on <code>clean = raw.copy()</code>: raw stays the source of truth.</li>
+<li>Validate: count NaT/NaN, <code>duplicated()</code>, and business rules (total == casual + registered).</li>
+<li>Explore: mean, median, max, histogram; <code>groupby(...).agg(["count", "mean", "median"])</code>; <code>dt.month</code> for monthly trend; box plots by group.</li>
+<li>Tell the story without overstating it, then close the question with next steps.</li>
+</ol>
+<pre>clean["day_type"] = clean["day_type"].str.lower().str.split().str.join(" ")
+clean["rentals"] = pd.to_numeric(clean["total_rentals"].str.replace(",", "", regex=False), errors="coerce")
+clean["date"] = pd.to_datetime(clean["day"], format="%d/%m/%Y", errors="coerce")</pre>
+<p>Same median but bigger IQR means the same typical value, less consistent. A higher group mean describes this data only; it does not prove a cause.</p>
+</article>
+
+</div>
+</section>
+
+<section class="band alt" id="day">
+<div class="wrap">
+<h2>Exam day</h2>
+<ul class="check">
+<li>Start early in the window (9 AM–5 PM IST). Laptop charged and plugged in, stable internet, webcam working: the mock run tonight is your system check.</li>
+<li>Close other tabs and apps before you start; follow the proctoring instructions shown on the evaluation page.</li>
+<li>For code questions: inspect dtypes first, put each filter condition in parentheses, assign results back, and re-count NaN after cleaning.</li>
+<li>For chart questions: count numbers and categories in the question, then pick from the two tables above.</li>
+<li>If something breaks on the platform, use <b>Raise a Ticket</b> on the evaluation page straight away.</li>
+</ul>
+</div>
+</section>
+
+<script>
+{
+const T=[["np","NumPy"],["pd","Series/DataFrame"],["sel","Select & filter"],["clean1","Missing & dupes"],["clean2","Types & tidy"],["grp","groupby/merge"],["viz1","Matplotlib"],["viz2","Seaborn 2-var"],["story","Multivariate"],["eda","EDA"],["audit","Audits & AI co-pilot"]];
+const Q=[
+{t:"np",q:"What prints?",c:"print([1, 2] + [3, 4])\nprint(np.array([1, 2]) + np.array([3, 4]))",o:["[1, 2, 3, 4] then [4 6]","[4, 6] then [4 6]","[1, 2, 3, 4] twice","Error on the list line"],a:0,e:"On lists + concatenates; on arrays it adds element by element."},
+{t:"np",q:"a = np.array([1,2,3]); b = np.array([4,5,6]). What is np.dot(a, b)?",o:["[4 10 18]","32","[-3 6 -3]","15"],a:1,e:"Dot product = 1·4 + 2·5 + 3·6 = 32, a scalar. [4 10 18] is a*b (Hadamard); [-3 6 -3] is np.cross."},
+{t:"np",q:"Which of these operations returns a scalar?",o:["a * b","np.cross(a, b)","np.dot(a, b)","a + b"],a:2,e:"Only the dot product collapses to one number. Summing the Hadamard product a*b gives the same number."},
+{t:"np",q:"What happens?",c:"np.ones((2, 3)) + np.ones((3, 2))",o:["Result of shape (2, 3)","Result of shape (3, 3)","ValueError: shapes cannot broadcast","Result of shape (2, 2)"],a:2,e:"Broadcasting only stretches a dimension of size 1 (or a missing one). (2,3) and (3,2) are two different fixed shapes."},
+{t:"np",q:"What prints?",c:"m = np.array([[1, 2, 3], [4, 5, 6]])\nprint(m.sum(axis=0))",o:["[6 15]","[5 7 9]","21","[[5 7 9]]"],a:1,e:"axis=0 collapses the rows, giving one total per column: 1+4, 2+5, 3+6."},
+{t:"np",q:"np.linalg.norm(np.array([3, 4])) is…",o:["7.0","5.0","12.0","25.0"],a:1,e:"Norm = √(3² + 4²) = 5, the vector's length."},
+{t:"np",q:"np.array([1, 2.5, 3]).dtype is…",o:["int64","object","float64","mixed"],a:2,e:"An array holds one type, so the ints are upcast to float64."},
+{t:"pd",q:"What prints?",c:"print(pd.Series([1, 2, None]).dtype)",o:["int64","object","float64","Int64"],a:2,e:"None becomes NaN, and NaN is a float, so the whole Series is float64. Use dtype=\"Int64\" to keep whole numbers with a gap (<NA>)."},
+{t:"pd",q:"Which method shows row count, column dtypes and non-null counts in one go?",o:["head()","describe()","info()","shape"],a:2,e:"info() is the metadata view. describe() gives numeric statistics; shape is just (rows, cols)."},
+{t:"pd",q:"pd.Series({\"a\": 1, \"b\": 2}) — what becomes the index?",o:["0 and 1","\"a\" and \"b\"","1 and 2","No index"],a:1,e:"A dictionary's keys become the index labels and its values become the data."},
+{t:"sel",q:"df has index [10, 20, 30, 40, 50]. How many rows do df.loc[20:40] and df.iloc[1:3] return?",o:["3 and 2","2 and 2","3 and 3","2 and 3"],a:0,e:"loc is label-based and includes the end (20, 30, 40). iloc is position-based and excludes the end (positions 1, 2)."},
+{t:"sel",q:"type(df[\"score\"]) and type(df[[\"score\"]]) are…",o:["Series, Series","DataFrame, DataFrame","Series, DataFrame","DataFrame, Series"],a:2,e:"One name in single brackets gives a Series; a list of names (double brackets) gives a DataFrame."},
+{t:"sel",q:"What happens?",c:"df[df[\"city\"] == \"Pune\" & df[\"score\"] > 85]",o:["Pune rows with score > 85","Error, because & binds before == and >","Empty DataFrame","Only the score filter applies"],a:1,e:"& has higher precedence than == and >, so Pandas tries \"Pune\" & df[\"score\"] first. Wrap each condition in parentheses."},
+{t:"sel",q:"Scores: Asha 82, Ben 67, Chen 91, Dev 74, Esha 67. Order after sort_values([\"score\", \"name\"], ascending=[False, True])?",o:["Chen, Asha, Dev, Ben, Esha","Chen, Asha, Dev, Esha, Ben","Ben, Esha, Dev, Asha, Chen","Esha, Ben, Dev, Asha, Chen"],a:0,e:"Score descending; the tie at 67 is broken by name ascending, so Ben before Esha."},
+{t:"sel",q:"After df.drop(\"city\", axis=1) on a (5, 3) df, without assigning, df.shape is…",o:["(5, 2)","(5, 3)","(4, 3)","None"],a:1,e:"drop returns a new DataFrame. Without df = ... (or inplace=True) the original is unchanged."},
+{t:"clean1",q:"x = [1, NaN, 3, NaN]. What is x.isna().mean() * 100?",o:["2","0.5","50.0","25.0"],a:2,e:"isna() gives True/False, True counts as 1, so the mean is 2/4 = 0.5 → 50%."},
+{t:"clean1",q:"Rows: (1, NaN, a), (NaN, NaN, a), (3, 5, b), (NaN, 6, b). How many rows survive dropna(thresh=2)?",o:["1","2","3","4"],a:2,e:"thresh=2 keeps rows with at least 2 non-null values. Row 2 has only one (\"a\"), so 3 rows remain. Plain dropna() would keep just 1."},
+{t:"clean1",q:"Group a has x = [1, NaN]. What are groupby(\"g\")[\"x\"].count() and .size() for a?",o:["2 and 2","1 and 2","1 and 1","2 and 1"],a:1,e:"count skips NaN; size counts rows. That is why they can differ."},
+{t:"clean1",q:"Income column is right-skewed with outliers and has gaps. Best simple fill?",o:["Mean","Median","Mode","Zero"],a:1,e:"Median resists outliers. Mean for symmetric numbers, mode for categories, and per-group statistics when groups differ."},
+{t:"clean1",q:"High earners leave the income field blank on purpose. This missingness is…",o:["MCAR","MAR","MNAR","Not missing"],a:2,e:"Missing Not At Random: the chance of being missing depends on the missing value itself. It needs specialised handling."},
+{t:"clean1",q:"k = [1, 1, 2, 2, 2] (v = a, a, b, c, b). df.duplicated(subset=\"k\").sum() is…",o:["2","3","1","5"],a:1,e:"With subset=\"k\", every repeat of k after its first sighting is flagged: the second 1 and the last two 2s. Full-row duplicated() gives 2."},
+{t:"clean1",q:"Wide table: sensor, jan, feb (2 rows). Shape after pd.melt(df, id_vars=[\"sensor\"])?",o:["(2, 3)","(4, 3)","(4, 2)","(6, 3)"],a:1,e:"Each sensor × month becomes a row (2 × 2 = 4) with columns sensor, variable, value."},
+{t:"clean1",q:"What is wrong here?",c:"df = df.fillna(0, inplace=True)",o:["Nothing","df becomes None","fillna has no inplace","It fills only one column"],a:1,e:"inplace=True returns None, which you then assign to df. Use either df = df.fillna(0) or df.fillna(0, inplace=True)."},
+{t:"clean2",q:"What prints?",c:"s = pd.Series([\"100\", \"9\", \"25\"])\nprint(s.max())",o:["100","9","25","Error"],a:1,e:"Text compares character by character, and \"9\" > \"2\" > \"1\". Convert to numbers first."},
+{t:"clean2",q:"What prints?",c:"pd.to_numeric(pd.Series([\"12\", \"abc\", \"7\"]), errors=\"coerce\").tolist()",o:["[12, 'abc', 7]","Error","[12.0, nan, 7.0]","[12, 7]"],a:2,e:"errors=\"coerce\" turns what cannot convert into NaN, and NaN forces float."},
+{t:"clean2",q:"pd.to_datetime([\"31/02/2011\", \"15/01/2011\"], format=\"%d/%m/%Y\", errors=\"coerce\") gives…",o:["Error","[NaT, 2011-01-15]","[2011-03-03, 2011-01-15]","[2011-02-28, 2011-01-15]"],a:1,e:"31 February does not exist, so it becomes NaT (not a time) instead of stopping the conversion."},
+{t:"clean2",q:"What does this return?",c:"pd.Series([\"Rs 1,200\", \"₹ 950\"]).str.replace(r\"\\D\", \"\", regex=True).astype(int)",o:["[1, 200, 950]","[1200, 950]","Error","[\"1200\", \"950\"]"],a:1,e:"\\D matches any non-digit, so letters, symbols, spaces and commas are removed; then astype(int) works."},
+{t:"clean2",q:"\"  Working  Day \" → .str.lower().str.split().str.join(\" \") gives…",o:["\"working  day\"","\"working day\"","[\"working\", \"day\"]","\" working day \""],a:1,e:"split() with no argument drops all extra spaces; join puts back exactly one."},
+{t:"clean2",q:"In format=\"%d/%m/%Y\", what does %Y mean?",o:["Two-digit year (26)","Four-digit year (2026)","Day of the year","Month name"],a:1,e:"Capital %Y is a four-digit year; lowercase %y is two digits."},
+{t:"clean2",q:"Which finds all text columns quickly?",o:["df.select_dtypes(include=\"object\")","df.dtypes == str","df.info(text=True)","df.astype(str)"],a:0,e:"select_dtypes filters columns by dtype. Text columns show as object in Pandas 2 (Colab)."},
+{t:"grp",q:"region N: [10, 30], S: [5, 5, 20]. What does groupby(\"region\")[\"amt\"].transform(\"sum\") return?",o:["N 40, S 30","[40, 40, 30, 30, 30]","[40, 30]","[10, 30, 5, 5, 20]"],a:1,e:"transform broadcasts the group value back to every row, keeping the original length. agg would give one row per group."},
+{t:"grp",q:"Same data. groupby(\"region\").filter(lambda g: g[\"amt\"].sum() > 35) keeps…",o:["Only N's rows","Only S's rows","Both","Neither"],a:0,e:"filter keeps or drops whole groups. N sums to 40, S to 30."},
+{t:"grp",q:"Groups: a = [1, 2, 3], b = [10]. Mean of the group means vs the true mean?",o:["4.0 and 4.0","6.0 and 4.0","6.0 and 6.0","2.0 and 10.0"],a:1,e:"Mean of means = (2 + 10) / 2 = 6, but the true mean is 16 / 4 = 4. Unequal group sizes break the mean of means."},
+{t:"grp",q:"left ids [1, 2, 3], right ids [2, 3, 4]. Rows from inner / left / right / outer merge?",o:["2 / 3 / 3 / 4","3 / 3 / 3 / 3","2 / 2 / 2 / 4","1 / 3 / 3 / 6"],a:0,e:"Inner keeps matches (2, 3). Left keeps all of left, right all of right, outer the union (1, 2, 3, 4)."},
+{t:"grp",q:"Both tables have a column v besides the key id. After merge(on=\"id\"), the columns are…",o:["id, v","id, v, v","id, v_x, v_y","Error"],a:2,e:"Clashing names get _x (left) and _y (right) suffixes by default; change them with suffixes=(...)."},
+{t:"grp",q:"merge(..., how=\"outer\", indicator=True) adds which column?",o:["_merge with left_only / both / right_only","source","_indicator with True/False","None"],a:0,e:"indicator=True traces where each row came from."},
+{t:"grp",q:"How do you get the full row with the highest amt in each region?",o:["df.groupby(\"region\").max()","df.loc[df.groupby(\"region\")[\"amt\"].idxmax()]","df.sort_values(\"amt\").head(1)","df.groupby(\"region\")[\"amt\"].transform(\"max\")"],a:1,e:"idxmax gives the index label of the top row per group; loc pulls those rows. groupby().max() mixes maxima from different rows."},
+{t:"viz1",q:"One categorical column, say city. Which chart?",o:["Histogram","Bar chart of value_counts()","Line chart","KDE plot"],a:1,e:"Categorical → bar (or a pie for share, up to about 10 categories). Histograms and KDE are for continuous numbers."},
+{t:"viz1",q:"Values [1, 2, 2, 3, 3, 3, 4, 50]: mean 8.5, median 3. The distribution is…",o:["Left-skewed","Symmetric","Right-skewed","Uniform"],a:2,e:"A long tail of high values pulls the mean above the median: right (positive) skew."},
+{t:"viz1",q:"Which five numbers does a box plot show?",o:["Mean, std, min, max, count","Min, Q1, median, Q3, max","Q1, Q2, Q3, mean, mode","Min, mean, median, mode, max"],a:1,e:"The five-number summary. Whiskers usually stop at 1.5 × IQR; points beyond are drawn as outliers."},
+{t:"viz2",q:"Rank vs Global_Sales, no time column. Which chart?",o:["Line plot","Scatter plot","Count plot","Pie chart"],a:1,e:"Line plots are for a time axis. Two numbers without time → scatter."},
+{t:"viz2",q:"Publisher vs platform (two categories), comparing counts. Best chart?",o:["Stacked count plot","Dodged count plot (countplot with hue)","Scatter plot","Histogram"],a:1,e:"Side-by-side bars share a baseline, so they are easy to compare. Stacked is for showing totals."},
+{t:"viz2",q:"Why is the saved PNG blank?",c:"plt.plot(x, y)\nplt.show()\nplt.savefig(\"chart.png\")",o:["savefig needs dpi","savefig ran after show() cleared the figure","PNG is not supported","plot needs label="],a:1,e:"Call savefig in the same cell, before plt.show()."},
+{t:"viz2",q:"A legend warns “No artists with labels found”. Fix?",o:["Add label= to each plot call","Call plt.legend() twice","Use sns instead","Add plt.grid()"],a:0,e:"The legend lists only plotted items that have a label."},
+{t:"viz2",q:"Publisher A has the highest median sales per game. So A…",o:["Sells the most in total","Has typically higher sales per game","Has the most games","Has the most outliers"],a:1,e:"A median describes the typical item, not the total."},
+{t:"story",q:"\"How do NA and EU sales relate across genres?\" That is…",o:["NNN → pair plot","NNC → scatter with hue=genre","CCN → grouped box plot","CC → count plot"],a:1,e:"Two numbers and one category: coloured scatter."},
+{t:"story",q:"\"Global sales by publisher and genre\" is CCN. Chart?",o:["Stacked bar","Grouped box plot (x=publisher, y=sales, hue=genre)","Heatmap","Joint plot"],a:1,e:"Two categories and a number: grouped box plot, with five numbers plus outliers per group."},
+{t:"story",q:"x = −5…5, y = x². What is the Pearson correlation?",o:["1.0","−1.0","0.0","0.5"],a:2,e:"Pearson measures only linear relationships; this perfect U-shape gives 0. Check the scatter plot, or use Spearman/Kendall for monotonic links."},
+{t:"story",q:"You want every numeric pair's relationship at once. Use…",o:["Joint plot","Pair plot","Count plot","Pie chart"],a:1,e:"A pair plot is a grid of every pair. A joint plot is one pair plus its distributions; a heatmap shows all correlations as numbers."},
+{t:"story",q:"sns.heatmap(df.corr(numeric_only=True), annot=True): what does annot=True do?",o:["Adds a title","Writes each value in its cell","Sorts the matrix","Adds a colour bar"],a:1,e:"annot=True prints the correlation number inside each cell."},
+{t:"story",q:"Box plot shows many outliers. Right move?",o:["Drop the box plot","Investigate and treat the outliers in the data, then replot","Switch to a pie chart","Ignore them"],a:1,e:"The data is the source of truth; the box plot is the tool that flags the problem."},
+{t:"eda",q:"Why read a raw CSV with dtype=str and keep_default_na=False?",o:["It loads faster","It keeps every raw value as typed so you can inspect it first","It removes NaN","It converts dates"],a:1,e:"Nothing is guessed or turned into NaN, so problems such as \"1,250\" or mixed labels are visible."},
+{t:"eda",q:"Why clean on clean = raw.copy()?",o:["copy is faster","raw stays the untouched source of truth","Pandas requires it","It drops duplicates"],a:1,e:"If a cleaning step goes wrong you still have the original without reloading."},
+{t:"eda",q:"Working days have a higher mean rentals than non-working days. The correct conclusion is…",o:["Working days cause more rentals","The observed working-day mean is higher in this data","Non-working days should be dropped","The data is wrong"],a:1,e:"Describe; do not overstate. A mean difference is not a cause."},
+{t:"eda",q:"Two groups have the same median, but IQRs of 600 and 1,600. This means…",o:["Same typical demand, the second is less consistent","The second has higher demand","Both are identical","The first has more outliers"],a:0,e:"Median = typical value; IQR = spread of the middle half, so consistency."},
+{t:"eda",q:"Which pulls the month from a datetime column?",o:["df[\"date\"].month","df[\"date\"].dt.month","df[\"date\"].str.month","pd.month(df[\"date\"])"],a:1,e:"Datetime properties live under the .dt accessor."},
+{t:"np",q:"np.dot([1, 2, 5, 8, 9], [1, 0, 3, 1, 5]) is… (course example)",o:["69","[1 0 15 8 45]","24","Error: lists"],a:0,e:"1+0+15+8+45 = 69. np.dot accepts lists too and returns a scalar."},
+{t:"np",q:"np.cross([2, 3, 4], [1, 5, 7]) is… (course example)",o:["[1 -10 7]","[1 10 7]","[-1 10 -7]","51"],a:0,e:"i: 3·7−4·5 = 1; j: −(2·7−4·1) = −10; k: 2·5−3·1 = 7. Forgetting to negate j gives +10."},
+{t:"np",q:"Which product changes sign when you swap the order of the two vectors?",o:["Dot product","Cross product","Hadamard product","Scalar multiplication"],a:1,e:"v1 × v2 = −(v2 × v1). The dot product and k·v are commutative."},
+{t:"np",q:"What prints?",c:"M = np.array([[2, 5, 8], [3, 9, 1]])\nc = np.array([[1], [3]])\nprint(M + c)",o:["[[3 6 9] [6 12 4]]","[[3 8 11] [4 12 4]]","ValueError","[[3 5 8] [6 9 1]]"],a:0,e:"c has shape (2, 1), so its single column is copied across the 3 columns: row 1 gets +1, row 2 gets +3."},
+{t:"np",q:"np.linalg.norm(np.array([3, 4, 12])) is…",o:["19.0","13.0","169.0","12.0"],a:1,e:"√(9 + 16 + 144) = √169 = 13."},
+{t:"np",q:"Which reverses a vector's direction and keeps its length exactly?",o:["-2 * v","-1 * v (negation)","v * v","v / 2"],a:1,e:"Only −1 is a pure negation. −2 also reverses direction but doubles the magnitude."},
+{t:"np",q:"Solve 2x+y+z=4, x−y+z=1, 2x−y−z=0 with NumPy. Which call, and what is the answer?",o:["np.linalg.inv(A, B) → [4 1 0]","np.linalg.solve(A, B) → [1. 1. 1.]","np.dot(A, B) → [1 1 1]","np.linalg.det(A) → 1"],a:1,e:"Write it as AX = B and call np.linalg.solve(A, B). x = y = z = 1. The linalg methods expect NumPy arrays."},
+{t:"np",q:"Angle between a = [2, 3] and b = [4, 1]?",o:["90°","42.27°","11°","0.74°"],a:1,e:"θ = arccos(a·b / (|a||b|)) = arccos(11 / (√13·√17)) → np.degrees gives about 42.27°."},
+{t:"np",q:"The projection of a onto b, (a·b / |b|²) · b, returns…",o:["A scalar","A vector in b's direction","A matrix","The angle"],a:1,e:"The scalar a·b / |b|² multiplies the vector b (scalar multiplication), so the result is a vector, never longer than a."},
+{t:"np",q:"np.linalg.norm(w / np.linalg.norm(w)) for any non-zero w is…",o:["0","1.0","The norm of w","w"],a:1,e:"Dividing by the norm gives the unit vector, whose length is 1."},
+{t:"np",q:"Squaring every value of data = [1, 2, 3, 4]: list way vs NumPy way?",o:["data ** 2 for both","list(map(lambda x: x ** 2, data)) vs np.array(data) ** 2","data * data for both","np.square only"],a:1,e:"Lists need map/lambda or a loop; arrays square every element with one vectorised expression."},
+{t:"np",q:"In ax.quiver for a 3D vector, how many values describe its start and end points?",o:["4","6","3","2"],a:1,e:"2D: 4 values (x0, y0, x1, y1). 3D: 6 values."},
+{t:"np",q:"fig, ax = plt.subplots(2, 2). How do you address the bottom-left plot?",o:["ax[2]","ax[1, 0]","ax[0, 1]","ax[1][1]"],a:1,e:"Row first, then column, both from 0. Bottom-left is row 1, column 0."},
+{t:"np",q:"Busiest day: which gives its position in a NumPy array of daily riders?",o:["arr.max()","arr.argmax()","arr.index(max)","arr.sort()[-1]"],a:1,e:"argmax returns the position of the largest value (hands-on 1). max returns the value itself."},
+{t:"pd",q:"What happens?",c:"pd.Series(10, 20, 30)",o:["A Series of 10, 20, 30","TypeError: pass the values in a list","A Series of 10 with index 20","Series of 60"],a:1,e:"Values go inside one list: pd.Series([10, 20, 30])."},
+{t:"pd",q:"pd.Series(5, index=[\"a\", \"b\", \"c\", \"d\"]).tolist() is…",o:["[5]","[5, 5, 5, 5]","Error","[a, b, c, d]"],a:1,e:"A scalar repeats once per index label, useful for a constant such as a flat bonus."},
+{t:"pd",q:"pd.Series({4, 6, 7}) with a set?",o:["Works, index 0–2","Error: convert the set with list() first","Works with sorted index","Makes a DataFrame"],a:1,e:"Sets are unordered and have no index, so current pandas rejects them. pd.Series(list(values)) works."},
+{t:"pd",q:"df has text column name and numeric age, marks. What does df.describe() summarise?",o:["All three columns","Only age and marks","Only name","Nothing until converted"],a:1,e:"describe() covers numeric columns only, and shows every value, even count, as a float (3 → 3.0)."},
+{t:"pd",q:"A CSV uses semicolons between values. How do you load it?",o:["pd.read_csv(f, sep=\";\")","pd.read_csv(f, delimiter=\",\")","pd.read_excel(f)","pd.read_csv(f).split(\";\")"],a:0,e:"sep sets the separator. read_excel takes sheet_name; read_sql_query takes a query and a connection."},
+{t:"pd",q:"Building a DataFrame from a list of lists, where do the column names come from?",o:["The first inner list","The columns= parameter","They are always A, B, C","The index"],a:1,e:"Lists and arrays carry no keys, so pass columns=[...]. Dicts and lists of dicts supply names from their keys."},
+{t:"sel",q:"df indexed S1–S3 with columns name, age, marks (Neha in S2 has 90 marks). df.iloc[1, 2] is…",o:["23","90","\"Neha\"","KeyError"],a:1,e:"Row position 1 (Neha), column position 2 (marks)."},
+{t:"sel",q:"Index labels are [10, 20, 30]. What does df.loc[0] do?",o:["Returns the first row","KeyError: there is no label 0","Returns an empty frame","Returns row 10"],a:1,e:"Integer labels are not positions. Use df.iloc[0] or df.loc[10] for the first row."},
+{t:"sel",q:"A 3-row df: df.iloc[5] vs df.iloc[0:10]?",o:["Both IndexError","IndexError vs 3 rows","3 rows vs IndexError","Both return 3 rows"],a:1,e:"A single position out of range raises IndexError; a slice may run past the end without error."},
+{t:"sel",q:"marks = [85, 90, 78, 95], age = [21, 23, 21, 23]. Which rows does (marks > 80) & (age > 21) keep?",o:["0, 1, 3","1, 3","1","0, 1, 2, 3"],a:1,e:"Amit (row 0) has age exactly 21, which fails > 21. With | instead of &, rows 0, 1 and 3 come back."},
+{t:"sel",q:"North orders with revenue ≥ 1000 (units × unit_price), sorted by revenue desc then order_id asc. Which order_ids?",c:"order_id: 101  102  103  104\nregion:   N    S    N    N\nunits:    5    8    2    8\nprice:    200  150  300  250",o:["104, 101","101, 104","104, 102, 101","104"],a:0,e:"Revenues: 1000, 1200, 600, 2000. North and ≥ 1000 leaves 104 (2000) and 101 (1000)."},
+{t:"sel",q:"After that filter and sort the index shows 3 and 0, not 0 and 1. Why?",o:["A bug","Filtering and sorting keep the original index labels","sort_values renumbers","The index is the order_id"],a:1,e:"Labels travel with their rows. Use reset_index(drop=True) for a fresh 0, 1, 2… or iloc for positions."},
+{t:"sel",q:"df.drop(\"S2\", axis=1) where S2 is a row label?",o:["Drops row S2","KeyError: S2 is not a column","Drops nothing silently","Drops column 2"],a:1,e:"axis=1 means columns. Use axis=0 for rows."},
+{t:"sel",q:"Which operator negates a boolean condition in pandas?",o:["not","!","~","-"],a:2,e:"~(df[\"region\"] == \"North\") keeps rows outside the North. & is and, | is or."},
+{t:"clean1",q:"10 rows × 6 columns with 7 missing cells. Overall percentage missing?",c:"df.isna().sum().sum() / df.size * 100",o:["7.0","11.7","70.0","0.7"],a:1,e:"isna().sum() counts per column, .sum() again totals 7; df.size = 60. 7/60 × 100 ≈ 11.7."},
+{t:"clean1",q:"Which finds rows with at least one missing value?",o:["df[df.isna().all(axis=1)]","df[df.isna().any(axis=1)]","df.isna().sum(axis=0)","df.dropna()"],a:1,e:"any(axis=1) is True when any cell in that row is missing."},
+{t:"clean1",q:"What does df.loc[:, df.isna().mean() < 0.25] keep?",o:["Rows with < 25% missing","Columns with less than 25% missing","Only complete columns","The first 25% of rows"],a:1,e:"The colon takes every row; the condition keeps columns whose missing fraction is under 0.25."},
+{t:"clean1",q:"Fill a missing city (text) with the most frequent value:",o:["df[\"city\"].fillna(df[\"city\"].mean())","df[\"city\"].fillna(df[\"city\"].mode()[0])","df[\"city\"].fillna(df[\"city\"].median())","df[\"city\"].fillna(0)"],a:1,e:"mode() returns a Series (ties are possible), so take [0]. Mean and median only work on numbers."},
+{t:"clean1",q:"Attendance is often blank for the EE department only. This is…",o:["MCAR","MAR","MNAR","An outlier"],a:1,e:"Missing at random: missingness depends on another observed column (department). Fill by group."},
+{t:"clean1",q:"np.nan == np.nan is…",o:["True","False","nan","Error"],a:1,e:"NaN never equals anything, itself included, just as NULL ≠ NULL in SQL. Use isna()."},
+{t:"clean1",q:"type(np.nan) and np.nan + 10 are…",o:["NoneType, 10","float, nan","float, 10","str, error"],a:1,e:"NaN is a float, so it joins arithmetic without error, and any result with it is NaN."},
+{t:"clean1",q:"In Colab (pandas 2), pd.Series([\"a\", \"b\", np.nan, None]) shows…",o:["a, b, NaN, NaN","a, b, NaN, None","a, b, None, None","Error"],a:1,e:"In an object (text) column None stays None; in a numeric column None turns into NaN. (pandas 3 also converts it to NaN.)"},
+{t:"clean1",q:"print(nan) in plain Python, with no import or definition?",o:["nan","None","NameError","0"],a:2,e:"Core Python has no bare nan. Use np.nan, math.nan or float(\"nan\")."},
+{t:"clean1",q:"groupby(\"Drug_Name\", group_keys=False).apply(f) means…",o:["Drop the group column","No extra group-label index level in the result","Skip NaN groups","Sort the groups"],a:1,e:"group_keys=True adds the group labels as an outer index level; False keeps the original index, simplest for imputation."},
+{t:"clean1",q:"Fill each drug's missing temperature with that drug's average. Best one-liner?",o:["df[\"t\"].fillna(df[\"t\"].mean())","df[\"t\"].fillna(df.groupby(\"drug\")[\"t\"].transform(\"mean\"))","df.groupby(\"drug\")[\"t\"].mean()","df[\"t\"].fillna(df.groupby(\"drug\")[\"t\"].agg(\"mean\"))"],a:1,e:"transform returns one group mean per row, aligned to the original index, so fillna can use it row by row."},
+{t:"clean1",q:"Why add df[\"marks_imputed\"] = df[\"marks\"].isna() before filling?",o:["It speeds up fillna","It flags which values were filled, for later analysis","pandas requires it","It drops NaN"],a:1,e:"Flag, then fill: the extra column records what was changed."},
+{t:"clean2",q:"What prints?",c:"v = \"78\"\nprint(v + v)",o:["156","7878","\"78 78\"","Error"],a:1,e:"+ concatenates strings. int(v) + int(v) gives 156. repr(v) shows '78' with quotes, revealing text."},
+{t:"clean2",q:"pd.to_numeric(pd.Series([\"78\", \"91.5\", \"66\"])).tolist() is…",o:["[78, 91.5, 66]","[78.0, 91.5, 66.0]","Error","[\"78\", 91.5, \"66\"]"],a:1,e:"One decimal value makes the whole column float."},
+{t:"clean2",q:"pd.Series([1, \"two\", 3.0]).mean()?",o:["2.0","TypeError: the column is object","nan","4.0"],a:1,e:"Mixed types make an object column, which blocks vectorised maths."},
+{t:"clean2",q:"pd.Series([\"10\", \"9\", \"100\"]).sort_values().tolist() is…",o:["[\"9\", \"10\", \"100\"]","[\"10\", \"100\", \"9\"]","[\"100\", \"10\", \"9\"]","[9, 10, 100]"],a:1,e:"Text sorts character by character like a dictionary; \"10\" runs out before \"100\"."},
+{t:"clean2",q:"A raw frame of all-text columns: raw.select_dtypes(include=\"number\").shape[1] is…",o:["0","The number of columns","1","Error"],a:0,e:"Nothing is numeric before conversion. Re-run it after cleaning to confirm the conversions worked."},
+{t:"clean2",q:"What does this leave?",c:"pd.Series([\"Rs 45,000\"]).str.replace(r\"\\D\", \"\", regex=False)",o:["\"45000\"","\"Rs 45,000\" unchanged","\"45,000\"","Error"],a:1,e:"With regex=False, \\D is the literal two characters backslash-D, which never appear. regex=True makes it a pattern."},
+{t:"clean2",q:"pd.Series([\"78\", \"NA\"]).astype(float)?",o:["[78.0, nan]","ValueError: could not convert 'NA'","[78.0, 0.0]","[\"78\", \"NA\"]"],a:1,e:"astype has no errors=\"coerce\". Replace placeholders first, use pd.to_numeric(..., errors=\"coerce\"), or catch it with try/except ValueError."},
+{t:"clean2",q:"Which converts several columns in one call?",o:["df.astype({\"id\": \"int64\", \"dept\": \"category\"})","df.astype(\"int64\", \"category\")","pd.to_numeric(df)","df.convert(id=int)"],a:0,e:"astype takes a dict of column → type."},
+{t:"clean2",q:"Department appears as CSE, cse, \" CSE\". Grouping by it gives…",o:["One CSE group","Several groups for the same department","An error","Groups sorted by case"],a:1,e:"Text is case- and space-sensitive. Standardise with str.strip() and str.upper()/lower() first."},
+{t:"clean2",q:"A placeholder versus an invalid value: which is invalid rather than a placeholder?",o:["\"NA\" in marks","\"-\" in marks","Marks of 185 out of 100","\"unknown\" city"],a:2,e:"185 is a real number that breaks a rule. NA, - and unknown are dummy stand-ins."},
+{t:"grp",q:"Course data: overall mean marks 75.41, but groupby(\"department\")[\"marks\"].mean().mean() gives 74.84. Why?",o:["NaN is counted","Departments have different sizes","Rounding","mean() is wrong"],a:1,e:"The mean of means weights every department equally. It matches only when groups are equal in size."},
+{t:"grp",q:"g = df.groupby(\"department\") with 4 departments. g.ngroups is…",o:["12","4","1","A DataFrame"],a:1,e:"ngroups counts groups; g.size() gives rows per group; g.groups lists the rows in each."},
+{t:"grp",q:"You wrote def spread(s): return s.max() - s.min(). How do you pass it to agg?",o:["agg([\"mean\", \"spread\"])","agg([\"mean\", spread])","agg(spread())","agg(\"spread\")"],a:1,e:"Built-ins go in as quoted strings; your own function goes in by name, without quotes or brackets."},
+{t:"grp",q:"merge without how= performs which join?",o:["left","outer","inner","right"],a:2,e:"The default is inner, which silently drops keys with no match (CHE in the course example)."},
+{t:"grp",q:"Both tables have marks besides the key id. mid.merge(end, on=\"id\", suffixes=(\"_mid\", \"_end\")) columns?",o:["id, marks","id, marks_mid, marks_end","id, marks_x, marks_y","Error"],a:1,e:"suffixes renames the clashing columns; without it you get _x and _y."},
+{t:"grp",q:"What does g.agg({\"marks\": \"mean\", \"fee\": [\"min\", \"max\"]}) give per department?",o:["Mean marks only","Mean marks, plus min and max fee","Mean of everything","An error"],a:1,e:"A dict maps each column to its aggregation(s); a list gives several for one column."},
+{t:"grp",q:"Which keeps only departments with at least 3 students?",o:["g.filter(lambda x: len(x) >= 3)","g.transform(len) >= 3","g.size() >= 3","g.agg(len)"],a:0,e:"filter keeps or drops whole groups and returns the original rows. g.size() >= 3 only returns True/False per group."},
+{t:"grp",q:"Each department's share of total fees:",o:["fee / fee.sum() * 100 where fee = df.groupby(\"department\")[\"fee\"].sum()","df[\"fee\"].mean()","df.groupby(\"department\")[\"fee\"].count()","df[\"fee\"] / 100"],a:0,e:"Group totals divided by the grand total, times 100; the shares add up to 100."},
+{t:"viz1",q:"If you never set figsize, a Matplotlib figure is…",o:["10 × 8 inches","6.4 × 4.8 inches","8 × 6 inches","Full screen"],a:1,e:"Check with plt.gcf().get_size_inches(). The default bar width is 0.8."},
+{t:"viz1",q:"In plt.pie, startangle=90 starts the first slice at…",o:["3 o'clock","12 o'clock","6 o'clock","9 o'clock"],a:1,e:"0 starts at 3 o'clock; 90 rotates to 12 o'clock."},
+{t:"viz1",q:"Four regions, plt.pie(..., explode=(0.2, 0, 0)). What happens?",o:["First slice pulled out","Error: explode needs one value per slice","Last slice ignored","Nothing"],a:1,e:"explode must have the same length as the data: four values here."},
+{t:"viz1",q:"autopct=\"%0.2f%%\" displays a 27.2947% slice as…",o:["27%","27.29%","27.2947","0.27"],a:1,e:"%0.2f keeps two decimals; %% prints a literal percent sign."},
+{t:"viz1",q:"counts, bins, patches = plt.hist(df[\"Year\"], bins=4). What is bins?",o:["The number 4","The boundary values of the 4 bins","The bar heights","The colours"],a:1,e:"counts = observations per bin, bins = edges (5 values for 4 bins), patches = the bar objects."},
+{t:"viz1",q:"Course method: marks 10, 20, …, 90. Q1, Q3 and IQR by the median of each half?",o:["25, 75, 50","30, 70, 40","20, 80, 60","10, 90, 80"],a:0,e:"Lower half 10–40 → median 25; upper half 60–90 → 75. Note: pandas .quantile() interpolates and gives 30 and 70 on the same data."},
+{t:"viz1",q:"Q1 = 25, Q3 = 75. Where does the upper whisker stop at most?",o:["75","150","100","125"],a:1,e:"Upper limit = Q3 + 1.5 × IQR = 75 + 75 = 150. The 1.5 is Tukey's convention (1977)."},
+{t:"viz1",q:"sales_data.sum(axis=0) on columns NA, EU, JP, Other gives…",o:["One total per row (game)","One total per region (column)","One grand total","An error"],a:1,e:"axis=0 sums down each column. sales_data.T.sum(axis=\"columns\") gives the same result."},
+{t:"viz1",q:"Analysing the counts of Genre (one categorical column). Which statement is right?",o:["Use a histogram","value_counts() already sorts descending, then plt.bar","Use a KDE plot","Use a line chart"],a:1,e:"Histograms and KDE are for continuous numbers. value_counts groups, counts and sorts in one step."},
+{t:"viz1",q:"Three or more variables in one analysis is called…",o:["Trivariate","Multivariate","Bivariate","Polyvariate"],a:1,e:"One: univariate; two: bivariate; three or more: multivariate. There is no separate trivariate label."},
+{t:"viz2",q:"sns.lineplot on data with several rows per year draws…",o:["Every point joined","The mean per year with an uncertainty band","Only the first row","An error"],a:1,e:"Seaborn aggregates repeated x values; with Matplotlib you would aggregate yourself first."},
+{t:"viz2",q:"Price vs units sold (both numbers, no time). Which chart?",o:["Line plot","Scatter plot","Pie","Count plot"],a:1,e:"No time axis, so a scatter plot."},
+{t:"viz2",q:"sns.countplot(x=\"Publisher\", data=df) with no hue is…",o:["Bivariate","Univariate","Multivariate","Invalid"],a:1,e:"One dimension. Adding hue=\"Platform\" makes it bivariate."},
+{t:"viz2",q:"Recommended charts for one number against one category?",o:["Line or pie","Box plot or KDE plot","Scatter","Heatmap"],a:1,e:"Both show the spread of the number within each category; the notes call KDE generally more recommended."},
+{t:"viz2",q:"plt.savefig(\"sales.pdf\", bbox_inches=\"tight\") saves…",o:["A PNG","A PDF with extra white space trimmed","Nothing in Colab","An HTML file"],a:1,e:"The file extension sets the format."},
+{t:"viz2",q:"plt.legend(loc=(0, 0)) puts the legend…",o:["Top right","Bottom left","Centre","Outside"],a:1,e:"Coordinates run from (0, 0) bottom-left; (0.5, 0.5) is the middle; negatives move it outside."},
+{t:"viz2",q:"Why import matplotlib.pyplot as plt rather than all of matplotlib?",o:["pyplot is a separate library","Load only the submodule you need","import matplotlib fails","For colour support"],a:1,e:"pyplot is a submodule; importing only it keeps memory free."},
+{t:"viz2",q:"Which library suits time series, maths functions and geospatial plots best?",o:["Seaborn","Matplotlib","Pandas only","Neither"],a:1,e:"Matplotlib for low-level control; Seaborn for categories, statistics and correlations."},
+{t:"story",q:"Why is a CCC chart (continents, countries, capitals) usually avoided?",o:["Seaborn cannot draw it","It shows static facts and answers no business question","Too many colours","It needs a heatmap"],a:1,e:"A useful multivariate chart holds at least one numerical variable."},
+{t:"story",q:"Gold, silver and bronze counts per country. Best chart?",o:["Pie","Bar plot","Scatter","Line"],a:1,e:"Bars compare quantities across categories; a pie suits up to about 10 categories of one whole."},
+{t:"story",q:"sns.pairplot on 4 numerical columns draws how many charts?",o:["4","8","16","6"],a:2,e:"An n × n matrix: 4 × 4 = 16. Three numeric columns plus hue=\"Genre\" gives 3 × 3 = 9."},
+{t:"story",q:"pairplot with x_vars=[\"NA_Sales\", \"EU_Sales\"], y_vars=[\"JP_Sales\", \"Global_Sales\"] gives…",o:["A 2 × 2 grid with no diagonal KDE","A 4 × 4 grid","A 2 × 2 grid with KDE on the diagonal","An error"],a:0,e:"KDE only appears when the same variable is on both axes of a cell."},
+{t:"story",q:"Bubble chart: palette=\"coolwarm\" with size=\"Rank\" errors out. Fix?",o:["Remove size","Also set hue=\"Rank\"","Use plt.scatter","Set alpha"],a:1,e:"A palette needs a hue variable."},
+{t:"story",q:"Joint plot with hue=\"Rank\" (a number) to make it NNN…",o:["Works well","KDE curves disappear and the plot struggles; use a pair plot","Adds a regression line","Makes a heatmap"],a:1,e:"A joint plot is for one relationship (two variables, maybe a category). For more numbers use pairplot."},
+{t:"story",q:"Before df.corr() on mixed data, the course does…",o:["df.dropna()","df.select_dtypes(include=[\"float\", \"int\"])","df.astype(str)","df.T"],a:1,e:"Correlation works on numbers only, so keep numeric columns."},
+{t:"story",q:"Sample global sales sorted: 3.8 … 15.0 (12 values). quantile(0.25), quantile(0.75), IQR?",o:["6.375, 11.3, 4.925","5.1, 11.0, 5.9","6.8, 12.2, 5.4","3.8, 15.0, 11.2"],a:0,e:"pandas interpolates between neighbours: Q1 between 5.1 and 6.8, Q3 between 11.0 and 12.2."},
+{t:"story",q:"Lower outlier boundary in the IQR rule?",o:["Q1 − 1.5 × IQR","Q1 − IQR","Median − 1.5 × IQR","Q1 / 1.5"],a:0,e:"Valid range: Q1 − 1.5 × IQR to Q3 + 1.5 × IQR. The z-score method is the alternative."},
+{t:"audit",q:"What does this assertion check after cleaning?",c:"assert len(raw) - len(clean) == raw.duplicated().sum(), \"Unexpected row loss\"",o:["That there are no NaN values","That the only rows lost were duplicates","That the types are right","Nothing; assert is a comment"],a:1,e:"If the condition is False, AssertionError stops the run: fail fast on silent row loss."},
+{t:"audit",q:"unexpected = set(df[\"dept\"]) - {\"CSE\", \"ME\", \"ECE\", \"CH\"}. If dept holds CSE, ME and E.E., unexpected is…",o:["{\"ECE\", \"CH\"}","{\"E.E.\"}","empty","{\"CSE\", \"ME\"}"],a:1,e:"Set difference lists values outside the allowed list: an allowed-values check."},
+{t:"audit",q:"AI cleaning code fills missing marks with 0. The problem?",o:["None, it runs","A silent error: zeros drag down the mean and spread","It raises an error","It drops rows"],a:1,e:"Code that runs is not code that is right. Missing ≠ 0."},
+{t:"audit",q:"The four stages of the AI co-pilot workflow are…",o:["Load, Plot, Save, Share","Clean, Verify, Ask, Discover","Inspect, Convert, Standardise, Reorganise","Prompt, Run, Ship, Forget"],a:1,e:"Clean (prompt for code), Verify (on a copy, against raw), Ask (hypotheses, tested), Discover (non-obvious patterns)."},
+{t:"audit",q:"StandardScaler transforms each numeric column to…",o:["0 to 1","Mean 0, standard deviation 1","Percent of total","Ranks"],a:1,e:"From scikit-learn, as is SimpleImputer(strategy=\"median\") for filling gaps in a pipeline."},
+{t:"audit",q:"Which library validates a DataFrame against a declared schema (allowed values, ranges)?",o:["difflib","Pandera","YData Profiling","Seaborn"],a:1,e:"difflib finds the closest match for typos; YData Profiling makes an EDA report (minimal=True for a light one)."},
+{t:"audit",q:"Shipments: count values \"5\", \"-2\", \"x\", \"7\"; cities DEL, BOM, DEL, XYZ (allowed DEL, BOM). Kept vs rejected?",c:"n = pd.to_numeric(df[\"count\"], errors=\"coerce\")\nok = (n >= 0) & df[\"city\"].isin([\"DEL\", \"BOM\"]) & n.notna()",o:["2 kept, 2 rejected","1 kept, 3 rejected","3 kept, 1 rejected","4 kept"],a:1,e:"Only row 1 (5, DEL) passes: −2 is negative, x becomes NaN, XYZ isn't allowed. Then check kept + rejected == total."},
+{t:"audit",q:"Which mask finds values that contain a thousands comma?",o:["s.str.contains(\",\", regex=False)","s == \",\"","s.isin([\",\"])","s.str.strip(\",\")"],a:0,e:"str.contains returns True/False per row, the comma mask from hands-on 1."},
+{t:"audit",q:"Which is NOT a good habit when using AI-generated cleaning code?",o:["Run it on a copy","Compare row counts in and out","Trust it because it ran without errors","Review it line by line"],a:2,e:"AI code can be convincing and wrong. You stay responsible for the result."}
+];
+const K="m2prep.v1";
+let st={ans:{},filter:"all",i:0,missOnly:false};
+try{Object.assign(st,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const name=t=>T.find(x=>x[0]===t)[1];
+const pool=()=>Q.map((q,i)=>i).filter(i=>(st.filter==="all"||Q[i].t===st.filter)&&(!st.missOnly||st.ans[i]===false));
+let picked=null,cleared=false,order=[];
+const shuffle=(n,seed)=>{const a=[...Array(n).keys()];let s=seed*9301+49297;for(let i=n-1;i>0;i--){s=(s*9301+49297)%233280;const r=Math.floor(s/233280*(i+1));[a[i],a[r]]=[a[r],a[i]]}return a};
+
+function stats(t){const ids=Q.map((q,i)=>i).filter(i=>!t||Q[i].t===t);const done=ids.filter(i=>i in st.ans);return{n:ids.length,done:done.length,ok:done.filter(i=>st.ans[i]).length}}
+
+function side(){
+const s=stats();$("sc").textContent=s.ok+" / "+s.done;
+$("scl").textContent="right on first try, of "+s.n+" questions";
+$("bars").innerHTML=T.map(([k,l])=>{const x=stats(k);const p=x.done?Math.round(100*x.ok/x.done):0;return `<div class="bar"><span>${esc(l)}</span><div><i style="width:${p}%"></i></div><span>${x.done?p+"%":"–"}</span></div>`}).join("");
+$("map").innerHTML=T.map(([k,l])=>{const x=stats(k);const p=x.done?Math.round(100*x.ok/x.done):0;return `<a class="stop" href="#${k}"><small>${x.n} questions</small><strong>${esc(l)}</strong><div class="meter"><i style="width:${p}%"></i></div><em>${x.done?p+"% right, "+x.done+" done":"not started"}</em></a>`}).join("");
+}
+
+function chips(){
+$("chips").innerHTML=[["all","All topics"],...T].map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${st.filter===k}">${esc(l)}</button>`).join("");
+}
+
+function render(){
+const p=pool();
+if(!p.length){$("qbox").innerHTML=`<p>${st.missOnly?"No misses left in this topic. Nicely done.":"No questions here."}</p><button class="primary" id="all">Back to all questions</button>`;return}
+if(st.i>=p.length)st.i=0;
+const qi=p[st.i],q=Q[qi];picked=null;order=shuffle(q.o.length,qi+7);
+$("qbox").innerHTML=`<div class="qmeta"><span>${esc(name(q.t))}${st.missOnly?" · misses only":""}</span><span>${st.i+1} of ${p.length}</span></div>
+<p class="qtext">${esc(q.q)}</p>${q.c?`<pre>${esc(q.c)}</pre>`:""}
+<div class="opts">${order.map((k,j)=>`<button class="opt" data-j="${j}"><kbd>${j+1}</kbd><span>${esc(q.o[k])}</span></button>`).join("")}</div>
+<div id="fb"></div>
+<div class="row"><button id="prev">Previous</button><button class="primary" id="next">Next</button></div>`;
+}
+
+function answer(j){
+if(picked!==null)return;
+const p=pool(),qi=p[st.i],q=Q[qi];picked=j;
+const ok=order[j]===q.a;
+if(!(qi in st.ans))st.ans[qi]=ok;
+cleared=st.missOnly&&ok;
+if(cleared)st.ans[qi]=true;
+document.querySelectorAll(".opt").forEach(b=>{const k=+b.dataset.j;if(order[k]===q.a)b.classList.add("right");else if(k===j)b.classList.add("wrong");b.disabled=true});
+$("fb").innerHTML=`<div class="why"><b>${ok?"Right.":"Not quite."}</b> ${esc(q.e)}</div>`;
+save();side();$("next").focus();
+}
+
+function move(d){
+if(cleared&&d>0){cleared=false;render();return}
+cleared=false;const n=pool().length;if(!n){render();return}
+st.i=(st.i+d+n)%n;save();render()}
+
+document.addEventListener("click",e=>{
+const b=e.target.closest("button");if(!b)return;
+if(b.classList.contains("chip")){st.filter=b.dataset.k;st.i=0;save();chips();render()}
+else if(b.classList.contains("opt"))answer(+b.dataset.j);
+else if(b.id==="next")move(1);
+else if(b.id==="prev")move(-1);
+else if(b.id==="all"){st.missOnly=false;st.filter="all";st.i=0;save();chips();render()}
+else if(b.id==="miss"){st.missOnly=!st.missOnly;st.i=0;b.textContent=st.missOnly?"Show all questions":"Retry my misses";save();render()}
+else if(b.id==="reset"){st.ans={};st.i=0;st.missOnly=false;$("miss").textContent="Retry my misses";save();side();render()}
+});
+document.addEventListener("keydown",e=>{
+if(e.target.closest("input,textarea"))return;
+if(/^[1-4]$/.test(e.key)&&document.querySelector(".opt"))answer(+e.key-1);
+else if(e.key==="Enter"&&picked!==null&&document.activeElement?.id!=="prev"){e.preventDefault();move(1)}
+});
+
+function tick(){const t=new Date(2026,11,19,9,0,0);const ms=t-new Date();
+if(ms<=0){$("cd").textContent="Window open";return}
+const h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4);$("cd").textContent=h+" h "+m+" min"}
+tick();setInterval(tick,30000);
+$("miss").textContent=st.missOnly?"Show all questions":"Retry my misses";
+chips();side();render();
+
+addEventListener("claude:export",e=>e.detail.setRows("#qbox",Q.map((q,i)=>({Topic:name(q.t),Question:q.q,Code:q.c||"",Answer:q.o[q.a],Why:q.e,"My result":i in st.ans?(st.ans[i]?"right":"missed"):"not answered"}))));
+}
+</script>
+</body>
+</html>

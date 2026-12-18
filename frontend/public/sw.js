@@ -22,7 +22,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url)
   if (url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return
 
-  if (req.mode === 'navigate') {
+  // Only the app shell is cached; other pages (such as /masai/*.html) must never overwrite it.
+  if (req.mode === 'navigate' && (url.pathname === '/' || url.pathname === SHELL)) {
     // network-first so a new deploy is never pinned behind a cached index.html; cache only when offline
     event.respondWith(
       fetch(req)
